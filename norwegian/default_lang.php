@@ -91,7 +91,7 @@ $lang["record_saved"] = "posten har blitt lagret.";
 $lang["record_updated"] = "posten er oppdatert.";
 $lang["record_cannot_be_deleted"] = "Posten er i bruk, kan du ikke slette posten!";
 $lang["record_deleted"] = "oppføringen er slettet.";
-$lang["record_undone"] = "The record has been undone.";
+$lang["record_undone"] = "Posten er gjenopprettet.";
 $lang["settings_updated"] = "Innstillingene er oppdatert.";
 $lang["enter_minimum_6_characters"] = "Vennligst skriv inn minst 6 tegn.";
 $lang["message_sent"] = "Meldingen er sendt.";
@@ -110,7 +110,7 @@ $lang["no_posts_to_show"] = "Ingen innlegg å vise";
 $lang["add_team_member"] = "Legg til medlem";
 $lang["edit_team_member"] = "Rediger lagmedlem";
 $lang["delete_team_member"] = "Slett lagmedlem";
-$lang["team_member"] = "lagmedlem";
+$lang["team_member"] = "Teammedlem";
 $lang["team_members"] = "Lag medlemmer";
 $lang["active_members"] = "Aktive medlemmer";
 $lang["inactive_members"] = "Inaktive medlemmer";
@@ -127,7 +127,7 @@ $lang["date_of_birth"] = "Fødselsdato";
 $lang["date_of_hire"] = "ansettelsesdato";
 $lang["ssn"] = "SSN";
 $lang["salary"] = "Lønn";
-$lang["salary_term"] = "Salary term";
+$lang["salary_term"] = "Lønnsperiode";
 $lang["job_info"] = "Jobbinfo";
 $lang["job_title"] = "Jobbtittel";
 $lang["general_info"] = "Generell info";
@@ -136,7 +136,7 @@ $lang["list_view"] = "Listevisning";
 $lang["profile_image_changed"] = "Profilbildet er endret.";
 $lang["send_invitation"] = "Send invitasjon";
 $lang["invitation_sent"] = "Invitasjonen er sendt.";
-$lang["reset_info_send"] = "E-post sendt! <br /> Vennligst sjekk e-posten din for instruksjoner.";
+$lang["reset_info_send"] = "Hvis det finnes en konto med denne e-postadressen, sender vi deg instruksjoner. Sjekk e-posten din.";
 $lang["profile"] = "Profil";
 $lang["my_profile"] = "Min profil";
 $lang["change_password"] = "Endre passord";
@@ -159,16 +159,16 @@ $lang["add_attendance"] = "Legg til tid manuelt";
 $lang["edit_attendance"] = "Rediger tidskort";
 $lang["delete_attendance"] = "Slett tidskort";
 $lang["attendance"] = "Tidskort";
-$lang["clock_in"] = "klokken i";
-$lang["clock_out"] = "klokken ut";
+$lang["clock_in"] = "Stemple inn";
+$lang["clock_out"] = "Stemple ut";
 $lang["in_date"] = "I dato";
 $lang["out_date"] = "Ut dato";
 $lang["in_time"] = "i tid";
 $lang["out_time"] = "Ut tid";
-$lang["clock_started_at"] = "klokke startet ved";
-$lang["you_are_currently_clocked_out"] = "Du er nå klokket ut";
-$lang["members_clocked_in"] = "Medlemmer klokket inn";
-$lang["members_clocked_out"] = "Medlemmer klokket ut";
+$lang["clock_started_at"] = "Stemplet inn kl.";
+$lang["you_are_currently_clocked_out"] = "Du er nå utstemplet";
+$lang["members_clocked_in"] = "Innstemplede medlemmer";
+$lang["members_clocked_out"] = "Utstemplede medlemmer";
 $lang["my_time_cards"] = "Mine tidskort";
 $lang["timecard_statistics"] = "Tidskort statistikk";
 $lang["total_hours_worked"] = "Totalt antall arbeidstimer";
@@ -266,7 +266,7 @@ $lang["ip_restriction"] = "IP-begrensning";
 $lang["varification_failed_message"] = "Beklager, vi kunne ikke bekrefte varekjøpsnummeret ditt.";
 $lang["enter_one_ip_per_line"] = "Skriv inn en IP per linje. Hold den tom for å tillate alle IP-adresser. * Admin-brukere vil ikke bli påvirket.";
 $lang["allow_timecard_access_from_these_ips_only"] = "Tillat bare tidskort fra disse IP-ene.";
-$lang["decimal_separator"] = "Decimal Separator";
+$lang["decimal_separator"] = "Desimalskilletegn";
 $lang["client_settings"] = "Klientinnstillinger";
 $lang["disable_client_login_and_signup"] = "Deaktiver klientlogging og påmelding";
 $lang["disable_client_login_help_message"] = "klient kontakter vil ikke kunne logge inn/registrere seg i dette systemet før du har tilbakestilt denne innstillingen.";
@@ -338,7 +338,7 @@ $lang["invoice_sent_message"] = "Fakturaen er sendt!";
 $lang["attached"] = "Vedlagt";
 $lang["vat_number"] = "Moms nummer";
 $lang["invite_an_user"] = "Inviter en bruker for %s"; // Invite an user for {company name}
-$lang["unit_type"] = "Unit type";
+$lang["unit_type"] = "Enhetstype";
 
 /* projects */
 $lang["add_project"] = "Legg til prosjekt";
@@ -397,7 +397,7 @@ $lang["timesheets"] = "Timeregistreringer";
 $lang["log_time"] = "Logtid";
 $lang["edit_timelog"] = "Rediger timelog";
 $lang["delete_timelog"] = "Slett timelog";
-$lang["timesheet_statistics"] = "Timesheet Statistics";
+$lang["timesheet_statistics"] = "Timeregistreringsstatistikk";
 
 /* milestones */
 $lang["add_milestone"] = "Legg til milepæl";
@@ -434,7 +434,7 @@ $lang["assign_to"] = "Tilordne til";
 $lang["assigned_to"] = "Tilordnet til";
 $lang["labels"] = "Etiketter";
 $lang["to_do"] = "Å gjøre";
-$lang["in_progress"] = "In progress";
+$lang["in_progress"] = "Pågår";
 $lang["done"] = "Ferdig";
 $lang["task_info"] = "Oppgaveinfo";
 $lang["points"] = "Punkter";
@@ -467,23 +467,23 @@ $lang["yesterday_at"] = "I går til";
 
 /* tickets */
 
-$lang["add_ticket"] = "Legg til billett";
-$lang["ticket"] = "Billett";
-$lang["tickets"] = "Billetter";
-$lang["ticket_id"] = "billett-ID";
+$lang["add_ticket"] = "Legg til sak";
+$lang["ticket"] = "Sak";
+$lang["tickets"] = "Saker";
+$lang["ticket_id"] = "Saks-ID";
 $lang["client_replied"] = "Klienten svarte";
 $lang["change_status"] = "Endre status";
 $lang["last_activity"] = "Siste aktivitet";
-$lang["open_tickets"] = "Åpne billetter";
-$lang["ticket_status"] = "Billettstatus";
+$lang["open_tickets"] = "Åpne saker";
+$lang["ticket_status"] = "Saksstatus";
 
 /* ticket types */
 
-$lang["add_ticket_type"] = "Legg til billettype";
-$lang["ticket_type"] = "Billettype";
-$lang["ticket_types"] = "Billetttyper";
-$lang["edit_ticket_type"] = "Rediger billettype";
-$lang["delete_ticket_type"] = "Slett billettype";
+$lang["add_ticket_type"] = "Legg til sakstype";
+$lang["ticket_type"] = "Sakstype";
+$lang["ticket_types"] = "Sakstyper";
+$lang["edit_ticket_type"] = "Rediger sakstype";
+$lang["delete_ticket_type"] = "Slett sakstype";
 
 /* payment methods */
 
@@ -501,7 +501,7 @@ $lang["delete_invoice"] = "Slett faktura";
 $lang["invoice"] = "Fakturaer";
 $lang["invoices"] = "Fakturaer";
 $lang["bill_date"] = "Bill dato";
-$lang["due_date"] = "Faktura dato";
+$lang["due_date"] = "Forfallsdato";
 $lang["payment_date"] = "Betalingsdato";
 $lang["bill_to"] = "Regning til";
 $lang["invoice_value"] = "Fakturaverdi";
@@ -515,7 +515,7 @@ $lang["overdue"] = "Forfalt";
 $lang["invoice_items"] = "Faktura elementer";
 $lang["edit_invoice"] = "Rediger faktura";
 $lang["delete_invoice"] = "Slett faktura";
-$lang["item"] = "Element";
+$lang["item"] = "Vare";
 $lang["add_item"] = "Legg til element";
 $lang["create_new_item"] = "Opprett nytt element";
 $lang["select_or_create_new_item"] = "Velg fra liste eller opprett nytt element...";
@@ -562,18 +562,18 @@ $lang["use_seetings_from"] = "Bruk innstillinger fra";
 $lang["permissions"] = "Tillatelser";
 $lang["yes_all_members"] = "Ja, alle medlemmer";
 $lang["yes_specific_members_or_teams"] = "Ja, bestemte medlemmer eller lag";
-$lang["yes_specific_ticket_types"] = "Ja, spesifikke billetttyper";
+$lang["yes_specific_ticket_types"] = "Ja, spesifikke sakstyper";
 $lang["select_a_role"] = "Velg en rolle";
 $lang["choose_members_and_or_teams"] = "Velg medlemmer og / eller lag";
-$lang["choose_ticket_types"] = "Velg billett typer";
-$lang["excluding_his_her_time_cards"] = "Excluding his/her own time cards";
-$lang["excluding_his_her_leaves"] = "Excluding his/her own leaves";
+$lang["choose_ticket_types"] = "Velg sakstyper";
+$lang["excluding_his_her_time_cards"] = "Unntatt egne timekort";
+$lang["excluding_his_her_leaves"] = "Unntatt egne permisjoner";
 $lang["can_manage_team_members_leave"] = "Kan administrere lagmedlems permisjon?";
 $lang["can_manage_team_members_timecards"] = "Kan administrere lagmedlems tidskort?";
 $lang["can_access_invoices"] = "Kan få tilgang til fakturaer?";
 $lang["can_access_expenses"] = "Kan få tilgang til utgifter?";
 $lang["can_access_clients_information"] = "Kan få tilgang til klientens informasjon?";
-$lang["can_access_tickets"] = "Kan få tilgang til billetter?";
+$lang["can_access_tickets"] = "Kan få tilgang til saker?";
 $lang["can_manage_announcements"] = "Kan administrere kunngjøringer?";
 
 /* timeline */
@@ -615,10 +615,10 @@ $lang["rows_per_page"] = "Rader per side";
 $lang["price"] = "Pris";
 $lang["security_type"] = "Sikkerhetstype";
 
-$lang["client_can_view_tasks"] = "Klienten kan utsikt oppgaver?";
-$lang["client_can_create_tasks"] = "Klienten kan opprette oppgaver?";
-$lang["client_can_edit_tasks"] = "Klienten kan redigere oppgaver?";
-$lang["client_can_comment_on_tasks"] = "Klienten kan kommentere oppgaver?";
+$lang["client_can_view_tasks"] = "Klienten kan utsikt oppgaver";
+$lang["client_can_create_tasks"] = "Klienten kan opprette oppgaver";
+$lang["client_can_edit_tasks"] = "Klienten kan redigere oppgaver";
+$lang["client_can_comment_on_tasks"] = "Klienten kan kommentere oppgaver";
 
 $lang["set_project_permissions"] = "Angi prosjekt tillatelser";
 $lang["can_create_projects"] = "Kan skape prosjekter";
@@ -671,15 +671,15 @@ $lang["project_customer_feedback_added"] = "Prosjekt kundetilbakemelding lagt ti
 $lang["project_customer_feedback_replied"] = "Prosjekt kunde tilbakemelding svaret";
 $lang["client_signup"] = "Klienten kvittere";
 $lang["invoice_online_payment_received"] = "Faktura på nettbetaling mottatt";
-$lang["leave_application_submitted"] = "Leave application submitted";
-$lang["leave_approved"] = "Forlat godkjent";
-$lang["leave_assigned"] = "Forlat tildelt";
-$lang["leave_rejected"] = "Forlat avvist";
-$lang["leave_canceled"] = "Forlat kansellert";
-$lang["ticket_created"] = "Billett opprettet";
-$lang["ticket_commented"] = "Billett kommenterte";
-$lang["ticket_closed"] = "Billett stengt";
-$lang["ticket_reopened"] = "Billett gjenåpnet";
+$lang["leave_application_submitted"] = "Permisjonssøknad sendt";
+$lang["leave_approved"] = "Permisjon godkjent";
+$lang["leave_assigned"] = "Permisjon tildelt";
+$lang["leave_rejected"] = "Permisjon avvist";
+$lang["leave_canceled"] = "Permisjon kansellert";
+$lang["ticket_created"] = "Sak opprettet";
+$lang["ticket_commented"] = "Sak besvart";
+$lang["ticket_closed"] = "Sak lukket";
+$lang["ticket_reopened"] = "Sak gjenåpnet";
 $lang["leave"] = "Permisjon";
 
 $lang["client_primary_contact"] = "Primærkontakt av klient";
@@ -688,7 +688,7 @@ $lang["task_assignee"] = "Oppgave tilordnet";
 $lang["task_collaborators"] = "Oppgave samarbeidspartnere";
 $lang["comment_creator"] = "Kommentar skaperen";
 $lang["leave_applicant"] = "La søkeren";
-$lang["ticket_creator"] = "Billettskaperen";
+$lang["ticket_creator"] = "Saksoppretter";
 
 $lang["no_new_notifications"] = "Ingen varsling funnet.";
 
@@ -720,19 +720,19 @@ $lang["notification_leave_approved"] = "Godkjenn en permisjon for %s."; //Approv
 $lang["notification_leave_assigned"] = "Tilordnet permisjon til %s."; //Assigned a leave to Mr. X;
 $lang["notification_leave_rejected"] = "Avvist en permisjon %s."; //Approve a leave of Mr. X;
 $lang["notification_leave_canceled"] = "Avbrutt en permisjon applikasjon.";
-$lang["notification_ticket_created"] = "Opprettet en ny billett.";
-$lang["notification_ticket_commented"] = "Kommenterte en billett.";
-$lang["notification_ticket_closed"] = "Lukket billetten.";
-$lang["notification_ticket_reopened"] = "Gjenåpnet billetten.";
+$lang["notification_ticket_created"] = "Opprettet en ny sak.";
+$lang["notification_ticket_commented"] = "Svarte på en sak.";
+$lang["notification_ticket_closed"] = "Lukket saken.";
+$lang["notification_ticket_reopened"] = "Gjenåpnet saken.";
 
 $lang["general_notification"] = "Generell Varsling";
 
 $lang["disable_online_payment"] = "Deaktiver online betaling";
 $lang["disable_online_payment_description"] = "Skjul nettbaserte betalingsmåter i faktura for denne klienten.";
 
-$lang["client_can_view_project_files"] = "Klienten kan vise prosjekt filer?";
-$lang["client_can_add_project_files"] = "Klient kan legge til prosjektfiler?";
-$lang["client_can_comment_on_files"] = "Klient kan kommentere filer?";
+$lang["client_can_view_project_files"] = "Klienten kan vise prosjekt filer";
+$lang["client_can_add_project_files"] = "Klient kan legge til prosjektfiler";
+$lang["client_can_comment_on_files"] = "Klient kan kommentere filer";
 $lang["mark_invoice_as_not_paid"] = "Merk som ikke betalt"; //Change invoice status to Not Paid;
 
 $lang["set_team_members_permission"] = "Angi lagmedlemmer tillatelser";
@@ -753,7 +753,7 @@ $lang["task_point_help_text"] = "Oppgavepunkt betraktet som en oppgaveverdi. Du 
 $lang["mark_as_open"] = "Marker som åpen";
 $lang["mark_as_closed"] = "Merk som lukket";
 
-$lang["ticket_assignee"] = "Billett-tilordnet";
+$lang["ticket_assignee"] = "Saksansvarlig";
 
 $lang["estimate"] = "Estimat";
 $lang["estimates"] = "Estimater";
@@ -908,7 +908,7 @@ $lang["enable_attachment"] = "Aktiver vedlegg";
 $lang["custom_fields"] = "Egendefinerte felt";
 $lang["edit_field"] = "Rediger felt";
 $lang["delete_field"] = "Slett felt";
-$lang["client_info"] = "Client info";
+$lang["client_info"] = "Kundeinformasjon";
 $lang["edit_expenses_category"] = "Rediger utgifts kategori";
 $lang["eelete_expenses_category"] = "Slett utgifts kategori";
 $lang["empty_starred_projects"] = "For å få tilgang til dine favorittprosjekter raskt, vennligst gå til prosjektvisningen og merk stjernen.";
@@ -931,13 +931,13 @@ $lang["notification_invoice_payment_confirmation"] = "Betaling mottatt";
 
 /* Version 1.7 */
 
-$lang["client_can_create_projects"] = "Klienten kan opprette prosjekter?";
-$lang["client_can_view_timesheet"] = "Klienten kan vise gantt?";
-$lang["client_can_view_gantt"] = "Client can view gantt?";
-$lang["client_can_view_overview"] = "Klient kan se prosjektoversikt?";
-$lang["client_can_view_milestones"] = "Klienten kan vise milepæler?";
+$lang["client_can_create_projects"] = "Klienten kan opprette prosjekter";
+$lang["client_can_view_timesheet"] = "Klienten kan vise gantt";
+$lang["client_can_view_gantt"] = "Kunden kan se Gantt";
+$lang["client_can_view_overview"] = "Klient kan se prosjektoversikt";
+$lang["client_can_view_milestones"] = "Klienten kan vise milepæler";
 
-$lang["items"] = "elementer";
+$lang["items"] = "Varer";
 $lang["edit_item"] = "Rediger elementet";
 $lang["item_edit_instruction"] = "Merk: Endringene vil ikke bli påvirket på eksisterende fakturaer eller estimater.";
 
@@ -951,7 +951,7 @@ $lang["cycles"] = "Sykluser";
 $lang["recurring_cycle_instructions"] = "Gjentakende vil bli stoppet etter antall sykluser. Hold den tom for uendelig.";
 $lang["next_recurring_date"] = "Neste gjentakende";
 $lang["stopped"] = "Stoppet";
-$lang["past_recurring_date_error_message_title"] = "The selected bill date and repeat type returns a past date.";
+$lang["past_recurring_date_error_message_title"] = "Valgt fakturadato og gjentakelsestype gir en dato i fortiden.";
 $lang["past_recurring_date_error_message"] = "Neste gjentatt dato må være en fremtidig dato. Vennligst skriv inn en fremtidig dato.";
 $lang["sub_invoices"] = "Underordnede fakturaer";
 
@@ -1019,10 +1019,10 @@ $lang["re_captcha_error-invalid-input-response"] = "Responsparameteren er ugyldi
 $lang["re_captcha_error-bad-request"] = "Forespørselen er ugyldig eller misdannet.";
 $lang["re_captcha_expired"] = "ReCAPTCHA er utløpt. Oppdater siden på nytt.";
 
-$lang["yes_all_tickets"] = "Ja, alle billetter";
+$lang["yes_all_tickets"] = "Ja, alle saker";
 
 $lang["can_manage_all_projects"] = "Kan håndtere alle prosjekter";
-$lang["show_most_recent_ticket_comments_at_the_top"] = "Vis siste billett kommentarer øverst";
+$lang["show_most_recent_ticket_comments_at_the_top"] = "Vis siste sakskommentarer øverst";
 
 $lang["new_event_added_in_calendar"] = "Ny hendelse lagt til kalender";
 $lang["notification_new_event_added_in_calendar"] = "Lagt til en ny hendelse.";
@@ -1037,7 +1037,7 @@ $lang["add_client_group"] = "Legg til klient gruppe";
 $lang["edit_client_group"] = "Rediger klient gruppe";
 $lang["delete_client_group"] = "Slett klient gruppe";
 
-$lang["ticket_prefix"] = "billett prefiks";
+$lang["ticket_prefix"] = "Saksprefiks";
 $lang["add_a_task"] = "Legg til en oppgave...";
 
 $lang["add_task_status"] = "Legg til oppgavestatus";
@@ -1076,17 +1076,17 @@ $lang["month"] = "Måned";
 $lang["profit"] = "Fortjeneste";
 
 $lang["invoice_due_reminder_before_due_date"] = "Faktura grunn påminnelse før forfallsdato";
-$lang["send_due_invoice_reminder_notification_before"] = "Send due invoice reminder before due date";
-$lang["send_invoice_overdue_reminder_after"] = "Send invoice overdue reminder after";
-$lang["invoice_overdue_reminder"] = "Invoice overdue reminder";
-$lang["recurring_invoice_creation_reminder"] = "Recurring invoice creation reminder";
-$lang["send_recurring_invoice_reminder_before_creation"] = "Send recurring invoice reminder before creation";
+$lang["send_due_invoice_reminder_notification_before"] = "Send påminnelse om forfallende faktura før forfallsdato";
+$lang["send_invoice_overdue_reminder_after"] = "Send påminnelse om forfalt faktura etter";
+$lang["invoice_overdue_reminder"] = "Påminnelse om forfalt faktura";
+$lang["recurring_invoice_creation_reminder"] = "Påminnelse om oppretting av gjentakende faktura";
+$lang["send_recurring_invoice_reminder_before_creation"] = "Send påminnelse om gjentakende faktura før oppretting";
 
 $lang["notification_invoice_due_reminder_before_due_date"] = "Påminnelse: Faktura på grunn.";
 $lang["notification_invoice_overdue_reminder"] = "Påminnelse: Faktura forfalte";
 $lang["notification_recurring_invoice_creation_reminder"] = "En faktura vil bli generert snart.";
 
-$lang["can_delete_leave_application"] = "Kan slette forlate søknad?";
+$lang["can_delete_leave_application"] = "Kan slette permisjonssøknad?";
 $lang["no_of_decimals"] = "nei. av desimaler";
 
 $lang["checklist"] = "sjekkliste";
@@ -1129,10 +1129,10 @@ $lang["drag_and_drop_widgets_here"] = "Dra og slipp widgets her";
 $lang["no_more_widgets_available"] = "Ingen flere widgets tilgjengelig";
 $lang["invalid_widget_access"] = "Du har ikke tillatelse til å få tilgang til denne widgeten";
 
-$lang["dashboard_title"] = "Dashboard title";
+$lang["dashboard_title"] = "Dashbordtittel";
 $lang["edit_dashboard"] = "Rediger dashbordet";
 $lang["edit_title"] = "Rediger tittel";
-$lang["default_dashboard"] = "Default dashboard";
+$lang["default_dashboard"] = "Standard dashbord";
 
 $lang["widget"] = "Widget";
 $lang["widgets"] = "Widgets";
@@ -1141,7 +1141,7 @@ $lang["edit_widget"] = "Rediger widget";
 $lang["delete_widget"] = "Slett widget";
 
 $lang["content"] = "Innhold";
-$lang["clock_in_out"] = "Klokke inn-ut";
+$lang["clock_in_out"] = "Inn-/utstempling";
 $lang["custom_widget_details"] = "Egendefinerte widgetdetaljer";
 
 $lang["total_projects"] = "Totalt antall prosjekter";
@@ -1158,11 +1158,11 @@ $lang["open_projects_list"] = "Åpne prosjektliste";
 $lang["starred_projects"] = "Stjernemerkede prosjekter";
 $lang["completed_projects"] = "Fullførte prosjekter";
 
-$lang["new_tickets"] = "Nye billetter";
-$lang["closed_tickets"] = "Lukkede billetter";
+$lang["new_tickets"] = "Nye saker";
+$lang["closed_tickets"] = "Lukkede saker";
 
-$lang["clocked_in_team_members"] = "Klokket inn teammedlemmene";
-$lang["clocked_out_team_members"] = "Klokket ut teammedlemmene";
+$lang["clocked_in_team_members"] = "Innstemplede teammedlemmer";
+$lang["clocked_out_team_members"] = "Utstemplede teammedlemmer";
 $lang["latest_online_client_contacts"] = "Siste online klientkontakter";
 $lang["latest_online_team_members"] = "Siste online teammedlemmer";
 $lang["my_tasks_list"] = "Oppgavelisten min";
@@ -1243,7 +1243,7 @@ $lang["filters"] = "Filtre";
 $lang["authorized"] = "Autorisert";
 $lang["unauthorized"] = "Uautorisert";
 
-$lang["not_clocked_id_yet"] = "Ikke klokket inn ennå";
+$lang["not_clocked_id_yet"] = "Ikke stemplet inn ennå";
 
 $lang["create_estimate_request"] = "Lag estimatforespørsel";
 
@@ -1263,7 +1263,7 @@ $lang["unknown_client"] = "Ukjent klient";
 
 $lang["income_expenses_widget_help_message"] = "Denne rapporten er bare brukbar hvis du bruker én valuta.";
 
-$lang["assign_myself_in_this_ticket"] = "Tildele meg selv i denne billetten";
+$lang["assign_myself_in_this_ticket"] = "Tildel meg denne saken";
 
 $lang["create_new_task"] = "Lag ny oppgave";
 
@@ -1280,11 +1280,11 @@ $lang["all_timesheets_statistics"] = "All timelistestatistikk";
 
 $lang["no_field_has_selected"] = "Ingen felt har valgt!";
 
-$lang["imap_help_message_1"] = "Du kan konfigurere en e-postadresse for å opprette billettene automatisk når du mottar e-post på den adressen.";
-$lang["imap_help_message_2"] = "Vær oppmerksom på at systemet vil opprette billetter basert på uleste e-post. Etter at du har opprettet billetten, blir e-postene merket som lest. For å få svarene i de samme billettene, vil systemet sjekke billett-ID-en i e-postens emne. Hvis det ikke er noen billett-ID i emnet, vil det bli sett på som en ny billett. Du kan sette opp e-postemnet fra";
+$lang["imap_help_message_1"] = "Du kan konfigurere en e-postadresse for å opprette sakene automatisk når du mottar e-post på den adressen.";
+$lang["imap_help_message_2"] = "Vær oppmerksom på at systemet vil opprette saker basert på uleste e-post. Etter at du har opprettet saken, blir e-postene merket som lest. For å få svarene i de samme sakene, vil systemet sjekke Saks-ID-en i e-postens emne. Hvis det ikke er noen Saks-ID i emnet, vil det bli sett på som en ny sak. Du kan sette opp e-postemnet fra";
 $lang["imap_error_credentials_message"] = "Feil! Kan ikke koble til IMAP ved hjelp av legitimasjonen.";
 
-$lang["client_message_own_contacts"] = "Kunden kan sende/motta melding til/fra egne kontakter?";
+$lang["client_message_own_contacts"] = "Kunden kan sende/motta melding til/fra egne kontakter";
 
 $lang["print_invoice"] = "Skriv ut faktura";
 
@@ -1319,28 +1319,28 @@ $lang["past_recurring_date_error_message_title_for_tasks"] = "Den valgte startda
 $lang["recurring_task_created_via_cron_job"] = "Gjentakende oppgave opprettet via Cron Job";
 $lang["notification_recurring_task_created_via_cron_job"] = "Ny oppgave opprettet";
 $lang["repeat_type"] = "gjentakelsestype";
-$lang["lead_status"] = "Lead status";
-$lang["add_lead_status"] = "Legg bly status";
+$lang["lead_status"] = "Status for kundeemne";
+$lang["add_lead_status"] = "Legg til status for kundeemne";
 $lang["edit_lead_status"] = "Rediger lead-status";
 $lang["delete_lead_status"] = "Slett leadstatus";
 $lang["owner"] = "Eieren";
 $lang["make_client"] = "Lag klient";
 $lang["client_contacts"] = "Kundekontakter";
-$lang["lead_contacts"] = "Led kontakter";
-$lang["add_a_lead"] = "Legg til en ledelse";
+$lang["lead_contacts"] = "Kontakter for kundeemne";
+$lang["add_a_lead"] = "Legg til et kundeemne";
 $lang["source"] = "Kilde";
-$lang["lead_source"] = "Ledende kilde";
-$lang["add_lead_source"] = "Legg føre kilde";
-$lang["edit_lead_source"] = "Rediger føre kilde";
-$lang["delete_lead_source"] = "Slett føre kilde";
+$lang["lead_source"] = "Kilde for kundeemne";
+$lang["add_lead_source"] = "Legg til kilde for kundeemner";
+$lang["edit_lead_source"] = "Rediger kilde for kundeemner";
+$lang["delete_lead_source"] = "Slett kilde for kundeemner";
 $lang["custom_field_migration"] = "Egendefinert feltmigrering";
 $lang["merge_custom_fields"] = "Slå sammen egendefinerte felt";
 $lang["do_not_merge"] = "Ikke slå sammen";
 $lang["merge_custom_fields_help_message"] = "Hvis det finnes noen lignende tilpassede felt for %s, blir disse verdiene lagt til i disse. Ellers vil dette opprette nye tilpassede felt for %s og legge til verdier til disse.";
-$lang["lead_created"] = "Bly opprettet";
+$lang["lead_created"] = "Kundeemne opprettet";
 $lang["notification_lead_created"] = "Skapte en ny lead.";
 $lang["client_created_from_lead"] = "Klient opprettet fra lead";
-$lang["notification_client_created_from_lead"] = "Omregnet en føre til klient.";
+$lang["notification_client_created_from_lead"] = "Konverterte et kundeemne til kunde.";
 $lang["project_deadline"] = "Prosjektfrist";
 $lang["task_deadline"] = "Oppgavefrist";
 $lang["event_type"] = "Arrangementstype";
@@ -1348,9 +1348,9 @@ $lang["delete_estimate_form"] = "Slett anslagsskjema";
 $lang["calendar_event_modified"] = "Kalenderbegivenhet endret";
 $lang["notification_calendar_event_modified"] = "Endret en hendelse.";
 
-$lang["there_has_leads_with_this_status"] = "Det har kundeemner med denne statusen";
-$lang["lead_created_at"] = "Bly opprettet kl";
-$lang["past_lead_information"] = "Past bly informasjon";
+$lang["there_has_leads_with_this_status"] = "Det finnes kundeemner med denne statusen";
+$lang["lead_created_at"] = "Kundeemne opprettet";
+$lang["past_lead_information"] = "Tidligere informasjon om kundeemnet";
 $lang["last_status"] = "Siste status";
 $lang["migrated_to_client_at"] = "Migrerte til klient kl";
 $lang["edit_estimate_form"] = "Rediger estimatskjema";
@@ -1386,15 +1386,15 @@ $lang["the_invoices_id_must_be_larger_then_last_invoice_id"] = "Faktura-ID-en m�
 
 $lang["client_dashboard_help_message"] = "Dette vil være standard dashbord for alle klienter. Vær oppmerksom på at informasjonen du ser her i widgetene, ikke er noen faktisk informasjon fra klienter.";
 
-$lang["send_to_lead"] = "Send for å lede";
-$lang["lead"] = "Lede";
-$lang["leads"] = "fører";
-$lang["add_lead"] = "Legg til bly";
+$lang["send_to_lead"] = "Send til kundeemne";
+$lang["lead"] = "Kundeemne";
+$lang["leads"] = "Kundeemner";
+$lang["add_lead"] = "Legg til kundeemne";
 $lang["edit_lead"] = "Rediger kundeemne";
-$lang["delete_lead"] = "Slett bly";
+$lang["delete_lead"] = "Slett kundeemne";
 $lang["lead_details"] = "Lead detaljer";
-$lang["can_access_leads_information"] = "Kan få tilgang til bly informasjon?";
-$lang["lead_info"] = "Lead info";
+$lang["can_access_leads_information"] = "Kan få tilgang til informasjon om kundeemner?";
+$lang["lead_info"] = "Informasjon om kundeemne";
 
 $lang["send_task_reminder_on_the_day_of_deadline"] = "Send oppgavepåminnelse på fristen";
 $lang["send_task_deadline_pre_reminder"] = "Send oppgave fristen pre påminnelse";
@@ -1491,9 +1491,9 @@ $lang["account"] = "Konto";
 $lang["common"] = "Vanlig";
 
 $lang["tax_deducted_at_source"] = "TDS";
-$lang["auto_close_ticket_after"] = "Auto lukk billett etter"; //after x days
+$lang["auto_close_ticket_after"] = "Lukk sak automatisk etter"; //after x days
 $lang["disable_user_invitation_option_by_clients"] = "Deaktiver brukerinvitasjonsalternativet av klienter";
-$lang["create_tickets_only_by_registered_emails"] = "Opprett billetter bare via registrerte e-poster";
+$lang["create_tickets_only_by_registered_emails"] = "Opprett saker bare via registrerte e-poster";
 $lang["icon"] = "Ikon";
 $lang["help_articles"] = "Hjelpeartikler";
 $lang["help_categories"] = "Hjelpekategorier";
@@ -1533,9 +1533,9 @@ $lang["client_can_pay_invoice_without_login_help_message"] = "Legg til PUBLIC_PA
 $lang["link_to_existing_client"] = "Link til eksisterende klient";
 $lang["link_to_new_client"] = "Link til ny klient";
 
-$lang["client_can_view_files"] = "Klienten kan se filer?";
-$lang["client_can_add_files"] = "Klienten kan legge til filer?";
-$lang["client_can_edit_projects"] = "Kunden kan redigere prosjekter?";
+$lang["client_can_view_files"] = "Klienten kan se filer";
+$lang["client_can_add_files"] = "Klienten kan legge til filer";
+$lang["client_can_edit_projects"] = "Kunden kan redigere prosjekter";
 
 $lang["view_pdf"] = "Vis PDF";
 
@@ -1569,7 +1569,7 @@ $lang["code_reference"] = "Kodehenvisning";
 $lang["commit_url"] = "forplikte url";
 $lang["new_commits"] = "Nye forplikter";
 $lang["new_commit"] = "Ny forpliktelse";
-$lang["pushed_by"] = "Pushed by";
+$lang["pushed_by"] = "Pushet av";
 $lang["committed_by"] = "Forpliktet av";
 $lang["add_webhook_in_your_repository_at"] = "Legg til webhook i depotet ditt: ";
 $lang["webhook_listener_link"] = "Webhook lyttekobling";
@@ -1602,8 +1602,8 @@ $lang["project_tab_order_help_message"] = "Vær oppmerksom på det, vil dette fa
 $lang["project_tab_order_help_message_of_client"] = "Vær oppmerksom på det, vil dette faner vises som per klient kontakt tillatelser.";
 $lang["client_projects"] = "Prosjekter";
 
-$lang["ticket_assigned"] = "Billett tildelt";
-$lang["notification_ticket_assigned"] = "Tildelt en billett til %s";
+$lang["ticket_assigned"] = "Sak tildelt";
+$lang["notification_ticket_assigned"] = "Tildelt en sak til %s";
 
 $lang["disable_access_favorite_project_option_for_clients"] = "Deaktiver tilgangs favorittprosjektalternativ for klienter";
 $lang["disable_editing_left_menu_by_clients"] = "Deaktiver redigering av venstre meny av klienter";
@@ -1641,7 +1641,7 @@ $lang["copy_sub_tasks"] = "Kopier underoppgaver";
 $lang["can_update_only_assigned_tasks_status"] = "Kan bare oppdatere tilordnede oppgavestatus";
 
 $lang["import_leads"] = "Importer leads";
-$lang["import_lead_error_contact_name"] = "Kontakt fornavn og etternavn er begge nødvendige for å legge til en ledende kontakt.";
+$lang["import_lead_error_contact_name"] = "Både fornavn og etternavn til kontakten kreves for å legge til en kontakt for kundeemnet.";
 
 $lang["deadline_must_be_equal_or_greater_than_start_date"] = "Fristen må være lik eller større enn startdatoen.";
 
@@ -1668,9 +1668,9 @@ $lang["weekends"] = "Helger";
 $lang["invited_client_contact_signed_up"] = "Invitert klientkontakt registrert";
 $lang["notification_invited_client_contact_signed_up"] = "Invitert klientkontakt registrert.";
 
-$lang["ticket_templates"] = "Billettmaler";
-$lang["ticket_template"] = "Billett mal";
-$lang["tickets_list"] = "Billettliste";
+$lang["ticket_templates"] = "Saksmaler";
+$lang["ticket_template"] = "Saksmal";
+$lang["tickets_list"] = "Saksliste";
 $lang["add_template"] = "Legg til mal";
 $lang["edit_template"] = "Rediger mal";
 $lang["insert_template"] = "Sett inn mal";
@@ -1713,7 +1713,7 @@ $lang["paytm_checksum_hash_error_message"] = "Kunne ikke generere Checksum Hash 
 
 $lang["testing_environment"] = "Testing miljø";
 
-$lang["auto_reply_to_tickets"] = "Autosvar på billetter";
+$lang["auto_reply_to_tickets"] = "Autosvar på saker";
 
 $lang["total_time_logged"] = "Total tid logget";
 $lang["total_duration"] = "Total varighet";
@@ -1721,20 +1721,20 @@ $lang["total_duration"] = "Total varighet";
 $lang["please_upload_valid_image_files"] = "Last opp gyldige bildefiler.";
 $lang["upload_image"] = "Last opp bilde";
 $lang["item_details"] = "Varedetaljer";
-$lang["item_image_sorting_help_message"] = "Første bilde vil være standardbildet.";
+$lang["item_image_sorting_help_message"] = "Dra for å endre rekkefølgen. Det første bildet blir standardbildet.";
 $lang["show_in_client_portal"] = "Vis i klientportalen";
 $lang["showing_in_client_portal"] = "Viser i klientportalen";
 $lang["add_to_cart"] = "Legg i handlekurv";
 $lang["item_empty_message"] = "Ingen gjenstander funnet!";
 
-$lang["order"] = "Rekkefølge";
+$lang["order"] = "Ordre";
 $lang["orders"] = "Bestillinger";
 $lang["no_items_text"] = "Du har ingen varer i handlekurven!";
 $lang["process_order"] = "Behandle bestilling";
 $lang["place_order"] = "Legg inn bestilling";
 $lang["edit_item"] = "Rediger elementet";
-$lang["store"] = "butikk";
-$lang["client_can_access_store"] = "Kunden kan få tilgang til butikken?";
+$lang["store"] = "Butikk";
+$lang["client_can_access_store"] = "Kunden kan få tilgang til butikken";
 $lang["added_to_cart"] = "Lagt til i handlekurven";
 $lang["can_access_orders"] = "Kan få tilgang bestillinger?";
 
@@ -1756,7 +1756,7 @@ $lang["sales"] = "Salg";
 $lang["order_date"] = "Bestillingsdato";
 $lang["edit_order"] = "Rediger ordren";
 $lang["delete_order"] = "Slett ordren";
-$lang["show_in_order"] = "Vis i rekkefølge";
+$lang["show_in_order"] = "Vis i ordre";
 $lang["order_preview"] = "Bestill forhåndsvisning";
 $lang["order_from"] = "Bestilling fra";
 $lang["add_order"] = "Legg til ordre";
@@ -1808,17 +1808,17 @@ $lang["active_members_on_projects"] = "Aktive medlemmer på prosjekter";
 
 /* Version 2.6.1 */
 
-$lang["open_tickets_list"] = "Åpne billettliste";
+$lang["open_tickets_list"] = "Liste over åpne saker";
 
 $lang["login_attempt_failed"] = "Innloggingsforsøket mislyktes";
 $lang["profile_image_error_message"] = "Bildet skal være 200x200px.";
 
 $lang["re_captcha_info_text"] = "Før du logger ut, må du åpne et nytt nettleser og sørg for at reCAPTCHA fungerer.";
-$lang["yes_assigned_tickets_only"] = "bare Ja, tildelt billetter";
+$lang["yes_assigned_tickets_only"] = "Ja, bare tildelte saker";
 $lang["no_such_custom_field_found"] = "Ingen slike egendefinerte felt funnet.";
 $lang["open_in_google_calendar"] = "Åpne i google kalender";
 
-$lang["enable_embedded_form_to_get_tickets"] = "Aktiver innebygd skjema for å få billetter";
+$lang["enable_embedded_form_to_get_tickets"] = "Aktiver innebygd skjema for å få saker";
 $lang["submit_your_request"] = "Send inn forespørselen din";
 $lang["submit"] = "Sende inn";
 $lang["ticket_submission_message"] = "Billetten din er sendt!";
@@ -1974,7 +1974,7 @@ $lang["save_and_continue"] = "Lagre og fortsett";
 $lang["add_new_project_member"] = "Legg til nytt prosjektmedlem";
 
 $lang["field_type_time"] = "Tid";
-$lang["client_can_assign_tasks"] = "Klient kan tildele oppgaver?";
+$lang["client_can_assign_tasks"] = "Klient kan tildele oppgaver";
 $lang["can_create_lead_from_public_form"] = "Kan opprette kundeemner fra offentlig form";
 $lang["lead_html_form_code"] = "HTML-skjemakode for kundeemneoppretting";
 
@@ -2008,8 +2008,8 @@ $lang["clients_has_accepted_estimates"] = "Kunder har akseptert estimater";
 $lang["clients_has_new_estimate_requests"] = "Kunder har nye estimatforespørsler";
 $lang["clients_has_estimate_requests_in_progress"] = "Kunder har estimatforespørsler på gang";
 
-$lang["has_open_tickets"] = "Har åpne billetter";
-$lang["clients_has_open_tickets"] = "Kunder har åpne billetter";
+$lang["has_open_tickets"] = "Har åpne saker";
+$lang["clients_has_open_tickets"] = "Kunder har åpne saker";
 
 $lang["has_new_orders"] = "Har nye bestillinger";
 $lang["clients_has_new_orders"] = "Kunder har nye bestillinger";
@@ -2067,7 +2067,7 @@ $lang["use_template_from"] = "Bruk mal fra";
 $lang["print_contract"] = "Skriv ut kontrakt";
 $lang["contract_template_inserting_instruction"] = "Du mister alle ulagrede endringer ved å sette inn en mal.";
 
-$lang["ticket_info"] = "Billettinformasjon";
+$lang["ticket_info"] = "Saksinformasjon";
 
 $lang["recurring_tasks"] = "Gjentakende oppgaver";
 $lang["add_multiple_contacts"] = "Legg til flere kontakter";
@@ -2160,7 +2160,7 @@ $lang["edit_checklist_group"] = "Rediger sjekklistegruppe";
 $lang["delete_checklist_group"] = "Slett sjekklistegruppe";
 $lang["select_from_checklist_group"] = "Velg fra sjekklistegruppe";
 
-$lang["import_leaves"] = "Importer blader";
+$lang["import_leaves"] = "Importer permisjoner";
 
 $lang["import_tasks"] = "Importer oppgaver";
 
@@ -2198,7 +2198,7 @@ $lang["minutes"] = "Minutter";
 $lang["reminder_sound_volume"] = "Lydvolum for påminnelse";
 $lang["reminder_details"] = "Påminnelsesdetaljer";
 $lang["mark_as_done"] = "Merk som ferdig";
-$lang["client_can_create_reminders"] = "Klient kan opprette påminnelser?";
+$lang["client_can_create_reminders"] = "Klient kan opprette påminnelser";
 
 $lang["php_file_format_is_not_allowed"] = "PHP-filformat er ikke tillatt!";
 
@@ -2261,7 +2261,7 @@ $lang["invoice_overview"] = "Fakturaoversikt";
 
 $lang["next_reminder"] = "Neste påminnelse";
 
-$lang["new_tickets_in_last_30_days"] = "Nye billetter de siste 30 dagene";
+$lang["new_tickets_in_last_30_days"] = "Nye saker de siste 30 dagene";
 
 $lang["individual"] = "Individuell";
 
@@ -2334,7 +2334,7 @@ $lang["invoice_number"] = "Fakturanummer";
 $lang["estimate_number"] = "Estimatantall";
 $lang["order_number"] = "Ordrenummer";
 
-$lang["client_can_access_notes"] = "Klient kan få tilgang til notater?";
+$lang["client_can_access_notes"] = "Klient kan få tilgang til notater";
 
 $lang["my_tasks_overview"] = "Mine oppgaver Oversikt";
 
@@ -2494,7 +2494,7 @@ $lang["team_members_summary"] = "Sammendrag av teammedlemmer";
 $lang["created_date_wise"] = "Opprettet datomessig";
 $lang["conversion_date_wise"] = "Konverteringsdato";
 
-$lang["ticket_statistics"] = "Billettstatistikk";
+$lang["ticket_statistics"] = "Saksstatistikk";
 
 $lang["can_activate_deactivate_team_members"] = "Kan aktivere deaktivere teammedlemmer?";
 $lang["can_delete_team_members"] = "Kan slette teammedlemmer?";
@@ -2711,10 +2711,10 @@ $lang["email_subject"] = "E-postemne";
 $lang["email_content"] = "E-postinnhold";
 
 $lang["imap_email_received"] = "IMAP-e-post mottatt";
-$lang["new_ticket_created_by_imap_email"] = "Ny billett opprettet av IMAP-e-post";
+$lang["new_ticket_created_by_imap_email"] = "Ny sak fra e-post (email piping)";
 
 $lang["conditions"] = "Betingelser";
-$lang["block_ticket_creation"] = "Blokker opprettelse av billett";
+$lang["block_ticket_creation"] = "Blokker opprettelse av sak";
 $lang["if"] = "Hvis";
 
 $lang["small_letter_field"] = "______ felt";
@@ -2736,7 +2736,7 @@ $lang["select_placeholder"] = "Velg...";
 $lang["select_placeholder_type_and_press_enter"] = "Skriv inn og trykk Enter";
 
 $lang["do_something"] = "Gjør noe...";
-$lang["do_not_create_ticket"] = "Ikke lag billett";
+$lang["do_not_create_ticket"] = "Ikke lag sak";
 $lang["set_field_"] = "Sett";
 $lang["please_input_all_required_fields"] = "Vennligst skriv inn alle obligatoriske felt.";
 $lang["grid"] = "Grid";
@@ -2774,8 +2774,8 @@ $lang["support_info"] = "Støtteinfo";
 $lang["in_messages"] = "I meldinger";
 $lang["out_messages"] = "Ut meldinger";
 
-$lang["ticket_tasks"] = "Billett-oppgaver";
-$lang["has_number_of_tickets_tickets"] = "Har %s billetter";
+$lang["ticket_tasks"] = "Saksoppgaver";
+$lang["has_number_of_tickets_tickets"] = "Har %s saker";
 
 $lang["signup_and_login"] = "Registrer deg & Logg inn";
 $lang["ui"] = "UI";
@@ -2943,7 +2943,7 @@ $lang["estimate_request_prefix"] = "Prefiks for estimatforespørsel";
 
 $lang["wallet_balance"] = "Wallet-saldo";
 $lang["estimate_request_info"] = "Informasjon om forespørsel om estimat";
-$lang["the_contact_email_does_not_match_the_ticket_email"] = "Kontakt-e-postadressen samsvarer ikke med e-postadressen for billetten.";
+$lang["the_contact_email_does_not_match_the_ticket_email"] = "Kontakt-e-postadressen samsvarer ikke med e-postadressen for saken.";
 
 $lang["hide_chat_icon"] = "Skjul chat-ikonet";
 $lang["reset_window"] = "Tilbakestill vindu";
@@ -3003,5 +3003,863 @@ $lang["send_early_reminder_of_events_before"] = "Send tidlig påminnelse om hend
 $lang["send_early_reminder_of_reminders_before"] = "Send tidlig påminnelse om påminnelser før";
 $lang["send_early_reminder_of_events_before_help_message"] = "Eventuelle endringer her vil kun gjelde for nye arrangementer.";
 $lang["send_early_reminder_of_reminders_before_help_message"] = "Eventuelle endringer her vil kun gjelde for nye påminnelser.";
+
+/* Version 4.0 */
+
+$lang["enable_chatgpt"] = "Aktiver ChatGPT";
+$lang["get_your_api_key_from_here"] = "Få API-nøkkelen din herfra:";
+$lang["api_key"] = "API-nøkkel";
+$lang["model"] = "Modell";
+$lang["chatgpt_error_credentials_message"] = "ChatGPT API-nøkkelen er ugyldig.";
+
+$lang["custom_prompt"] = "Tilpasset melding";
+$lang["enter_prompt_here"] = "Skriv inn melding her...";
+
+$lang["ai_summarize"] = "Oppsummer";
+$lang["ai_improve"] = "Forbedre";
+$lang["ai_improve_selection"] = "Forbedre utvalget";
+$lang["ai_describe"] = "Beskrive";
+$lang["ai_key_points"] = "Viktige punkter";
+
+$lang["import_training_data"] = "Importer treningsdata";
+$lang["prompt"] = "Spørsmål";
+$lang["response"] = "Svar";
+$lang["base_model"] = "Basismodell";
+$lang["max_output_tokens_placeholder"] = "Skriv inn maksimalt antall tokener. La det stå tomt i det uendelige.";
+$lang["max_output_tokens"] = "Maksimalt antall tokener";
+$lang["training_failed_message"] = "Treningen mislyktes!";
+$lang["training_file"] = "Treningsfil";
+$lang["import_knowledge_base_data"] = "Importer kunnskapsbasedata";
+$lang["system_prompt"] = "Systemspørsmål";
+$lang["import"] = "Import";
+$lang["import_excel_data"] = "Importer Excel-data";
+$lang["sources"] = "Kilder";
+$lang["add_ai_agent"] = "Legg til AI-agent";
+$lang["ai_agents"] = "AI-agenter";
+$lang["ai_agent"] = "AI-agent";
+$lang["train_agent"] = "Togagent";
+$lang["edit_agent"] = "Rediger agent";
+$lang["import_text"] = "Importer tekst";
+$lang["text_snippet"] = "Tekstbit";
+$lang["start_training"] = "Start treningen";
+$lang["data_trained"] = "Datatrent";
+$lang["of"] = "av";
+$lang["import_knowledge_base_articles"] = "Importer kunnskapsbaseartikler";
+$lang["import_from_excel_file"] = "Importer fra Excel-fil";
+$lang["import_from_txt_file"] = "Importer fra txt-fil";
+$lang["input_text_prompt"] = "Inntastingstekstprompt";
+$lang["no_training_data_messgae"] = "Du har ikke lagt til noen treningsdata ennå.<br /> Vennligst legg til treningsdataene dine først!";
+$lang["temperature"] = "Temperatur";
+$lang["temperature_help_message"] = "Å sette en lavere temperatur (f.eks. 0,2) resulterer i mer konsistente og forutsigbare resultater, mens en høyere temperatur (f.eks. 1,0) fører til mer varierte og kreative responser. Velg temperaturen basert på ditt behov for pålitelighet kontra originalitet. Verdien kan variere mellom 0 og 1.";
+$lang["chatgpt_not_authorized_message"] = "ChatGPT er ikke autorisert. Vennligst autoriser ChatGPT først.";
+$lang["import_from_existing_agent"] = "Importer fra eksisterende agent";
+$lang["kb_articles_source_exists_error_message_for_agent_importing"] = "Nåværende agent har allerede en kilde til kunnskapsbaseartikler. For å importere denne agenten, må du slette den eksisterende kilden til kunnskapsbaseartikler fra nåværende agent!";
+$lang["kb_articles_source_exists_error_message"] = "Denne agenten har allerede en kilde til kunnskapsbaseartikler. Slett den eksisterende kilden til kunnskapsbaseartikler først for å importere den på nytt!";
+$lang["data_total"] = "Totalt data";
+$lang["pending_deletion"] = "Venter på sletting";
+$lang["agent_type"] = "Agenttype";
+$lang["app_action"] = "Apphandling";
+$lang["assistant"] = "Assistent";
+$lang["model_type"] = "Modelltype";
+$lang["text"] = "Tekst";
+$lang["image"] = "Bilde";
+$lang["parameters"] = "Parametere";
+$lang["all_agents"] = "Alle agenter";
+$lang["specific_agents"] = "Spesifikke agenter";
+$lang["choose_agents"] = "Velg agenter";
+$lang["app_actions"] = "Apphandlinger";
+$lang["ai_assistant"] = "AI-assistent";
+$lang["chatgpt"] = "ChatGPT";
+$lang["write_with"] = "Skriv med";
+$lang["ai_assistant_general"] = "Generelle innstillinger";
+$lang["no_ai_integration_error_message"] = "Du har ingen aktiv AI-integrasjon. Vennligst aktiver ChatGPT eller Gemini først.";
+$lang["quick_assistant"] = "Hurtigassistent";
+$lang["quick_assistant_instructions"] = "Aktiverer AI-drevne tekstbehandlingsverktøy i hele applikasjonen, inkludert funksjoner som oppsummering, beskrivelse, forbedring og tilpassede ledetekster.";
+$lang["ticket_assistant"] = "Saksassistent";
+$lang["ticket_assistant_instructions"] = "Legger til AI-assistert responsgenerering i sakssystemet.";
+$lang["ai_chatbox"] = "AI-chatboks";
+$lang["ai_chatbox_instructions"] = "Gir tilgang til AI-assistenten via et permanent chatgrensesnitt. Den er tilgjengelig fra den øverste navigasjonslinjen.";
+$lang["quick_assistant_settings"] = "Innstillinger for hurtigassistent";
+$lang["ticket_assistant_settings"] = "Innstillinger for saksassistent";
+$lang["ai_chatbox_settings"] = "Innstillinger for AI-chatboks";
+$lang["can_access_quick_assistant"] = "Kan jeg få tilgang til hurtigassistenten?";
+$lang["set_ai_assistant_permissions"] = "Angi tillatelser for AI-assistenter";
+$lang["can_access_ai_chatbox"] = "Kan man få tilgang til AI-chatboksen?";
+$lang["accessible_ai_agents"] = "Tilgjengelige AI-agenter";
+
+$lang["gemini"] = "Gemini";
+$lang["enable_gemini"] = "Aktiver Gemini";
+$lang["gemini_api_key"] = "Gemini API-nøkkel";
+$lang["enter_your_gemini_api_key"] = "Skriv inn Gemini API-nøkkelen din";
+$lang["gemini_error_credentials_message"] = "Kunne ikke autentisere med Gemini. Sjekk API-nøkkelen din.";
+$lang["ai_service"] = "AI-tjeneste";
+$lang["tts"] = "TTS (tekst-til-tale)";
+$lang["video"] = "Video";
+
+$lang["change_email_address"] = "Endre e-postadresse";
+$lang["sales_executive"] = "Salgssjef";
+
+$lang['timer_not_available_for_personal_tasks'] = "Tidtakeren er ikke tilgjengelig for personlige oppgaver.";
+$lang['timer_context_required'] = "Tidtakeren krever en gyldig kontekst.";
+
+$lang['general_task_timesheet'] = "Timeregistrering for generelle oppgaver";
+$lang['ticket_timesheet'] = "Timeregistrering for saker";
+$lang["import_max_row_limit_exceeded"] = "Den opplastede filen overskrider det maksimalt tillatte antallet rader. Maksimalt tillatte antall rader er %s.";
+
+$lang["image"] = "Bilde";
+$lang["show_item_image_in_contract_item_list"] = "Vis varebilde i kontraktsvarelisten";
+$lang["show_item_image_in_proposal_item_list"] = "Vis elementbilde i listen over forslagselementer";
+$lang["payment_flow"] = "Betalingsflyt";
+$lang["process_your_payment_to_place_the_order"] = "Behandle betalingen din for å legge inn bestillingen.";
+$lang["process_payment"] = "Behandle betaling";
+
+$lang["confirm_and_proceed_to_payment"] = "Bekreft og fortsett til betaling";
+
+$lang["contracts_expiring_soon"] = "Kontrakter utløper snart";
+$lang["ask_for_confirmation_before_ticket_reply"] = "Be om bekreftelse før du svarer på saken";
+$lang["send_ticket_reply_confirmation_message"] = "Er du sikker? Du skal sende dette svaret til klienten din.";
+
+$lang["public_holiday"] = "Offentlig fridag";
+
+$lang["client_can_access_knowledge_base_only_after_login"] = "Klienten har kun tilgang til kunnskapsbasen etter innlogging";
+$lang["knowledge_base_login_required_help_text"] = "Kunnskapsbasen er offentlig tilgjengelig med mindre du aktiverer dette alternativet.";
+
+$lang["import_max_row_limit_exceeded"] = "Den opplastede filen overskrider det maksimalt tillatte antallet rader. Maksimalt tillatte antall rader er %s.";
+
+$lang["recent_chats"] = "Nylige chatter";
+$lang["no_ai_agents_found"] = "Ingen AI-agenter funnet";
+$lang["ask_anything"] = "Spør hva som helst";
+$lang["thinking"] = "Tenkning";
+$lang["ai_agent_permission_error_message"] = "Du har ikke tilgang til denne AI-agenten.";
+$lang["mark_as_active"] = "Merk som aktiv";
+$lang["agent_status_updated"] = "Agentstatus oppdatert!";
+
+$lang["initial_ai_chat_message"] = "Hei! <br /> Hvordan kan jeg hjelpe deg?";
+
+$lang["contact_type"] = "Kontakttype";
+$lang["select_existing"] = "Velg eksisterende";
+$lang["use_existing_password"] = "Bruk eksisterende passord";
+$lang["reject_reason"] = "Avvisningsårsak";
+$lang["rejection_reason"] = "Årsak til avslag";
+
+$lang["order_id"] = "Ordre-ID";
+$lang["estimate_id"] = "Estimat-ID";
+$lang["proposal_id"] = "Forslags-ID";
+$lang["contract_id"] = "Kontrakts-ID";
+
+$lang["about"] = "Om";
+$lang["contact_us"] = "Kontakt oss";
+$lang["links"] = "Lenker";
+
+$lang["import_max_row_limit_exceeded"] = "Den opplastede filen overskrider det maksimalt tillatte antallet rader. Maksimalt tillatte antall rader er %s.";
+$lang["access_denied"] = "Adgang nektet!";
+
+$lang["social_link"] = "Sosial lenke";
+$lang["edit_footer_social_link"] = "Rediger bunntekstens sosiale lenke";
+$lang["brand_profile"] = "Merkeprofil";
+$lang["custom_column"] = "Tilpasset kolonne";
+$lang["link"] = "Lenke";
+$lang["quick_links"] = "Hurtiglenker";
+$lang["quick_link_name"] = "Navn på hurtiglenke";
+$lang["edit_footer_quick_link"] = "Rediger hurtiglenke for bunntekst";
+$lang["upload_icon"] = "Opplastingsikon";
+$lang["link_title"] = "Lenketittel";
+
+/* Version 4.1 */
+$lang["show_topmenu_in_signin_page"] = "Vis toppmenyen på påloggingssiden";
+$lang["disable_gender_input_in_clients"] = "Deaktiver kjønnsinndata i klienter";
+
+$lang["in_a_few_words_tell_us_what_your_enquiry_is_about"] = "Med noen få ord, fortell oss hva forespørselen din gjelder";
+$lang["what_can_we_help_you_with"] = "Hva kan vi hjelpe deg med?";
+$lang["provide_a_detailed_description"] = "Gi en detaljert beskrivelse";
+
+$lang["ai_service_unavailable_message"] = "AI-assistenten er ikke tilgjengelig akkurat nå. Prøv på nytt senere, eller kontakt administratoren din.";
+
+/* Version 4.2 */
+
+$lang["editable_by_admins_only"] = "Kun redigerbar av administratorer";
+$lang["parent_category"] = "Overordnet kategori";
+$lang["how_can_we_improve_this_article"] = "Hvordan kan vi forbedre denne artikkelen?";
+$lang["new_ticket_created_by_ticket_form"] = "Ny sak fra sakskjemaet";
+$lang["move_to_left_section"] = "Flytt til venstre seksjon";
+$lang["move_to_right_panel"] = "Flytt til høyre panel";
+
+$lang["enter_a_number"] = "Vennligst skriv inn et gyldig nummer.";
+$lang["store_item_not_available"] = "Denne varen er ikke lenger tilgjengelig. Vennligst fjern den fra handlekurven:";
+$lang["digital_delivery"] = "Digital levering";
+$lang["digital_delivery_help_message"] = "Kjøpere får disse filene og instruksjonene på bestillingssiden etter betaling.";
+$lang["delivery_instructions"] = "Leveringsinstruksjoner";
+$lang["delivery_instructions_placeholder"] = "F.eks. nedlastingslenke, installasjonstrinn, hvordan aktivere";
+$lang["downloadable_files"] = "Nedlastbare filer";
+$lang["delivery_details"] = "Leveringsdetaljer";
+$lang["delivery_details_added"] = "Leveringsdetaljer lagt til";
+$lang["order_item_delivery_details_placeholder"] = "F.eks. lisensnøkkel, innloggingsdetaljer, serverinformasjon";
+$lang["order_item_delivery_details_help_message"] = "Kun for denne bestillingen. Synlig for klienten etter at leveransene er frigitt.";
+$lang["downloads"] = "Nedlastinger";
+$lang["released"] = "Utgitt";
+$lang["not_released"] = "Ikke utgitt";
+$lang["deliverables_released_message"] = "Utgitt til klienten kl.";
+$lang["deliverable_not_available"] = "Ikke tilgjengelig";
+$lang["deliverables_paid_not_released_message"] = "Ordren er betalt, men leveransen er ikke frigitt.";
+$lang["deliverables_release_after_payment_message"] = "Frigis automatisk når ordrefakturaen er fullt betalt. Du kan også frigi dem manuelt.";
+$lang["deliverables_available_after_payment_message"] = "Nedlastinger og leveringsdetaljer vil være tilgjengelige her etter betaling.";
+$lang["release_deliverables"] = "Utgivelse til klient";
+$lang["withhold_deliverables"] = "Tilbakeholdelse fra klienten";
+$lang["renewal"] = "Fornyelse";
+$lang["buyer_inputs"] = "Kjøperinnspill";
+$lang["buyer_inputs_help_message"] = "Informasjon kjøperen oppgir når han/hun legger denne varen i handlekurven. F.eks. domenenavn.";
+$lang["add_buyer_input"] = "Legg til innspill fra kjøperen";
+$lang["checkout_field_title_placeholder"] = "Eks: Domenenavn";
+$lang["checkout_field_options_placeholder"] = "Kommaseparerte alternativer. F.eks. USA, Europa, Asia";
+$lang["item_checkout_fields_help_message"] = "Vennligst oppgi følgende informasjon.";
+$lang["optional"] = "Valgfri";
+$lang["unlimited"] = "Ubegrenset";
+$lang["fixed_quantity"] = "Fast mengde";
+$lang["fixed_quantity_help_message"] = "Kjøpere kan ikke endre antallet. F.eks. programvarelisens.";
+$lang["item_recurring_help_message"] = "Ordrefakturaen dekker den første perioden. Etter at den er betalt, opprettes et abonnement for å fakturere de neste periodene.";
+$lang["item_cycles_help_message"] = "Totalt antall faktureringsperioder inkludert den første. La stå tomt i ubegrenset tid.";
+$lang["order_summary"] = "Ordresammendrag";
+$lang["order_payment_cart_kept_message"] = "Handlekurven din beholdes til betalingen er fullført.";
+$lang["one_order_waiting_for_payment"] = "1 bestilling venter på betaling";
+$lang["orders_waiting_for_payment"] = "%s bestillinger venter på betaling";
+$lang["pay_now"] = "Betal nå";
+$lang["billed_daily"] = "Faktureres daglig";
+$lang["billed_weekly"] = "Faktureres ukentlig";
+$lang["billed_monthly"] = "Faktureres månedlig";
+$lang["billed_yearly"] = "Faktureres årlig";
+$lang["billed_every"] = "Faktureres hver %s";
+$lang["total_payments_count"] = "%s betalinger";
+$lang["recurring_item_client_message"] = "Gjentakende element. Du betaler for den første perioden nå; de neste periodene faktureres automatisk.";
+$lang["recurring_items_in_order_message"] = "Bestillingen din har gjentakende varer. Du betaler for den første perioden nå; de neste periodene faktureres automatisk.";
+$lang["add_this_item_from_store_message"] = "Denne varen trenger litt informasjon fra deg. Vennligst legg den til fra butikken.";
+$lang["online_payment_not_available_message"] = "Nettbetaling er ikke tilgjengelig akkurat nå. Ta kontakt med oss ​​for å fullføre bestillingen.";
+
+$lang["online_payment_verification_failed_message"] = "Vi kunne ikke bekrefte betalingen din. Hvis du ble belastet, kan du kontakte oss med denne transaksjons-ID-en:";
+$lang["online_payment_pending_message"] = "Betalingen din venter på behandling. Den legges til når betalingsleverandøren bekrefter den.";
+$lang["online_payment_failed_message"] = "Betalingen ble ikke fullført.";
+$lang["online_payment_not_allowed_message"] = "Nettbetaling er ikke tilgjengelig for kontoen din. Ta kontakt med oss.";
+
+$lang["show_item_details_in"] = "Vis varedetaljer i";
+$lang["modal"] = "Modal";
+$lang["details_page"] = "Detaljside";
+$lang["item_page_content"] = "Sideinnhold";
+$lang["item_page_content_help_message"] = "Fullstendige detaljer vises på varesiden. Beskrivelsen brukes fortsatt i handlekurven, bestillinger og fakturaer.";
+$lang["back_to_store"] = "Tilbake til butikken";
+
+$lang["enable_store_item_comments"] = "Aktiver kommentarer på elementer";
+$lang["enable_store_item_reviews"] = "Aktiver anmeldelser av varer";
+$lang["store_feedback_details_page_required_message"] = "Sett «Vis varedetaljer i» til «Detaljside» for å bruke kommentarer og anmeldelser.";
+$lang["store_reviews"] = "Anmeldelser";
+$lang["store_reviews_count"] = "%s anmeldelser";
+$lang["store_one_review"] = "1 anmeldelse";
+$lang["store_team_badge"] = "Team";
+$lang["store_write_a_reply"] = "Skriv et svar...";
+$lang["store_comment_signin_message"] = "Logg inn for å skrive en kommentar";
+$lang["store_comment_hidden"] = "Skjult";
+$lang["store_hide_comment"] = "Skjul fra offentligheten";
+$lang["store_show_comment"] = "Vis for offentligheten";
+$lang["store_no_comments_message"] = "Ingen kommentarer ennå.";
+$lang["store_write_a_review"] = "Vurder denne varen og fortell andre hva du synes.";
+$lang["store_edit_your_review"] = "Rediger anmeldelsen din";
+$lang["store_your_review"] = "Din anmeldelse";
+$lang["store_review_placeholder"] = "Skriv din anmeldelse (valgfritt)";
+$lang["store_review_signin_message"] = "Logg inn for å skrive en anmeldelse";
+$lang["store_no_reviews_message"] = "Ingen anmeldelser ennå.";
+$lang["store_review_reply_placeholder"] = "Skriv et svar på denne anmeldelsen";
+$lang["store_review_rating_required"] = "Vennligst velg en vurdering.";
+$lang["store_review_only_clients_message"] = "Bare kunder kan vurdere varer.";
+$lang["store_review_only_buyers_message"] = "Du kan se gjennom denne varen etter at bestillingen din er levert.";
+$lang["store_review_already_submitted_by_client"] = "Noen fra bedriften din har allerede anmeldt denne varen.";
+$lang["store_item_comment_created"] = "Lagervare kommentert";
+$lang["store_item_comment_replied"] = "Kommentar til vare i butikken besvart";
+$lang["store_item_review_submitted"] = "Butikkvare anmeldt";
+$lang["store_item_review_replied"] = "Anmeldelse av vare i butikken svarte";
+$lang["notification_store_item_comment_created"] = "Kommenterte en vare i butikken.";
+$lang["notification_store_item_comment_replied"] = "Svarte på en kommentar om en vare i butikken.";
+$lang["notification_store_item_review_submitted"] = "Anmeldte en vare i butikken.";
+$lang["notification_store_item_review_replied"] = "Svarte på anmeldelsen din.";
+$lang["store_item_managers"] = "Butikksjefer";
+$lang["store_item_comment_participants"] = "Kommentardeltakere";
+$lang["store_item_reviewer"] = "Anmelder";
+
+$lang["store_image_ratio"] = "Bildeforhold i butikken";
+$lang["store_image_size_recommendation"] = "Anbefalt bildestørrelse: %s (%s-forhold).";
+
+$lang["buy_now"] = "Kjøp nå";
+$lang["store_page_button"] = "Knapp for butikkside";
+
+$lang["store_banner"] = "Butikkbanner";
+$lang["store_banner_image"] = "Bannerbilde";
+$lang["html_content"] = "HTML-innhold";
+$lang["store_banner_html_help_message"] = "HTML med en &lt;style&gt;-tagg kan brukes. Stiler gjelder bare inne i banneret. Skript fjernes.";
+
+$lang["store_banner_width"] = "Bannerbredde";
+$lang["store_banner_width_items"] = "Samme som varene";
+$lang["store_banner_width_full"] = "Full bredde";
+
+$lang["cart"] = "Handlekurv";
+$lang["your_details"] = "Dine opplysninger";
+$lang["enable_order_note"] = "Aktiver merknad på bestilling";
+$lang["enable_order_note_help_message"] = "Når dette er deaktivert, kan ikke klienter legge til notater eller filer, og påloggede klienter hopper over trinnet Dine opplysninger.";
+
+$lang["invoice_by_provider"] = "Faktura fra leverandør";
+$lang["invoice_by_provider_help_text"] = "Slå på hvis betalingsleverandøren sender fakturaen til kjøperen. Butikkbestillinger betalt med denne metoden vil ikke motta en faktura her.";
+$lang["invoice_sent_by_payment_provider"] = "Fakturaen sendes av betalingsleverandøren.";
+$lang["transaction_id"] = "Transaksjons-ID";
+$lang["invoice_number_sequence_per_company"] = "Separat fakturanummer for hvert selskap";
+$lang["invoice_number_sequence_per_company_help_text"] = "Hvert selskap får sin egen sekvens. Eksisterende fakturaer endres ikke.";
+
+$lang["store_pause_checkout"] = "Sett betalingen på pause";
+$lang["store_pause_checkout_help_message"] = "Kunder og besøkende kan bla gjennom butikken, men kan ikke legge inn eller betale bestillinger. Teammedlemmer kan fortsatt bestille.";
+$lang["store_resume_checkout_at"] = "Gjenoppta betalingen på";
+$lang["store_resume_checkout_at_help_message"] = "La det stå tomt for å holde det på pause til du slår det av.";
+$lang["store_checkout_paused_title"] = "Betalingen er satt på pause et øyeblikk";
+$lang["store_checkout_paused_default_message"] = "Nye bestillinger er satt på pause for vedlikehold. Prøv igjen senere.";
+$lang["store_checkout_paused_cart_note"] = "Handlekurven din er lagret.";
+$lang["store_checkout_paused_staff_notice"] = "Betalingen er satt på pause for kunder og besøkende. Du kan fortsatt legge inn bestillinger.";
+$lang["store_checkout_expected_back_at"] = "Forventet tilbake:";
+$lang["store_checkout_time_left"] = "omtrent %s igjen";
+$lang["store_checkout_hours_short"] = "h";
+$lang["store_checkout_minutes_short"] = "m";
+$lang["store_checkout_try_again"] = "Prøv igjen";
+
+$lang["store_settings_access"] = "Butikktilgang";
+$lang["store_settings_checkout"] = "Kasse og betaling";
+$lang["store_settings_checkout_description"] = "Hvordan bestillinger legges inn og betales.";
+$lang["store_settings_store_page"] = "Butikkside";
+$lang["store_settings_maintenance"] = "Vedlikehold";
+$lang["store_settings_maintenance_description"] = "Stopp nye bestillinger en stund.";
+
+$lang["ai_agent_action_not_allowed_message"] = "Beklager, jeg kan ikke utføre denne handlingen.";
+
+$lang["import_from_url"] = "Importer fra URL";
+$lang["import_from_url_help_message"] = "En nettside eller sitemap.xml. Bare offentlige sider på samme nettsted leses.";
+$lang["link_depth"] = "Lenkedybde";
+$lang["link_depth_0"] = "Bare denne siden";
+$lang["link_depth_1"] = "Denne siden og sidene den lenker til (anbefales)";
+$lang["link_depth_2"] = "2 nivåer av lenker";
+$lang["link_depth_3"] = "3 nivåer av lenker";
+$lang["max_pages"] = "Maksimalt antall sider";
+$lang["max_pages_help_message"] = "Opptil 50 sider. Importen stopper etter 2 minutter.";
+$lang["only_pages_under_this_path"] = "Bare sider under denne banen";
+$lang["url_import_result_message"] = "%s sider importert, %s hoppet over. Start opplæringen for å bruke dem.";
+$lang["invalid_url"] = "URL-en er ikke gyldig.";
+$lang["url_port_not_allowed"] = "Bare standard webporter (80 og 443) er tillatt.";
+$lang["url_not_public"] = "URL-en er ikke et offentlig nettsted.";
+$lang["url_could_not_be_reached"] = "Siden kunne ikke lastes inn.";
+$lang["url_content_too_large"] = "Siden er for stor.";
+$lang["url_content_type_not_supported"] = "URL-en er ikke en nettside.";
+$lang["url_too_many_redirects"] = "URL-en har for mange omdirigeringer.";
+$lang["blocked_by_robots_txt"] = "Nettstedet tillater ikke lesing av denne siden (robots.txt).";
+$lang["redirected_to_another_site"] = "URL-en omdirigerer til et annet nettsted.";
+$lang["no_pages_found"] = "Ingen side med lesbar tekst ble funnet.";
+$lang["invalid_sitemap"] = "Nettstedskartet er ikke gyldig.";
+
+$lang["ai_triage"] = "AI-triage";
+$lang["ai_summary"] = "AI-sammendrag";
+$lang["ai_suggested_reply"] = "Foreslått svar";
+$lang["ai_suggested_changes"] = "Foreslåtte endringer";
+$lang["insert_into_reply"] = "Sett inn i svaret";
+$lang["ai_no_suggestions"] = "AI-en har ingen forslag til denne saken.";
+$lang["ai_ticket_triage"] = "AI-saksortering";
+$lang["ai_ticket_triage_instructions"] = "Foreslå sakstype, etiketter, mottaker og et svar. Brukes også av saksautomatiseringer.";
+$lang["ai_ticket_triage_agent_help"] = "Agentens instruksjoner brukes også.";
+$lang["ai_receipt_scan"] = "AI-kvitteringsskanning";
+$lang["ai_receipt_scan_instructions"] = "Fyll ut utgiftsskjemaet fra et bilde eller en PDF-fil av en kvittering.";
+$lang["ai_receipt_scan_agent_help"] = "Bare aktive agenter med en modell som kan lese bilder og PDF-filer er oppført.";
+$lang["ai_feature_agent_not_suitable"] = "Denne agenten kan ikke brukes til denne funksjonen.";
+$lang["ai_model_text_only"] = "kun tekst";
+$lang["ai_scan_receipt"] = "Skann kvittering";
+$lang["ai_scan_receipt_help"] = "Fyll ut skjemaet fra et kvitteringsbilde eller en PDF";
+$lang["ai_receipt_file_error"] = "Last opp en JPG-, PNG-, WEBP-, GIF- eller PDF-fil på opptil 10 MB.";
+$lang["ai_receipt_scanned"] = "Skjemaet fylles ut fra kvitteringen. Vennligst sjekk verdiene før du lagrer.";
+$lang["ai_receipt_currency_warning"] = "Kvitteringsvalutaen er %s.";
+$lang["new_ticket_created"] = "Ny sak opprettet";
+$lang["ai_set_ticket_type"] = "AI: angi sakstype";
+$lang["ai_add_ticket_labels"] = "AI: legg til etiketter";
+$lang["ai_assign_ticket"] = "AI: tilordne til en av";
+$lang["ai_add_ticket_note"] = "AI: legg til et notat med sammendrag og svar";
+
+$lang["create_a_ticket"] = "Opprett en sak";
+$lang["visitor"] = "Besøkende";
+
+$lang["ai_chat"] = "AI-chat";
+$lang["ai_chats"] = "AI-chatter";
+$lang["ai_chat_ask_us"] = "Spør oss";
+$lang["ai_chat_choose_an_assistant"] = "Velg hvem du vil chatte med.";
+$lang["ai_chat_talk_to_a_person"] = "Snakk med en person";
+$lang["ai_chat_start_new_chat"] = "Start en ny chat";
+$lang["ai_chat_team_member_will_reply"] = "Et teammedlem vil svare i denne chatten.";
+$lang["ai_chat_no_answer_message"] = "Beklager, jeg fant ikke svar på det.";
+$lang["ai_chat_human_request_message"] = "Jada, teamet vårt kan hjelpe deg med det.";
+$lang["ai_chat_related_articles"] = "Disse artiklene kan hjelpe:";
+$lang["ai_chat_choose_an_option"] = "Du kan også velge et alternativ nedenfor.";
+$lang["ai_chat_transferred_message"] = "Jeg har sendt denne chatten videre til %s. De vil svare her snart.";
+$lang["ai_chat_ticket_created_message"] = "%s er opprettet. Teamet vårt vil svare på det snart.";
+$lang["ai_chat_transcript"] = "Denne saken ble opprettet fra en AI-chat. Chatteutskrift:";
+$lang["ai_chat_too_many_messages"] = "Du har sendt for mange meldinger. Prøv igjen senere.";
+$lang["ai_chat_enter_your_email"] = "Vennligst skriv inn navn og e-postadresse, slik at teamet vårt kan nå deg.";
+$lang["ai_chat_visitors"] = "Offentlige besøkende";
+$lang["ai_chat_customer"] = "Kunde";
+$lang["ai_chat_last_activity"] = "Siste aktivitet";
+$lang["ai_chat_status_active"] = "AI-svar";
+$lang["ai_chat_status_transferred"] = "Med teamet";
+$lang["ai_chat_status_closed"] = "Lukket";
+$lang["ai_chat_write_a_reply"] = "Skriv et svar til kunden...";
+$lang["ai_chat_reply_help"] = "Svaret ditt stopper AI-en i denne chatten.";
+$lang["ai_chat_send_reply"] = "Sende";
+$lang["ai_chat_transfer_to"] = "Overfør til";
+$lang["ai_chat_return_to_ai"] = "La AI-en svare igjen";
+$lang["ai_chat_close_chat"] = "Lukk chatten";
+$lang["ai_chat_improve_answer"] = "Forbedre svaret";
+$lang["ai_chat_improve_answer_help"] = "Skriv det riktige svaret. Det lagres som treningsdata for %s.";
+$lang["ai_chat_customer_question"] = "Kundens spørsmål";
+$lang["ai_chat_correct_answer"] = "Riktig svar";
+$lang["ai_chat_feedback_help"] = "Klikk «Forbedre svaret» under et AI-svar for å lære opp agenten.";
+$lang["ai_chat_feedback_trained"] = "Svaret lagres, og agenten er opplært med det.";
+$lang["ai_chat_feedback_saved_not_trained"] = "Svaret er lagret. Lær opp agenten til å bruke det.";
+
+$lang["ai_customer_chat"] = "Klient- og offentlig chat";
+$lang["ai_customer_chat_instructions"] = "La kunder og besøkende på nettstedet chatte med AI-agenter.";
+$lang["ai_customer_chat_view_chats"] = "Se chatter";
+$lang["ai_customer_chat_access"] = "Hvem kan chatte";
+$lang["ai_customer_chat_access_description"] = "Slå på chatten for klienter, besøkende eller begge deler, og velg agentene deres.";
+$lang["ai_customer_chat_client_agents"] = "Klientportal";
+$lang["ai_customer_chat_client_agents_help"] = "Vist i klientportalen.";
+$lang["ai_customer_chat_public_agents"] = "Offentlige besøkende";
+$lang["ai_customer_chat_public_agents_help"] = "Vises på offentlige sider (pålogging, butikk, kunnskapsbase).";
+$lang["ai_customer_chat_fallback"] = "Når AI-en ikke kan svare";
+$lang["ai_customer_chat_fallback_description"] = "Brukes også når kunden spør etter en person.";
+$lang["ai_customer_chat_suggest_kb_articles"] = "Foreslå kunnskapsbaseartikler";
+$lang["ai_customer_chat_offer_ticket"] = "Tilby å opprette en sak";
+$lang["ai_customer_chat_module_disabled"] = "Modulen er deaktivert.";
+$lang["ai_customer_chat_offer_transfer"] = "Tilby å snakke med en person";
+$lang["ai_customer_chat_offer_transfer_help"] = "Et teammedlem svarer i samme chat.";
+$lang["ai_customer_chat_transfer_to"] = "Standard teammedlem";
+$lang["ai_customer_chat_transfer_client_chats_to_manager"] = "Overfør klientchatter til klientens leder";
+$lang["ai_customer_chat_transfer_client_chats_to_manager_help"] = "Bruker kundebehandleren eller eieren, ellers standard teammedlem.";
+$lang["ai_customer_chat_review"] = "Anmeldelse";
+$lang["ai_customer_chat_review_description"] = "Administratorer og anmeldere ser alle chatter, svarer på og forbedrer svar. Andre ser bare chatter som er overført til dem.";
+$lang["ai_customer_chat_reviewers"] = "Anmeldere";
+$lang["ai_customer_chat_select_agents"] = "Vennligst velg minst én agent.";
+$lang["ai_customer_chat_select_agents_for_type"] = "Vennligst velg agentene for hver chat du har aktivert.";
+$lang["ai_customer_chat_enable_client_chat"] = "Aktiver klientchat";
+$lang["ai_customer_chat_enable_visitor_chat"] = "Aktiver besøkendechat";
+$lang["ai_customer_chat_client_chat"] = "Klientchat";
+$lang["ai_customer_chat_visitor_chat"] = "Besøkende chat";
+$lang["ai_customer_chat_on"] = "På";
+$lang["ai_customer_chat_off"] = "Av";
+$lang["unread"] = "Ulest";
+$lang["ai_customer_chat_select_transfer_to"] = "Vennligst velg standard teammedlem.";
+
+$lang["ai_chat_transferred"] = "AI-chat overført";
+$lang["ai_chat_customer_replied"] = "Kunden svarte i AI-chat";
+$lang["notification_ai_chat_transferred"] = "Overførte en AI-chat til %s.";
+$lang["notification_ai_chat_customer_replied"] = "Sendte en ny melding i en AI-chat.";
+$lang["ai_chat_assignee"] = "Tildelt teammedlem";
+$lang["x_min_ago"] = "for %s minutter siden";
+$lang["x_h_ago"] = "for %sh siden";
+
+$lang["online"] = "På nett";
+$lang["last_seen"] = "Sist sett";
+$lang["tenure"] = "Ansettelsesperiode";
+$lang["x_year"] = "%s år";
+$lang["x_years"] = "%s år";
+$lang["x_month"] = "%s måned";
+$lang["x_months"] = "%s måneder";
+$lang["less_than_a_month"] = "Mindre enn en måned";
+$lang["change_photo"] = "Endre bilde";
+
+$lang["image_size_error_message"] = "Bildet skal være %s.";
+$lang["remove_picture"] = "Fjern bilde";
+$lang["profile_picture"] = "Profilbilde";
+
+$lang["order_details"] = "Ordredetaljer";
+$lang["submit_order"] = "Send inn bestilling";
+$lang["confirm_and_pay"] = "Bekreft og betal";
+$lang["confirm_and_pay_with"] = "Bekreft og betal med %s";
+$lang["no_online_payment_method_available"] = "Ingen online betalingsmåte er tilgjengelig for denne bestillingen. Ta kontakt med oss.";
+
+$lang["enable_item_taxes"] = "Aktiver vareavgifter";
+$lang["enable_item_taxes_help_message"] = "Legg til opptil to avgifter på hver vare. De kopieres til fakturaen sammen med varen.";
+$lang["item_tax_code_label"] = "Etikett for vareavgiftskode";
+$lang["item_tax_code_label_help_message"] = "Viser et felt for skattekode på varer og fakturalinjer. La det stå tomt for å skjule det.";
+$lang["item_tax_code_label_placeholder"] = "Eks: HSN/SAC";
+$lang["item_taxes"] = "Vareavgifter";
+$lang["apply_invoice_taxes"] = "Bruk fakturaavgifter";
+$lang["apply_invoice_taxes_help_message"] = "Legger til fakturaavgiftene på denne linjen, oppå vareavgiftene.";
+
+$lang["shortcut"] = "Snarvei";
+$lang["unpaid_invoices"] = "Ubetalte fakturaer";
+$lang["recent_payments"] = "Nylige betalinger";
+$lang["recent_orders"] = "Nylige bestillinger";
+$lang["recent_announcements"] = "Nylige kunngjøringer";
+$lang["view_all"] = "Se alle";
+$lang["support"] = "Støtte";
+
+$lang["search_widgets"] = "Søk etter widgeter";
+$lang["custom_widget"] = "Tilpasset widget";
+$lang["add_to_dashboard"] = "Legg til i dashbordet";
+$lang["remove_from_dashboard"] = "Fjern fra dashbordet";
+$lang["delete_row"] = "Slett rad";
+$lang["team_and_time"] = "Lag og tid";
+$lang["clients_and_leads"] = "Kunder og potensielle kunder";
+$lang["planning"] = "Planlegging";
+$lang["navigation"] = "Navigasjon";
+$lang["custom_widgets"] = "Tilpassede widgeter";
+$lang["choose_row_layout"] = "Velg et radoppsett";
+$lang["widget_library_help_message"] = "Dra en widget inn i en kolonne, eller klikk på + for å legge den til.";
+$lang["empty_dashboard_editor_message"] = "Dette dashbordet er tomt. Velg et radoppsett nedenfor, og legg deretter til widgeter.";
+$lang["project_management"] = "Prosjektledelse";
+
+$lang["add_custom_link"] = "Legg til en tilpasset lenke";
+$lang["edit_custom_link"] = "Rediger tilpasset lenke";
+$lang["drag_to_reorder"] = "Dra for å endre rekkefølgen";
+$lang["social_links_settings_help"] = "Slå på de sosiale lenkene brukere kan legge til i profilene sine. Dra for å endre rekkefølgen. Brukes også til bunnteksten.";
+$lang["social_link_icon_help"] = "Kvadratisk SVG eller PNG, vist med 16 x 16 piksler.";
+$lang["social_link_icon_required"] = "Vennligst last opp et ikon.";
+$lang["no_social_links_enabled"] = "Ingen sosiale lenker er aktivert. Slå dem på i Innstillinger &gt; Sosiale lenker.";
+$lang["manage_social_links"] = "Administrer sosiale lenker";
+$lang["social_links_profile_help"] = "Legg til lenkene til den fullstendige profilen. La stå tomt for å skjule.";
+$lang["invalid_social_link"] = "Lenken %s er ikke gyldig. Legg til en sikker lenke som %s";
+$lang["menu"] = "Meny";
+$lang["home"] = "Hjem";
+$lang["ai"] = "AI";
+$lang["allow_code_files_in_tickets"] = "Tillat PHP-filer i saker";
+$lang["allow_code_files_in_tickets_help_message"] = "Lagret som rene tekstfiler. De kan bare lastes ned, aldri kjøres.";
+
+$lang["old_price"] = "Gammel pris";
+$lang["old_price_help_message"] = "Vises overstreket når den er høyere enn kursen.";
+$lang["show_store_item_sales_count"] = "Vis salgstall";
+$lang["show_store_items_by_category"] = "Vis varer etter kategori";
+$lang["store_one_sale"] = "1 salg";
+$lang["store_sales_count"] = "%s salg";
+$lang["store_grid_columns"] = "Rutenettkolonner";
+
+$lang["store_options"] = "Butikkalternativer";
+$lang["available_in_store"] = "Tilgjengelig i butikken";
+$lang["not_available_in_store"] = "Ikke tilgjengelig i butikk";
+
+$lang["featured"] = "Fremhevet";
+$lang["store_featured_items"] = "Utvalgte elementer";
+$lang["show_store_featured_items"] = "Vis utvalgte elementer";
+
+$lang["store_item_details_info"] = "Informasjon under knappene";
+$lang["store_item_details_info_help_message"] = "Vises på siden med varedetaljer. HTML- og fjærikoner kan brukes.";
+
+$lang["custom_field_group_clients_leads"] = "Kunder og potensielle kunder";
+$lang["custom_field_group_projects_work"] = "Prosjekter og arbeid";
+$lang["cf_visibility_document_note"] = "Vises på dokumenter, slik at det er synlig for alle som kan se dokumentet.";
+$lang["cf_style_stacked"] = "Stablet";
+$lang["cf_style_highlight"] = "Fremhev";
+$lang["cf_additional_info"] = "Tilleggsinformasjon";
+$lang["cf_position_invoice_right_panel"] = "Faktura høyre panel";
+$lang["cf_position_invoice_below_document"] = "Under fakturaen";
+$lang["cf_position_item_below_description"] = "Under beskrivelsen";
+$lang["cf_position_item_below_buy_button"] = "Under kjøpsknappen";
+$lang["cf_position_item_info_list"] = "Liste over vareinformasjon";
+$lang["cf_position_item_details_tab"] = "Detaljer-fanen";
+
+$lang["use_default_email_settings"] = "Bruk standard e-postinnstillingene";
+$lang["ticket_email_settings_help_message"] = "Send e-poster om saker fra en annen e-postadresse.";
+
+$lang["import_articles"] = "Importer artikler";
+$lang["html_files"] = "HTML-filer";
+$lang["import_articles_help_message"] = "Én artikkel per fil. Tittelen kommer fra sidetittelen, første h1 eller filnavnet.";
+$lang["articles_import_result_message"] = "%s artikler importert, %s hoppet over.";
+
+$lang["hide_fields_on_ticket_embedded_form"] = "Skjul felt fra det innebygde skjemaet";
+$lang["default_ticket_type"] = "Standard sakstype";
+$lang["success_message"] = "Vellykket melding";
+$lang["ticket_form_shortcode_help_message"] = "For å vise dette skjemaet på en side, legg til {TICKET_FORM} i sideinnholdet. Bruk {TICKET_FORM hide_title=1 ticket_type_id=2} for å skjule overskriften eller for å velge en sakstype.";
+
+$lang["email_log"] = "E-postlogg";
+$lang["email_logs"] = "E-postlogger";
+$lang["cc"] = "Kredittkort";
+$lang["bcc"] = "Blindkopi";
+$lang["reply_to"] = "Svar til";
+$lang["email_log_message_hidden"] = "Ikke lagret fordi den har et passord eller en sikker lenke.";
+$lang["system"] = "System";
+
+$lang["delivered"] = "Levert";
+
+$lang["lead_contact_exists_on_client"] = "%s er allerede en kontakt av %s.";
+$lang["merge_into_client"] = "Slå sammen med %s";
+$lang["merge_lead_into_client_help_message"] = "Flytter denne potensielle kundens kontakter, filer, notater, oppgaver, hendelser, estimater, forslag og kontrakter til klienten og fjerner potensielle kunden. Bare klientens tomme felt fylles ut.";
+
+$lang["ticket_from_client_contact_email"] = "Ny sak fra e-postadressen til en klientkontakt (ikke pålogget)";
+$lang["email_authentication"] = "E-postautentisering (DMARC/DKIM/SPF)";
+$lang["email_authentication_passed"] = "Bestått";
+$lang["email_authentication_failed"] = "Ikke bestått";
+$lang["email_authentication_unknown"] = "Ukjent";
+$lang["email_authentication_not_passed"] = "Ikke bestått / Ukjent";
+$lang["ticket_source"] = "Sakskilde";
+$lang["ticket_source_email"] = "E-post";
+$lang["ticket_source_ticket_form"] = "Sakskjema";
+$lang["link_ticket_to_client"] = "Koble saken til klienten";
+$lang["do_not_link_ticket_to_client"] = "Ikke koble saken til klienten";
+$lang["create_lead_from_sender"] = "Koble saken til avsenderens potensielle kunde (opprett en ny potensiell kunde hvis ingen)";
+$lang["link_ticket_to_existing_lead_of_sender"] = "Koble saken til avsenderens eksisterende potensielle kunde";
+$lang["link_ticket_to_client_or_lead_of_sender"] = "Koble saken til avsenderens klient, ellers deres potensielle kunde, ellers en ny potensiell kunde";
+$lang["create_lead_if_sender_is_new"] = "Opprett en ny potensiell kunde hvis avsenderen ikke er en klient eller potensiell kunde (ellers lar du saken være ukoblet)";
+$lang["automation_no_conditions_help"] = "Ingen betingelser: handlingene kjøres hver gang.";
+$lang["link_to_existing_lead"] = "Lenke til eksisterende potensiell kunde";
+$lang["link_to_new_lead"] = "Lenke til ny potensiell kunde";
+$lang["link_to_this_lead"] = "Lenke til denne potensielle kunden";
+$lang["unlink_lead"] = "Fjern tilknytning til potensiell kunde";
+$lang["ticket_email_belongs_to_client_contact"] = "Denne e-posten tilhører %s på %s.";
+$lang["ticket_email_belongs_to_lead"] = "Denne e-postadressen tilhører potensielle kunder %s.";
+$lang["link_to_this_client"] = "Lenke til denne klienten";
+$lang["verified_sender"] = "Verifisert avsender";
+$lang["unverified_sender"] = "Ubekreftet avsender";
+$lang["verified_sender_help_message"] = "Avsenderens domene bestod DMARC, DKIM eller SPF.";
+$lang["unverified_sender_help_message"] = "Avsenderens domene ble ikke godkjent for DMARC, DKIM eller SPF. Avsenderen eier kanskje ikke denne e-postadressen.";
+$lang["ticket_reply_by_email"] = "Svar på en sak via e-post";
+$lang["save_reply_as_new_ticket"] = "Ikke legg til svaret i saken, lagre det som en ny sak.";
+
+$lang["enable_ticket_live_updates_via_pusher"] = "Aktiver live saksoppdateringer";
+$lang["enable_ticket_live_updates_via_pusher_help_message"] = "Vis nye saker og svar uten å laste inn siden på nytt.";
+$lang["ticket_has_new_reply"] = "Denne saken har et nytt svar.";
+$lang["check_new_reply_before_sending"] = "Et nytt svar har kommet. Vennligst sjekk det før du sender ditt.";
+$lang["new_ticket_received"] = "Ny sak mottatt.";
+
+$lang["enable_pusher"] = "Aktiver pusher";
+$lang["enable_pusher_help_message"] = "Push-varsler og liveoppdateringer fungerer uten Pusher. Slå på dette bare for å bruke Pusher i stedet.";
+
+$lang["add_video_link"] = "Legg til videolenke";
+$lang["video_link_placeholder"] = "YouTube-, Vimeo-, Loom- eller Dailymotion-lenke";
+$lang["wishlist"] = "Ønskeliste";
+$lang["add_to_wishlist"] = "Legg til i ønskelisten";
+$lang["remove_from_wishlist"] = "Fjern fra ønskelisten";
+$lang["enable_store_wishlist"] = "Aktiver ønskeliste";
+$lang["enable_store_wishlist_help"] = "Klienter kan merke elementer med et hjerte og se dem i ønskeliste-dashbordwidgeten.";
+$lang["no_wishlist_items"] = "Ingen varer på ønskelisten din ennå.";
+$lang["go_to_store"] = "Butikk";
+$lang["too_many_attempts"] = "For mange forsøk. Prøv igjen senere.";
+$lang["import_preview_rows_info"] = "Viser %s av %s rader: de første radene og radene med feil. Alle rader er sjekket og vil bli importert.";
+$lang["color"] = "Farge";
+$lang["transparent_top_menu"] = "Gjennomsiktig bakgrunn";
+
+$lang["expanded_messages"] = "Utvidede meldinger";
+$lang["last_message"] = "Siste melding";
+$lang["last_received_messages"] = "Sist mottatte meldinger";
+
+$lang["check_your_email"] = "Sjekk e-posten din";
+$lang["signup_verification_link_sent"] = "Vi har sendt en bekreftelseslenke til {EMAIL}. Åpne lenken for å fullføre opprettelsen av kontoen din. Den utløper om 24 timer.";
+$lang["signup_verification_email_not_received"] = "Fikk du ikke e-posten? Sjekk søppelpostmappen din eller prøv på nytt. Hvis du allerede har en konto:";
+$lang["try_again"] = "Prøv igjen";
+$lang["account_created_message"] = "Du kan nå logge inn med e-postadressen og passordet ditt.";
+$lang["signup_link_invalid"] = "Denne lenken er ikke lenger gyldig";
+$lang["signup_link_invalid_message"] = "Bekreftelseslenken er ugyldig, allerede brukt eller utløpt. Registrer deg på nytt for å få en ny lenke.";
+
+$lang["email_could_not_be_imported"] = "E-posten kunne ikke importeres";
+$lang["email_could_not_be_imported_details"] = "Denne e-posten kunne ikke importeres etter flere forsøk. Sjekk postkassen for denne e-posten.";
+
+/* Version 4.3 */
+
+$lang["select_all_matching_records"] = "Velg alle %s samsvarende poster";
+$lang["batch_update_selected_records"] = "%s poster valgt";
+$lang["dont_send_notifications"] = "Ikke send varsler";
+$lang["batch_update_notifications_muted_help"] = "Alltid på fra %s poster.";
+$lang["batch_update_summary_notification_help"] = "De tildelte får ett samlet varsel.";
+$lang["batch_update_completed"] = "Masseoppdatering fullført";
+$lang["notification_batch_update_completed"] = "Tildelte deg poster i en masseoppdatering.";
+$lang["batch_update_assignees"] = "Tildelte i masseoppdateringen";
+
+$lang["show_page_number_in_pdf"] = "Vis sidenummer i PDF";
+
+$lang["default_ticket_type_on_client_portal"] = "Standard sakstype i kundeportalen";
+
+$lang["ticket_source_app"] = "App (teammedlem)";
+$lang["ticket_source_client_portal"] = "Kundeportal";
+$lang["unknown_email"] = "Ukjent e-post";
+$lang["free"] = "Gratis";
+
+$lang["automation"] = "Automasjon";
+$lang["client_created"] = "Kunde opprettet";
+$lang["task_created"] = "Oppgave opprettet";
+$lang["order_created"] = "Ordre opprettet";
+$lang["lead_status_changed"] = "Status for potensiell kunde endret";
+$lang["project_status_changed"] = "Prosjektstatus endret";
+$lang["task_status_changed"] = "Oppgavestatus endret";
+$lang["order_status_changed"] = "Ordrestatus endret";
+$lang["created_by_recurring_task"] = "Opprettet av en gjentakende oppgave";
+$lang["create_task"] = "Opprett en oppgave";
+$lang["clear_custom_field"] = "Tøm et egendefinert felt";
+$lang["small_letter_condition_is_includes"] = "inneholder";
+$lang["small_letter_condition_is_not_includes"] = "inneholder ikke";
+$lang["invoice_created"] = "Faktura opprettet";
+$lang["invoice_status_changed"] = "Fakturastatus endret";
+$lang["invoice_payment_received"] = "Fakturabetaling mottatt";
+$lang["estimate_created"] = "Estimat opprettet";
+$lang["estimate_status_changed"] = "Estimatstatus endret";
+$lang["proposal_created"] = "Forslag opprettet";
+$lang["proposal_status_changed"] = "Forslagsstatus endret";
+$lang["created_by_recurring_invoice"] = "Opprettet av en gjentakende faktura";
+$lang["for_a_lead"] = "For en potensiell kunde";
+$lang["create_invoice_from_estimate"] = "Opprett et fakturautkast fra estimatet";
+
+$lang["enable_time_and_task_billing"] = "Fakturer oppgaver, tid og utgifter";
+$lang["enable_time_and_task_billing_help_message"] = "Angi timepriser på prosjekter og oppgaver, og legg ufakturert tid, fastprisoppgaver og utgifter til fakturaer. Fakturerte poster merkes som fakturert.";
+$lang["default_hourly_rate"] = "Standard timepris";
+$lang["hourly_rate"] = "Timepris";
+$lang["project_hourly_rate_help_message"] = "Pris for tiden i dette prosjektet. Oppgaver kan ha egen pris. Tomt = standard timepris.";
+$lang["billing_type"] = "Faktureringstype";
+$lang["task_billing_type_help_message"] = "Timepris: oppgavens tid faktureres med denne prisen. Fastpris: oppgaven faktureres én gang med denne prisen. Tomt = prosjektets timepris.";
+$lang["fixed_price"] = "Fastpris";
+$lang["add_tasks_and_time"] = "Legg til oppgaver og tid";
+$lang["bill_per_task_or_ticket"] = "Én linje per oppgave / sak";
+$lang["bill_each_entry"] = "Én linje per tidsregistrering";
+$lang["bill_as_one_line"] = "Én linje for all tid";
+$lang["add_to_invoice"] = "Legg til i faktura";
+$lang["nothing_to_bill"] = "Ingen ufakturert tid, fastprisoppgaver eller utgifter funnet.";
+$lang["billed"] = "Fakturert";
+$lang["unbilled"] = "Ufakturert";
+$lang["billing_status"] = "Faktureringsstatus";
+$lang["billed_hours"] = "Fakturerte timer";
+$lang["billing_item_for_time"] = "Vare for tidslinjer";
+$lang["billing_item_for_tasks"] = "Vare for fastprisoppgaver";
+$lang["billing_item_for_expenses"] = "Vare for utgifter";
+$lang["billing_item_help_message"] = "Valgfritt. Fakturalinjene kobles til denne varen: de får dens egendefinerte felt (for e-fakturaer), enhetstype og, med varemva, dens avgifter. Tittel, beskrivelse, antall og pris kommer fortsatt fra det fakturerte arbeidet.";
+$lang["billed_record_edit_notice"] = "Dette er fakturert på en faktura. Endringer her oppdaterer ikke fakturaen.";
+$lang["invoice_has_billed_work_client_change_error"] = "Denne fakturaen har fakturert tid, oppgaver eller utgifter for kunden. Fjern disse linjene først for å endre kunde.";
+$lang["invoice_has_billed_work_recurring_error"] = "Denne fakturaen har fakturert tid, oppgaver eller utgifter. En gjentakende faktura ville fakturert dem på nytt i hver kopi. Fjern disse linjene først.";
+$lang["billing_item_not_found"] = "Den valgte varen ble ikke funnet. Velg en annen vare.";
+
+$lang["carried_forward"] = "Overført";
+$lang["leave_allowed"] = "Tillatt";
+$lang["leave_used"] = "Brukt";
+$lang["leave_remaining"] = "Gjenstående";
+$lang["leave_allocations"] = "Tildelinger";
+$lang["leave_allocations_help"] = "Tomt = permisjonstypens standard. Endringer lagres automatisk.";
+$lang["leave_allocation_empty_help"] = "La tillatte dager stå tomt for å bruke permisjonstypens standard.";
+$lang["leave_copy_from_previous_year"] = "Kopier fra forrige år";
+$lang["leave_year_started_message"] = "Ferdig. %s tildelinger opprettet fra forrige år.";
+$lang["leave_invalid_days"] = "Angi et gyldig antall dager.";
+$lang["leave_days_per_year"] = "Dager per år";
+$lang["leave_days_per_year_help"] = "Standard kvote for hvert teammedlem. Tomt = ubegrenset. Du kan angi et annet antall for et medlem under Permisjoner > Tildelinger.";
+$lang["leave_max_carry_forward"] = "Maks overføring";
+$lang["leave_max_carry_forward_help"] = "Ubrukte dager som flyttes til neste år, opptil dette antallet. 0 = ingen.";
+$lang["leave_auto_approve"] = "Godkjenn automatisk";
+$lang["leave_auto_approve_help"] = "Permisjonssøknader av denne typen godkjennes uten leder.";
+$lang["leave_auto_approved"] = "Godkjent automatisk";
+$lang["leave_count_workdays_only"] = "Tell bare arbeidsdager";
+$lang["leave_count_workdays_only_help"] = "Helger (Innstillinger > Lokalisering) og helligdagshendelser telles ikke som permisjonsdager.";
+$lang["leave_prorate_new_members"] = "Forholdsmessig kvote for nye medlemmer";
+$lang["leave_prorate_new_members_help"] = "Medlemmer ansatt i år får standardkvoten bare for de gjenstående månedene (basert på ansettelsesdato).";
+$lang["leave_auto_start_new_year"] = "Start et nytt permisjonsår automatisk";
+$lang["leave_auto_start_new_year_help"] = "Oppretter kvotene for det nye året: hvert medlems egen kvote, og ubrukte dager når overføring er på. Cron jobb kreves.";
+$lang["leave_settings"] = "Permisjonsinnstillinger";
+$lang["leave_applies_to"] = "Gjelder for";
+$lang["leave_applies_to_help"] = "Bare disse teammedlemmene får denne permisjonstypen (basert på kjønn i profilen).";
+$lang["leave_type_not_applicable"] = "Denne permisjonstypen gjelder ikke for dette teammedlemmet.";
+$lang["leave_carry_forward"] = "Overfør ubrukte dager";
+$lang["leave_carry_forward_help"] = "Når et nytt permisjonsår starter, legges ubrukte dager til det nye året, opptil maks overføring for hver permisjonstype.";
+$lang["leave_start_year_early"] = "Start det nye året tidligere (dager før)";
+$lang["leave_start_year_early_help"] = "Starter neste permisjonsår så mange dager før 1. januar, slik at medlemmer kan søke permisjon på forhånd med saldoen for det nye året. Overførte dager oppdateres igjen 1. januar. 0 = 1. januar.";
+$lang["leave_over_balance"] = "Permisjon over saldoen";
+$lang["leave_over_balance_help"] = "Når tillatt, vises en advarsel og saldoen blir negativ.";
+$lang["leave_over_balance_none"] = "Ikke tillatt";
+$lang["leave_over_balance_assign"] = "Tillatt når en leder tildeler den";
+$lang["leave_over_balance_all"] = "Tillatt for alle";
+$lang["leave_hours_per_day"] = "Timer per permisjonsdag";
+$lang["leave_no_working_days"] = "De valgte datoene har ingen arbeidsdager.";
+$lang["leave_overlaps_existing_leave"] = "Det finnes allerede en permisjon på de valgte datoene.";
+$lang["leave_balance_not_enough"] = "Ikke nok saldo. Tilgjengelig: %s dager.";
+$lang["leave_balance_summary"] = "%s av %s dager gjenstår i %s";
+$lang["leave_others_on_leave"] = "Andre i permisjon på disse datoene";
+
+$lang["recurring_invoice_creation_time"] = "Opprett gjentakende fakturaer og abonnementsfakturaer kl.";
+$lang["recurring_invoice_creation_time_help_message"] = "Gjentakende fakturaer og abonnementsfakturaer opprettes og sendes på sin dato etter dette klokkeslettet (systemets tidssone), innen en time. Cron jobb kreves.";
+
+$lang["currency_rates"] = "Valutakurser";
+$lang["add_currency"] = "Legg til valuta";
+$lang["sync_now"] = "Synkroniser nå";
+$lang["api_rate"] = "API-kurs";
+$lang["auto"] = "Auto";
+$lang["manual"] = "Manuell";
+$lang["adjustment"] = "Justering (%)";
+$lang["manual_rate"] = "Manuell kurs";
+$lang["last_synced"] = "Sist synkronisert";
+$lang["not_available"] = "Ikke tilgjengelig";
+$lang["update_rates_daily"] = "Oppdater kursene daglig";
+$lang["currency_rates_info"] = "Kursene kommer fra %s og oppdateres én gang om dagen av %s. Hvis den ikke kan nås, brukes %s. Bruk Auto + Justering for å følge API-kursen med din lokale margin, eller Manuell for å låse en kurs.";
+$lang["currency_rates_format_info"] = "Kurs = hvor mye av valutaen som tilsvarer 1 %s.";
+$lang["currency_rate_not_available"] = "Denne valutaen finnes ikke i API-et. Angi en manuell kurs.";
+$lang["currency_rate_adjustment_help"] = "Legg til eller trekk fra en prosentandel av API-kursen for å matche din lokale kurs, f.eks. 2 eller -1,5.";
+$lang["currency_rates_sync_failed"] = "Kunne ikke hente kursene. De siste kursene beholdes.";
+$lang["currency_rates_outdated"] = "Kursene er mer enn 3 dager gamle. Sjekk at Cron jobben kjører.";
+$lang["amount_in_currency"] = "Totalt i %s";
+$lang["payment_rates"] = "Kurser for betalingsdatoer";
+$lang["payment_rates_progress"] = "%s / %s betalinger";
+$lang["payment_rates_info"] = "Hver betaling i en annen valuta omregnes med kursen på betalingsdatoen (+ justeringen for valutaen). Cron jobben henter tidligere kurser i små omganger. Ubetalte beløp bruker dagens kurs.";
+$lang["payment_rates_not_exact"] = "%s betalinger bruker nærmeste kjente kurs, ingen kurs ble funnet for datoen deres. Angi en valutakurs på disse betalingene ved behov.";
+$lang["no_total_multiple_currencies"] = "Ingen total: radene har ulike valutaer.";
+$lang["recent_invoices"] = "Nylige fakturaer";
+$lang["overdue_invoices"] = "Forfalte fakturaer";
+$lang["invoices_due_soon"] = "Fakturaer som forfaller snart";
+$lang["top_clients_by_due"] = "Toppkunder etter utestående";
+$lang["payments_by_method"] = "Betalinger etter metode";
+
+$lang["client_portal_layout"] = "Oppsett for kundeportalen";
+$lang["client_portal_layout_help_message"] = "Velg hvordan kundene dine navigerer i portalen. Det gjelder for alle kundekontakter.";
+$lang["client_portal_left_menu_layout_description"] = "Det fullstendige app-oppsettet med en meny på venstre side.";
+$lang["client_portal_top_menu_layout_description"] = "Et rent oppsett som et nettsted, med en topplinje og et rutenett med hurtiglenker.";
+$lang["import_notes"] = "Importer notater";
+$lang["client_label_added"] = "Etikett lagt til en kunde";
+$lang["lead_label_added"] = "Etikett lagt til en potensiell kunde";
+$lang["project_label_added"] = "Etikett lagt til et prosjekt";
+$lang["task_label_added"] = "Etikett lagt til en oppgave";
+$lang["added_labels"] = "Lagt til etikett";
+
+$lang["attendance_clocked_in"] = "Stemplet inn";
+$lang["attendance_clocked_out"] = "Stemplet ut";
+$lang["attendance_not_clocked_out"] = "Fortsatt innstemplet (sjekkes hver time)";
+$lang["leave_application_created"] = "Permisjonssøknad opprettet";
+$lang["leave_status_changed"] = "Permisjonsstatus endret";
+$lang["worked_hours"] = "Arbeidede timer";
+$lang["hours_since_clock_in"] = "Timer siden innstempling";
+$lang["day_type"] = "Dag";
+$lang["workday"] = "Arbeidsdag";
+$lang["weekend"] = "Helg";
+$lang["on_leave"] = "I permisjon";
+$lang["notice_days"] = "Dager før permisjonen starter";
+$lang["applied_by"] = "Søkt av";
+$lang["over_balance"] = "Over permisjonssaldoen";
+$lang["next_to_weekend_or_holiday"] = "Ved siden av en helg eller helligdag";
+$lang["approve_leave_if_pending"] = "Godkjenn permisjonen (hvis ventende)";
+$lang["reject_leave_if_pending"] = "Avvis permisjonen (hvis ventende), årsak";
+$lang["small_letter_condition_is_greater_than"] = "er større enn";
+$lang["small_letter_condition_is_less_than"] = "er mindre enn";
+$lang["small_letter_condition_is_later_than"] = "er senere enn";
+$lang["small_letter_condition_is_earlier_than"] = "er tidligere enn";
+$lang["clock_in_time"] = "Innstemplingstid";
+$lang["clock_out_time"] = "Utstemplingstid";
+$lang["current_time"] = "Nåværende tid";
+$lang["clock_out_at"] = "Stemple ut kl.";
+$lang["automation_time_required"] = "Velg et klokkeslett for tidsbetingelsene.";
+$lang["automation_number_required"] = "Angi et tall for betingelsene større enn / mindre enn.";
+
+$lang["show_store_items_by_sub_category"] = "Vis underkategorier som seksjoner";
+$lang["store_filters"] = "Butikkfiltre";
+$lang["show_category_filters"] = "Vis kategorifiltre";
+$lang["store_filter_recent"] = "Nylig lagt til";
+$lang["store_filter_top_selling"] = "Mest solgt";
+$lang["store_filter_best_rated"] = "Best vurdert";
+$lang["store_filter_on_sale"] = "På salg";
+$lang["store_filter_days_placeholder"] = "Lagt til de siste X dagene (tom = alle)";
+$lang["show_unavailable_store_items_to_staff"] = "Vis varer som ikke er tilgjengelige i butikken til teammedlemmer";
+$lang["order_assigned"] = "Ordre tildelt";
+$lang["notification_order_assigned"] = "Tildelt en ordre til %s";
+$lang["order_assignee"] = "Ordreansvarlig";
+$lang["yes_assigned_orders_only"] = "Ja, bare tildelte ordrer";
+$lang["calendar_show_more_link_when_day_is_full"] = "Vis \"+ mer\"-lenke når en dag er full";
+$lang["calendar_show_more_link_when_day_is_full_help_message"] = "I månedsvisning vises bare hendelsene som får plass i en dag, og resten skjules bak en \"+ mer\"-lenke. Når det er av, vises alle hendelsene for dagen.";
+
+$lang["columns_to_export"] = "Kolonner som skal eksporteres";
+$lang["exporting_rows"] = "Eksporterer %s av %s rader...";
+$lang["select_at_least_one_column"] = "Velg minst én kolonne.";
+$lang["read_only_session_message"] = "Dette er en skrivebeskyttet økt. Endringer kan ikke lagres.";
+$lang["maintenance_mode_message"] = "Nettstedet er under vedlikehold. Prøv igjen om noen minutter.";
 
 return $lang;

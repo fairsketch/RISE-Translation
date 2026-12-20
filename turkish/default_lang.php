@@ -3013,4 +3013,4 @@ $lang["send_early_reminder_of_reminders_before"] = "Send early reminder of remin
 $lang["send_early_reminder_of_events_before_help_message"] = "Any changes here will be applied to new events only.";
 $lang["send_early_reminder_of_reminders_before_help_message"] = "Any changes here will be applied to new reminders only.";
 
-return $lang;
+

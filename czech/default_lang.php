@@ -136,7 +136,7 @@ $lang["list_view"] = "Zobrazit seznam";
 $lang["profile_image_changed"] = "Profilová fotografie byla změněna.";
 $lang["send_invitation"] = "Poslat pozvánku";
 $lang["invitation_sent"] = "Pozvánka byla odeslána.";
-$lang["reset_info_send"] = "E-mail odeslán!<br />Zkontrolujte si, prosím, e-mailovou schránku pro další instrukce.";
+$lang["reset_info_send"] = "Pokud existuje účet s touto e-mailovou adresou, pošleme vám pokyny. Zkontrolujte prosím svůj e-mail.";
 $lang["profile"] = "Profil";
 $lang["my_profile"] = "Můj profil";
 $lang["change_password"] = "Změnit heslo";
@@ -165,7 +165,7 @@ $lang["in_date"] = "Datum příchodu";
 $lang["out_date"] = "Datum odchodu";
 $lang["in_time"] = "Čas příchodu";
 $lang["out_time"] = "Čas odchodu";
-$lang["clock_started_at"] = "Hodiny spuštěny v";
+$lang["clock_started_at"] = "Příchod označen v";
 $lang["you_are_currently_clocked_out"] = "V tuto chvíli nejste v práci";
 $lang["members_clocked_in"] = "Přítomní členové";
 $lang["members_clocked_out"] = "Nepřítomní členové";
@@ -254,7 +254,7 @@ $lang["email_use_smtp"] = "použít SMTP";
 $lang["email_smtp_host"] = "SMTP Hostitel";
 $lang["email_smtp_user"] = "SMTP Uživatel";
 $lang["email_smtp_password"] = "SMTP Heslo";
-$lang["email_smtp_port"] = "SMTP Port";
+$lang["email_smtp_port"] = "Port SMTP";
 $lang["send_test_mail_to"] = "Odeslat testovací e-mail na adresu";
 $lang["test_mail_sent"] = "Testovací e-mail byl odeslán!";
 $lang["test_mail_send_failed"] = "Chyba při odesílání testovacího e-mailu.";
@@ -311,7 +311,7 @@ $lang["select_a_message"] = "K zobrazení vyberte zprávu";
 $lang["add_client"] = "Přidat klienta";
 $lang["edit_client"] = "Upravit klienta";
 $lang["delete_client"] = "Odstranit klienta";
-$lang["client"] = "Klienti";
+$lang["client"] = "Klient";
 $lang["clients"] = "Klienti";
 $lang["client_details"] = "Podrobnosti o klientovi";
 $lang["due"] = "Splatné";
@@ -615,10 +615,10 @@ $lang["rows_per_page"] = "Řádků na stránku";
 $lang["price"] = "Cena";
 $lang["security_type"] = "Typ zabezpečení";
 
-$lang["client_can_view_tasks"] = "Může klient vidět úkoly?";
-$lang["client_can_create_tasks"] = "Může klient vytvářet úkoly?";
-$lang["client_can_edit_tasks"] = "Může klient upravovat úkoly?";
-$lang["client_can_comment_on_tasks"] = "Může klient komentovat úkoly?";
+$lang["client_can_view_tasks"] = "Může klient vidět úkoly";
+$lang["client_can_create_tasks"] = "Může klient vytvářet úkoly";
+$lang["client_can_edit_tasks"] = "Může klient upravovat úkoly";
+$lang["client_can_comment_on_tasks"] = "Může klient komentovat úkoly";
 
 $lang["set_project_permissions"] = "Nastavit práva projektu";
 $lang["can_create_projects"] = "Může vytvářet projekty";
@@ -730,9 +730,9 @@ $lang["general_notification"] = "Obecné oznámení";
 $lang["disable_online_payment"] = "Zakázat platby on-line";
 $lang["disable_online_payment_description"] = "Skrýt možnost on-line platby ve fakturách u tohoto klienta.";
 
-$lang["client_can_view_project_files"] = "Může klient vidět soubory projektu?";
-$lang["client_can_add_project_files"] = "Může klient přidat soubory k projektu?";
-$lang["client_can_comment_on_files"] = "Může klient přidávat komentáře k souborům?";
+$lang["client_can_view_project_files"] = "Může klient vidět soubory projektu";
+$lang["client_can_add_project_files"] = "Může klient přidat soubory k projektu";
+$lang["client_can_comment_on_files"] = "Může klient přidávat komentáře k souborům";
 $lang["mark_invoice_as_not_paid"] = "Označit jako nezaplacené"; //Change invoice status to Not Paid;
 
 $lang["set_team_members_permission"] = "Nastavit povolení členům týmu";
@@ -755,13 +755,13 @@ $lang["mark_as_closed"] = "Označit jako uzavřené";
 
 $lang["ticket_assignee"] = "Řešitelé požadavku";
 
-$lang["estimate"] = "Poptávka";
-$lang["estimates"] = "Poptávky";
+$lang["estimate"] = "Kalkulace";
+$lang["estimates"] = "Kalkulace";
 $lang["estimate_request"] = "Žádost o kalkulaci";
 $lang["estimate_requests"] = "Žádosti o kalkulaci";
 $lang["estimate_list"] = "Seznam kalkulací";
-$lang["estimate_forms"] = "Formuláře";
-$lang["estimate_request_forms"] = "Poptávkové formuláře";
+$lang["estimate_forms"] = "Formuláře kalkulací";
+$lang["estimate_request_forms"] = "Formuláře žádostí o kalkulaci";
 
 $lang["add_form"] = "Přidat formulář";
 $lang["edit_form"] = "Upravit formulář";
@@ -790,14 +790,14 @@ $lang["add_estimate"] = "Přidat kalkulaci";
 $lang["edit_estimate"] = "Upravit kalkulaci";
 $lang["delete_estimate"] = "Odstranit kalkulaci";
 $lang["valid_until"] = "Platné do";
-$lang["estimate_date"] = "Zadání poptávky";
+$lang["estimate_date"] = "Datum kalkulace";
 $lang["accepted"] = "Přijato";
 $lang["declined"] = "Zamítnuto";
 $lang["sent"] = "Odesláno";
 $lang["estimate_preview"] = "Náhled kalkulace";
 $lang["estimate_to"] = "Kalkulace pro";
 
-$lang["can_access_estimates"] = "Má přístup k poptávkám?";
+$lang["can_access_estimates"] = "Má přístup ke kalkulacím?";
 $lang["request_an_estimate"] = "Zažádat o kalkulaci";
 $lang["estimate_request_form_selection_title"] = "Vyberte, prosím, formulář ze seznamu níže k odeslání vaší žádosti.";
 
@@ -817,9 +817,9 @@ $lang["estimate_accepted"] = "Kalkulace přijata";
 $lang["estimate_rejected"] = "Kalkulace zamítnuta";
 
 $lang["notification_estimate_request_received"] = "Odeslán požadavek na kalkulaci";
-$lang["notification_estimate_sent"] = "Odeslat kalkulaci";
-$lang["notification_estimate_accepted"] = "Přijatá kalkulace";
-$lang["notification_estimate_rejected"] = "Zamítnutá kalkulace";
+$lang["notification_estimate_sent"] = "Odeslal(a) kalkulaci";
+$lang["notification_estimate_accepted"] = "Přijal(a) kalkulaci";
+$lang["notification_estimate_rejected"] = "Zamítl(a) kalkulaci";
 
 $lang["clone_project"] = "Klonovat projekt";
 $lang["copy_tasks"] = "Kopírovat úkoly";
@@ -888,7 +888,7 @@ $lang["gantt"] = "Gantt";
 $lang["not_specified"] = "Nespecifikováno";
 $lang["group_by"] = "Seskupit podle";
 $lang["create_invoice"] = "Vytvořit fakturu";
-$lang["include_all_items_of_this_estimate"] = "Zahrnout všechny položky této poptávky";
+$lang["include_all_items_of_this_estimate"] = "Zahrnout všechny položky této kalkulace";
 $lang["edit_payment"] = "Upravit platbu";
 $lang["disable_client_login"] = "Zakázat přihlášení klienta";
 $lang["disable_client_signup"] = "Zakázat registraci klienta";
@@ -931,11 +931,11 @@ $lang["notification_invoice_payment_confirmation"] = "Obdržená platba";
 
 /* Version 1.7 */
 
-$lang["client_can_create_projects"] = "Klient může vytvořit projekty?";
-$lang["client_can_view_timesheet"] = "Klient může zobrazit časový rozvrh?";
-$lang["client_can_view_gantt"] = "Klient může zobrazit gantt?";
-$lang["client_can_view_overview"] = "Klient může zobrazit přehled projektu?";
-$lang["client_can_view_milestones"] = "Klient může zobrazit milníky?";
+$lang["client_can_create_projects"] = "Klient může vytvořit projekty";
+$lang["client_can_view_timesheet"] = "Klient může zobrazit časový rozvrh";
+$lang["client_can_view_gantt"] = "Klient může zobrazit gantt";
+$lang["client_can_view_overview"] = "Klient může zobrazit přehled projektu";
+$lang["client_can_view_milestones"] = "Klient může zobrazit milníky";
 
 $lang["items"] = "Položky";
 $lang["edit_item"] = "Upravit položku";
@@ -989,7 +989,7 @@ $lang["payment_card_charged_but_system_error_message"] = "Může být účtován
 $lang["card_payment_failed_error_message"] = "Platbu nyní nemůžeme zpracovat, proto zkuste to prosím později.";
 
 $lang["message_received"] = "Zpráva přijato";
-$lang["in_number_of_days"] = "V% s dnech"; //Ex. In 7 days
+$lang["in_number_of_days"] = "Za %s dní"; //Ex. In 7 days
 $lang["details"] = "Podrobnosti";
 $lang["summary"] = "Souhrn";
 $lang["project_timesheet"] = "Projektový časový rozvrh";
@@ -1000,7 +1000,7 @@ $lang["can_update_team_members_general_info_and_social_links"] = "Můžete aktua
 $lang["can_manage_team_members_project_timesheet"] = "Může řídit pracovní čas člena týmu?";
 
 $lang["cron_job"] = "Cron Job";
-$lang["cron_job_link"] = "Cron Job link";
+$lang["cron_job_link"] = "Odkaz na Cron Job";
 $lang["last_cron_job_run"] = "Poslední Cron Job úloha";
 $lang["created_from"] = "Vytvořeno z"; //Ex. Created from Invoice#1
 $lang["recommended_execution_interval"] = "Doporučený interval provádění";
@@ -1019,15 +1019,15 @@ $lang["re_captcha_error-invalid-input-response"] = "Parametr odpovědi je neplat
 $lang["re_captcha_error-bad-request"] = "Požadavek je neplatný nebo nesprávný.";
 $lang["re_captcha_expired"] = "Platnost reCAPTCHA vypršela. Znovu načtěte stránku.";
 
-$lang["yes_all_tickets"] = "Ano, všechny vstupenky";
+$lang["yes_all_tickets"] = "Ano, všechny požadavky";
 
 $lang["can_manage_all_projects"] = "Může spravovat všechny projekty";
-$lang["show_most_recent_ticket_comments_at_the_top"] = "Zobrazit poslední komentáře o lístku nahoře";
+$lang["show_most_recent_ticket_comments_at_the_top"] = "Zobrazit nejnovější komentáře k požadavku nahoře";
 
 $lang["new_event_added_in_calendar"] = "Nová událost přidán kalendář";
 $lang["notification_new_event_added_in_calendar"] = "Přidána nová událost.";
 
-$lang["todo"] = "Až k činit";
+$lang["todo"] = "Úkoly";
 $lang["add_a_todo"] = "Přidat a udělat ...";
 
 /* Version 1.9 */
@@ -1037,7 +1037,7 @@ $lang["add_client_group"] = "Přidat skupinu klientů";
 $lang["edit_client_group"] = "Upravit skupinu klientů";
 $lang["delete_client_group"] = "Odstranit skupinu klientů";
 
-$lang["ticket_prefix"] = "Předpona lístku";
+$lang["ticket_prefix"] = "Předpona požadavku";
 $lang["add_a_task"] = "Přidat úlohu...";
 
 $lang["add_task_status"] = "Přidat stav úkolu";
@@ -1086,7 +1086,7 @@ $lang["notification_invoice_due_reminder_before_due_date"] = "Připomenutí: spl
 $lang["notification_invoice_overdue_reminder"] = "Připomenutí: Faktury po splatnosti";
 $lang["notification_recurring_invoice_creation_reminder"] = "Fakturu bude brzy vygenerována.";
 
-$lang["can_delete_leave_application"] = "můžete odstranit opustit aplikaci?";
+$lang["can_delete_leave_application"] = "Může odstranit žádost o dovolenou?";
 $lang["no_of_decimals"] = "Ne. Desítková";
 
 $lang["checklist"] = "Kontrolní seznam";
@@ -1141,7 +1141,7 @@ $lang["edit_widget"] = "Upravit widget";
 $lang["delete_widget"] = "Odstranit widget";
 
 $lang["content"] = "Obsah";
-$lang["clock_in_out"] = "Hodiny dovnitř-ven";
+$lang["clock_in_out"] = "Příchod / odchod";
 $lang["custom_widget_details"] = "Vlastní podrobnosti widgetu";
 
 $lang["total_projects"] = "Celkem projektů";
@@ -1158,11 +1158,11 @@ $lang["open_projects_list"] = "Otevřít seznam projektů";
 $lang["starred_projects"] = "zahájený projekt";
 $lang["completed_projects"] = "Dokončené projekty";
 
-$lang["new_tickets"] = "Nové vstupenky";
-$lang["closed_tickets"] = "Uzavřené vstupenky";
+$lang["new_tickets"] = "Nové požadavky";
+$lang["closed_tickets"] = "Uzavřené požadavky";
 
-$lang["clocked_in_team_members"] = "taktovaný v členové týmu";
-$lang["clocked_out_team_members"] = "taktovaný ven členové týmu";
+$lang["clocked_in_team_members"] = "Přítomní členové týmu";
+$lang["clocked_out_team_members"] = "Odešlí členové týmu";
 $lang["latest_online_client_contacts"] = "Nejnovější online klientské kontakty";
 $lang["latest_online_team_members"] = "Nejnovější online členové týmu";
 $lang["my_tasks_list"] = "Seznam Můj úkolů";
@@ -1243,7 +1243,7 @@ $lang["filters"] = "Filtry";
 $lang["authorized"] = "Autorizovaný";
 $lang["unauthorized"] = "Neoprávněný";
 
-$lang["not_clocked_id_yet"] = "Není taktovaný na dosud";
+$lang["not_clocked_id_yet"] = "Příchod zatím neoznačen";
 
 $lang["create_estimate_request"] = "Vytvořit žádost o odhad";
 
@@ -1263,7 +1263,7 @@ $lang["unknown_client"] = "Neznámý klient";
 
 $lang["income_expenses_widget_help_message"] = "Tento přehled je použitelný pouze v případě, že používáte jednotnou měnu.";
 
-$lang["assign_myself_in_this_ticket"] = "Přiřaďte se v tomto lístku";
+$lang["assign_myself_in_this_ticket"] = "Přiřadit sebe k tomuto požadavku";
 
 $lang["create_new_task"] = "Vytvořit nový úkol";
 
@@ -1280,11 +1280,11 @@ $lang["all_timesheets_statistics"] = "Všechny statistiky časové rozvrhy";
 
 $lang["no_field_has_selected"] = "Nebylo vybráno žádné pole!";
 
-$lang["imap_help_message_1"] = "Můžete nastavit e-mailovou adresu, aby se lístky vytvářely automaticky, když na tuto adresu obdržíte e-maily.";
+$lang["imap_help_message_1"] = "Můžete nastavit e-mailovou adresu, aby se požadavky vytvářely automaticky, když na tuto adresu obdržíte e-maily.";
 $lang["imap_help_message_2"] = "Upozorňujeme, že systém vytvoří lístky na základě nepřečtených e-mailů. Po vytvoření tiketu budou e-maily označeny jako přečtené. Chcete-li získat odpovědi na stejné tikety, systém zkontroluje ID tiketu v předmětu e-mailu. Pokud v předmětu není ID lístku, bude to považováno za nový lístek. Předmět e-mailu můžete nastavit z";
 $lang["imap_error_credentials_message"] = "Chyba! Nelze se připojit k IMAP pomocí pověření.";
 
-$lang["client_message_own_contacts"] = "Klient může odesílat/přijímat zprávy do/z vlastních kontaktů?";
+$lang["client_message_own_contacts"] = "Klient může odesílat/přijímat zprávy do/z vlastních kontaktů";
 
 $lang["print_invoice"] = "Tisk faktury";
 
@@ -1326,18 +1326,18 @@ $lang["delete_lead_status"] = "Smazat stav zájemce";
 $lang["owner"] = "Majitel";
 $lang["make_client"] = "Vytvořit klienta";
 $lang["client_contacts"] = "Kontakty klienta";
-$lang["lead_contacts"] = "Olověné kontakty";
+$lang["lead_contacts"] = "Kontakty potenciálního klienta";
 $lang["add_a_lead"] = "Přidejte zájemce";
 $lang["source"] = "Zdroj";
 $lang["lead_source"] = "Zdroj zájemce";
-$lang["add_lead_source"] = "Přidat zdroj olova";
+$lang["add_lead_source"] = "Přidat zdroj potenciálních klientů";
 $lang["edit_lead_source"] = "Upravit zdroj potenciálních zákazníků";
 $lang["delete_lead_source"] = "Smažte zdroj zájemce";
 $lang["custom_field_migration"] = "Vlastní migrace pole";
 $lang["merge_custom_fields"] = "Sloučit vlastní pole";
 $lang["do_not_merge"] = "Nesloučit";
 $lang["merge_custom_fields_help_message"] = "Pokud pro %s existuje nějaké podobné vlastní pole, budou k nim přidány tyto hodnoty. Jinak to vytvoří nová vlastní pole pro %s a přidá k nim hodnoty.";
-$lang["lead_created"] = "Olovo vytvořeno";
+$lang["lead_created"] = "Potenciální klient vytvořen";
 $lang["notification_lead_created"] = "Vytvořil nový zájemce.";
 $lang["client_created_from_lead"] = "Klient vytvořen z potenciálního zákazníka";
 $lang["notification_client_created_from_lead"] = "Převeden zájemce na klienta.";
@@ -1348,7 +1348,7 @@ $lang["delete_estimate_form"] = "Smazat formulář odhadu";
 $lang["calendar_event_modified"] = "Událost kalendáře upravena";
 $lang["notification_calendar_event_modified"] = "Upravil událost.";
 
-$lang["there_has_leads_with_this_status"] = "Tam má vede s tímto stavem";
+$lang["there_has_leads_with_this_status"] = "S tímto stavem existují potenciální klienti";
 $lang["lead_created_at"] = "Zájemce vytvořen na adrese";
 $lang["past_lead_information"] = "Minulé informace o zájemcích";
 $lang["last_status"] = "Poslední stav";
@@ -1386,14 +1386,14 @@ $lang["the_invoices_id_must_be_larger_then_last_invoice_id"] = "ID faktury musí
 
 $lang["client_dashboard_help_message"] = "Toto bude výchozí panel pro všechny klienty. Vezměte prosím na vědomí, že informace, které zde vidíte v widgetech, nejsou skutečnými informacemi o klientech.";
 
-$lang["send_to_lead"] = "Poslat vést";
-$lang["lead"] = "Vést";
-$lang["leads"] = "Vést";
-$lang["add_lead"] = "Přidejte olovo";
+$lang["send_to_lead"] = "Odeslat potenciálnímu klientovi";
+$lang["lead"] = "Potenciální klient";
+$lang["leads"] = "Potenciální klienti";
+$lang["add_lead"] = "Přidat potenciálního klienta";
 $lang["edit_lead"] = "Upravit zájemce";
 $lang["delete_lead"] = "Smazat zájemce";
-$lang["lead_details"] = "Olověné detaily";
-$lang["can_access_leads_information"] = "Mohou přistupovat k informacím olova?";
+$lang["lead_details"] = "Podrobnosti potenciálního klienta";
+$lang["can_access_leads_information"] = "Může přistupovat k informacím o potenciálních klientech?";
 $lang["lead_info"] = "Informace o zájemci";
 
 $lang["send_task_reminder_on_the_day_of_deadline"] = "V den uzávěrky odešlete připomenutí úkolu";
@@ -1491,9 +1491,9 @@ $lang["account"] = "Účet";
 $lang["common"] = "Běžný";
 
 $lang["tax_deducted_at_source"] = "TDS";
-$lang["auto_close_ticket_after"] = "Automaticky uzavřít lístek po"; //after x days
+$lang["auto_close_ticket_after"] = "Automaticky uzavřít požadavek po"; //after x days
 $lang["disable_user_invitation_option_by_clients"] = "Zakázat možnost pozvání uživatele podle klienty";
-$lang["create_tickets_only_by_registered_emails"] = "Vytvářejte lístky pouze registrovanými e-maily";
+$lang["create_tickets_only_by_registered_emails"] = "Vytvářet požadavky pouze z registrovaných e-mailů";
 $lang["icon"] = "Ikona";
 $lang["help_articles"] = "Články nápovědy";
 $lang["help_categories"] = "Kategorie nápovědy";
@@ -1533,9 +1533,9 @@ $lang["client_can_pay_invoice_without_login_help_message"] = "Přidejte prosím 
 $lang["link_to_existing_client"] = "Odkaz na stávajícího klienta";
 $lang["link_to_new_client"] = "Odkaz na nového klienta";
 
-$lang["client_can_view_files"] = "Klient může prohlížet soubory?";
-$lang["client_can_add_files"] = "Klient může přidávat soubory?";
-$lang["client_can_edit_projects"] = "Klient může upravovat projekty?";
+$lang["client_can_view_files"] = "Klient může prohlížet soubory";
+$lang["client_can_add_files"] = "Klient může přidávat soubory";
+$lang["client_can_edit_projects"] = "Klient může upravovat projekty";
 
 $lang["view_pdf"] = "Zobrazit PDF";
 
@@ -1602,8 +1602,8 @@ $lang["project_tab_order_help_message"] = "Vezměte prosím na vědomí, že se 
 $lang["project_tab_order_help_message_of_client"] = "Vezměte prosím na vědomí, že se tato kartách se zobrazí podle oprávnění klienta kontaktu.";
 $lang["client_projects"] = "Projekty";
 
-$lang["ticket_assigned"] = "Vstupenka přidělena";
-$lang["notification_ticket_assigned"] = "Přidělen vstupenku do %s";
+$lang["ticket_assigned"] = "Požadavek přiřazen";
+$lang["notification_ticket_assigned"] = "Přiřadil(a) požadavek uživateli %s";
 
 $lang["disable_access_favorite_project_option_for_clients"] = "Zakázat přístup volba oblíbený projekt pro klienty";
 $lang["disable_editing_left_menu_by_clients"] = "Zakázat úpravy levé nabídky klienty";
@@ -1641,7 +1641,7 @@ $lang["copy_sub_tasks"] = "Kopírovat dílčí úkoly";
 $lang["can_update_only_assigned_tasks_status"] = "Může aktualizovat pouze stav přiřazených úkolů";
 
 $lang["import_leads"] = "Importovat potenciální zákazníky";
-$lang["import_lead_error_contact_name"] = "K přidání hlavního kontaktu je vyžadováno jméno a příjmení kontaktu.";
+$lang["import_lead_error_contact_name"] = "Pro přidání kontaktu potenciálního klienta je vyžadováno jméno i příjmení kontaktu.";
 
 $lang["deadline_must_be_equal_or_greater_than_start_date"] = "Termín musí být stejný nebo větší než datum zahájení.";
 
@@ -1668,9 +1668,9 @@ $lang["weekends"] = "Víkendy";
 $lang["invited_client_contact_signed_up"] = "Kontakt pozvaného klienta se zaregistroval";
 $lang["notification_invited_client_contact_signed_up"] = "Kontakt pozvaného klienta se zaregistroval.";
 
-$lang["ticket_templates"] = "Šablony lístků";
-$lang["ticket_template"] = "Šablona lístku";
-$lang["tickets_list"] = "Seznam lístků";
+$lang["ticket_templates"] = "Šablony požadavků";
+$lang["ticket_template"] = "Šablona požadavku";
+$lang["tickets_list"] = "Seznam požadavků";
 $lang["add_template"] = "Přidat šablonu";
 $lang["edit_template"] = "Upravit šablonu";
 $lang["insert_template"] = "Vložte šablonu";
@@ -1713,7 +1713,7 @@ $lang["paytm_checksum_hash_error_message"] = "S vašimi pověřeními se nepoda�
 
 $lang["testing_environment"] = "Testovací prostředí";
 
-$lang["auto_reply_to_tickets"] = "Automatická odpověď na lístky";
+$lang["auto_reply_to_tickets"] = "Automatická odpověď na požadavky";
 
 $lang["total_time_logged"] = "Celkový zaznamenaný čas";
 $lang["total_duration"] = "Celková doba trvání";
@@ -1727,21 +1727,21 @@ $lang["showing_in_client_portal"] = "Zobrazeno na klientském portálu";
 $lang["add_to_cart"] = "Přidat do košíku";
 $lang["item_empty_message"] = "Žádné předměty nenalezeny!";
 
-$lang["order"] = "Objednat";
+$lang["order"] = "Objednávka";
 $lang["orders"] = "Objednávky";
 $lang["no_items_text"] = "Ve svém nákupním košíku nemáte žádné položky!";
 $lang["process_order"] = "Zpracovat objednávku";
 $lang["place_order"] = "Zadejte objednávku";
 $lang["edit_item"] = "Upravit položku";
-$lang["store"] = "Ukládat";
-$lang["client_can_access_store"] = "Klient může přistupovat obchod?";
+$lang["store"] = "Obchod";
+$lang["client_can_access_store"] = "Klient může přistupovat obchod";
 $lang["added_to_cart"] = "Přidáno do košíku";
 $lang["can_access_orders"] = "Může se dostat k objednávkám?";
 
 $lang["order_settings"] = "Nastavení objednávky";
-$lang["order_logo"] = "Objednat logo";
+$lang["order_logo"] = "Logo objednávky";
 $lang["order_prefix"] = "Předpona objednávky";
-$lang["order_color"] = "Objednat barvu";
+$lang["order_color"] = "Barva objednávky";
 $lang["initial_number_of_the_order"] = "Počáteční číslo objednávky";
 $lang["the_orders_id_must_be_larger_then_last_order_id"] = "ID objednávek musí být větší než ID poslední objednávky.";
 $lang["order_footer"] = "Objednávka zápatí";
@@ -1777,7 +1777,7 @@ $lang["notification_order_status_updated"] = "Stav objednávky byl aktualizován
 $lang["add_more_items"] = "Přidejte další položky";
 
 $lang["yes_only_own_leads"] = "Ano, pouze vlastní zájemci";
-$lang["yes_all_leads"] = "Ano, všechny přívody";
+$lang["yes_all_leads"] = "Ano, všichni potenciální klienti";
 
 $lang["yes_only_own_clients"] = "Ano, pouze vlastní klienti";
 $lang["yes_all_clients"] = "Ano, všichni klienti";
@@ -1808,17 +1808,17 @@ $lang["active_members_on_projects"] = "Aktivní členové projektů";
 
 /* Version 2.6.1 */
 
-$lang["open_tickets_list"] = "Otevřít seznam lístků";
+$lang["open_tickets_list"] = "Seznam otevřených požadavků";
 
 $lang["login_attempt_failed"] = "Pokus o přihlášení se nezdařil";
 $lang["profile_image_error_message"] = "Obrázek by měl mít velikost 200x200px.";
 
 $lang["re_captcha_info_text"] = "Před odhlášením otevřete nový prohlížeč a ujistěte se, že reCaptcha funguje.";
-$lang["yes_assigned_tickets_only"] = "Ano, pouze přiřazené lístky";
+$lang["yes_assigned_tickets_only"] = "Ano, pouze přiřazené požadavky";
 $lang["no_such_custom_field_found"] = "Nebylo nalezeno žádné takové vlastní pole.";
 $lang["open_in_google_calendar"] = "Otevřít v kalendáři Google";
 
-$lang["enable_embedded_form_to_get_tickets"] = "Chcete-li získat lístky, povolte vložený formulář";
+$lang["enable_embedded_form_to_get_tickets"] = "Povolit vložený formulář pro příjem požadavků";
 $lang["submit_your_request"] = "Zašlete svůj požadavek";
 $lang["submit"] = "Předložit";
 $lang["ticket_submission_message"] = "Váš tiket byl úspěšně odeslán!";
@@ -1974,7 +1974,7 @@ $lang["save_and_continue"] = "Uložit a pokračovat";
 $lang["add_new_project_member"] = "Přidat nového člena projektu";
 
 $lang["field_type_time"] = "Čas";
-$lang["client_can_assign_tasks"] = "Klient může přidělovat úkoly?";
+$lang["client_can_assign_tasks"] = "Klient může přidělovat úkoly";
 $lang["can_create_lead_from_public_form"] = "Lze vytvořit potenciálního zákazníka z veřejného formuláře";
 $lang["lead_html_form_code"] = "Kód HTML formuláře pro vytváření potenciálních zákazníků";
 
@@ -2008,8 +2008,8 @@ $lang["clients_has_accepted_estimates"] = "Klienti přijali odhady";
 $lang["clients_has_new_estimate_requests"] = "Klienti mají nové požadavky na odhad";
 $lang["clients_has_estimate_requests_in_progress"] = "Klienti provádějí požadavky na odhad";
 
-$lang["has_open_tickets"] = "Má otevřené vstupenky";
-$lang["clients_has_open_tickets"] = "Klienti mají otevřené vstupenky";
+$lang["has_open_tickets"] = "Má otevřené požadavky";
+$lang["clients_has_open_tickets"] = "Klienti s otevřenými požadavky";
 
 $lang["has_new_orders"] = "Má nové objednávky";
 $lang["clients_has_new_orders"] = "Klienti mají nové objednávky";
@@ -2067,7 +2067,7 @@ $lang["use_template_from"] = "Použít šablonu z";
 $lang["print_contract"] = "Vytisknout smlouvu";
 $lang["contract_template_inserting_instruction"] = "Vložením šablony ztratíte všechny neuložené změny.";
 
-$lang["ticket_info"] = "Informace o vstupenkách";
+$lang["ticket_info"] = "Informace o požadavku";
 
 $lang["recurring_tasks"] = "Opakující se úkoly";
 $lang["add_multiple_contacts"] = "Přidat více kontaktů";
@@ -2160,7 +2160,7 @@ $lang["edit_checklist_group"] = "Upravit skupinu kontrolních seznamů";
 $lang["delete_checklist_group"] = "Smazat skupinu kontrolních seznamů";
 $lang["select_from_checklist_group"] = "Vybrat ze skupiny kontrolních seznamů";
 
-$lang["import_leaves"] = "Importovat listy";
+$lang["import_leaves"] = "Importovat dovolené";
 
 $lang["import_tasks"] = "Importovat úkoly";
 
@@ -2198,7 +2198,7 @@ $lang["minutes"] = "minuty";
 $lang["reminder_sound_volume"] = "Hlasitost zvuku připomenutí";
 $lang["reminder_details"] = "Podrobnosti připomenutí";
 $lang["mark_as_done"] = "Označit jako hotové";
-$lang["client_can_create_reminders"] = "Klient může vytvářet připomenutí?";
+$lang["client_can_create_reminders"] = "Klient může vytvářet připomenutí";
 
 $lang["php_file_format_is_not_allowed"] = "Formát souboru PHP není povolen!";
 
@@ -2261,7 +2261,7 @@ $lang["invoice_overview"] = "Přehled faktur";
 
 $lang["next_reminder"] = "Další připomenutí";
 
-$lang["new_tickets_in_last_30_days"] = "Nové vstupenky za posledních 30 dní";
+$lang["new_tickets_in_last_30_days"] = "Nové požadavky za posledních 30 dní";
 
 $lang["individual"] = "Jednotlivec";
 
@@ -2334,7 +2334,7 @@ $lang["invoice_number"] = "Číslo faktury";
 $lang["estimate_number"] = "Odhad počtu";
 $lang["order_number"] = "Číslo objednávky";
 
-$lang["client_can_access_notes"] = "Klient má přístup k poznámkám?";
+$lang["client_can_access_notes"] = "Klient má přístup k poznámkám";
 
 $lang["my_tasks_overview"] = "Přehled mých úkolů";
 
@@ -2494,7 +2494,7 @@ $lang["team_members_summary"] = "Přehled členů týmu";
 $lang["created_date_wise"] = "Vytvořeno podle data";
 $lang["conversion_date_wise"] = "Podle data převodu";
 
-$lang["ticket_statistics"] = "Statistika vstupenek";
+$lang["ticket_statistics"] = "Statistiky požadavků";
 
 $lang["can_activate_deactivate_team_members"] = "Lze aktivovat deaktivaci členů týmu?";
 $lang["can_delete_team_members"] = "Lze smazat členy týmu?";
@@ -2714,7 +2714,7 @@ $lang["imap_email_received"] = "Přijat e-mail IMAP";
 $lang["new_ticket_created_by_imap_email"] = "Nový tiket vytvořen e-mailem IMAP";
 
 $lang["conditions"] = "Podmínky";
-$lang["block_ticket_creation"] = "Zablokovat vytvoření lístku";
+$lang["block_ticket_creation"] = "Blokovat vytvoření požadavku";
 $lang["if"] = "Pokud";
 
 $lang["small_letter_field"] = "______ pole";
@@ -2774,8 +2774,8 @@ $lang["support_info"] = "Informace o podpoře";
 $lang["in_messages"] = "Příchozí zprávy";
 $lang["out_messages"] = "Odchozí zprávy";
 
-$lang["ticket_tasks"] = "Úkoly lístku";
-$lang["has_number_of_tickets_tickets"] = "Má %s lístků";
+$lang["ticket_tasks"] = "Úkoly požadavku";
+$lang["has_number_of_tickets_tickets"] = "Má %s požadavků";
 
 $lang["signup_and_login"] = "Registrace a přihlášení";
 $lang["ui"] = "UI";
@@ -2924,7 +2924,7 @@ $lang["create_new_client"] = "Vytvořit nového klienta";
 $lang["create_client_contact"] = "Vytvořit kontakt s klientem";
 $lang["add_client_contact"] = "Přidat kontakt klienta";
 $lang["link_the_client_with_this_ticket"] = "Propojte klienta s tímto tiketem";
-$lang["link_client_to_existing_client_suggestion"] = "Klient s touto e-mailovou adresou již existuje. Místo vytváření nového klienta můžete propojit tohoto klienta s touto položkou.";
+$lang["link_client_to_existing_client_suggestion"] = "Klient s touto e-mailovou adresou již existuje. Místo vytvoření nového klienta můžete tohoto klienta propojit s tímto požadavkem.";
 
 $lang["client_vat_or_gst_number"] = "DIČ/IČ DPH";
 
@@ -3003,5 +3003,863 @@ $lang["send_early_reminder_of_events_before"] = "Poslat včasné připomenutí u
 $lang["send_early_reminder_of_reminders_before"] = "Poslat včasné připomenutí připomenutí před";
 $lang["send_early_reminder_of_events_before_help_message"] = "Veškeré zde provedené změny se projeví pouze u nových událostí.";
 $lang["send_early_reminder_of_reminders_before_help_message"] = "Veškeré zde provedené změny se projeví pouze u nových připomenutí.";
+
+/* Version 4.0 */
+
+$lang["enable_chatgpt"] = "Povolit ChatGPT";
+$lang["get_your_api_key_from_here"] = "Získejte svůj API klíč zde:";
+$lang["api_key"] = "Klíč API";
+$lang["model"] = "Model";
+$lang["chatgpt_error_credentials_message"] = "Klíč API ChatGPT je neplatný.";
+
+$lang["custom_prompt"] = "Vlastní výzva";
+$lang["enter_prompt_here"] = "Zde zadejte výzvu...";
+
+$lang["ai_summarize"] = "Shrnout";
+$lang["ai_improve"] = "Zlepšit";
+$lang["ai_improve_selection"] = "Zlepšit výběr";
+$lang["ai_describe"] = "Popsat";
+$lang["ai_key_points"] = "Klíčové body";
+
+$lang["import_training_data"] = "Importovat tréninková data";
+$lang["prompt"] = "Výzva";
+$lang["response"] = "Odpověď";
+$lang["base_model"] = "Základní model";
+$lang["max_output_tokens_placeholder"] = "Zadejte maximální počet výstupních tokenů. Pro nekonečno ponechte pole prázdné.";
+$lang["max_output_tokens"] = "Maximální počet výstupních tokenů";
+$lang["training_failed_message"] = "Trénink selhal!";
+$lang["training_file"] = "Tréninkový soubor";
+$lang["import_knowledge_base_data"] = "Import dat znalostní báze";
+$lang["system_prompt"] = "Systémový výzva";
+$lang["import"] = "Importovat";
+$lang["import_excel_data"] = "Importovat data z Excelu";
+$lang["sources"] = "Zdroje";
+$lang["add_ai_agent"] = "Přidat agenta s umělou inteligencí";
+$lang["ai_agents"] = "Agenti umělé inteligence";
+$lang["ai_agent"] = "Agent umělé inteligence";
+$lang["train_agent"] = "vlakový agent";
+$lang["edit_agent"] = "Upravit agenta";
+$lang["import_text"] = "Importovat text";
+$lang["text_snippet"] = "Úryvek textu";
+$lang["start_training"] = "Začít s tréninkem";
+$lang["data_trained"] = "Datové školení";
+$lang["of"] = "z";
+$lang["import_knowledge_base_articles"] = "Import článků znalostní báze";
+$lang["import_from_excel_file"] = "Import z excelového souboru";
+$lang["import_from_txt_file"] = "Importovat z textového souboru";
+$lang["input_text_prompt"] = "Výzva k zadání textu";
+$lang["no_training_data_messgae"] = "Zatím jste nepřidali žádná tréninková data.<br /> Nejprve prosím přidejte svá tréninková data!";
+$lang["temperature"] = "Teplota";
+$lang["temperature_help_message"] = "Nastavení nižší teploty (např. 0,2) vede ke konzistentnějším a předvídatelnějším výstupům, zatímco vyšší teplota (např. 1,0) vede k rozmanitějším a kreativnějším reakcím. Vyberte teplotu na základě vaší potřeby spolehlivosti versus originality. Hodnota se může pohybovat mezi 0 a 1.";
+$lang["chatgpt_not_authorized_message"] = "ChatGPT není autorizován. Nejprve prosím autorizujte ChatGPT.";
+$lang["import_from_existing_agent"] = "Import z existujícího agenta";
+$lang["kb_articles_source_exists_error_message_for_agent_importing"] = "Aktuální agent již má zdroj článků znalostní báze. Chcete-li importovat tohoto agenta, smažte prosím existující zdroj článků znalostní báze od aktuálního agenta!";
+$lang["kb_articles_source_exists_error_message"] = "Tento agent již má zdroj článků znalostní báze. Nejprve prosím smažte existující zdroj článků znalostní báze, než je chcete znovu importovat!";
+$lang["data_total"] = "Celková data";
+$lang["pending_deletion"] = "Čeká na smazání";
+$lang["agent_type"] = "Typ agenta";
+$lang["app_action"] = "Akce v aplikaci";
+$lang["assistant"] = "Asistent";
+$lang["model_type"] = "Typ modelu";
+$lang["text"] = "Text";
+$lang["image"] = "Obraz";
+$lang["parameters"] = "Parametry";
+$lang["all_agents"] = "Všichni agenti";
+$lang["specific_agents"] = "Specifické látky";
+$lang["choose_agents"] = "Vyberte agenty";
+$lang["app_actions"] = "Akce v aplikaci";
+$lang["ai_assistant"] = "Asistent umělé inteligence";
+$lang["chatgpt"] = "ChatGPT";
+$lang["write_with"] = "Pište s";
+$lang["ai_assistant_general"] = "Obecná nastavení";
+$lang["no_ai_integration_error_message"] = "Nemáte žádnou aktivní integraci umělé inteligence. Nejprve prosím povolte ChatGPT nebo Gemini.";
+$lang["quick_assistant"] = "Rychlý asistent";
+$lang["quick_assistant_instructions"] = "Umožňuje nástroje pro zpracování textu s využitím umělé inteligence v celé aplikaci, včetně funkcí, jako je shrnutí, popis, vylepšování a vlastní výzvy.";
+$lang["ticket_assistant"] = "Asistent požadavků";
+$lang["ticket_assistant_instructions"] = "Přidává do systému tiketů generování odpovědí s pomocí umělé inteligence.";
+$lang["ai_chatbox"] = "Chatbox s umělou inteligencí";
+$lang["ai_chatbox_instructions"] = "Poskytuje přístup k asistentovi s umělou inteligencí prostřednictvím trvalého chatovacího rozhraní. Je přístupný z horního navigačního panelu.";
+$lang["quick_assistant_settings"] = "Nastavení rychlého asistenta";
+$lang["ticket_assistant_settings"] = "Nastavení asistenta požadavků";
+$lang["ai_chatbox_settings"] = "Nastavení chatovacího okna s umělou inteligencí";
+$lang["can_access_quick_assistant"] = "Je možné použít rychlý asistent?";
+$lang["set_ai_assistant_permissions"] = "Nastavení oprávnění asistenta s umělou inteligencí";
+$lang["can_access_ai_chatbox"] = "Je možné přistupovat k chatovacímu okně s umělou inteligencí?";
+$lang["accessible_ai_agents"] = "Přístupní agenti s umělou inteligencí";
+
+$lang["gemini"] = "Gemini";
+$lang["enable_gemini"] = "Povolit Gemini";
+$lang["gemini_api_key"] = "Klíč API Gemini";
+$lang["enter_your_gemini_api_key"] = "Zadejte svůj klíč API Gemini";
+$lang["gemini_error_credentials_message"] = "Ověření u Gemini se nezdařilo. Zkontrolujte prosím svůj klíč API.";
+$lang["ai_service"] = "Služba umělé inteligence";
+$lang["tts"] = "TTS (převod textu na řeč)";
+$lang["video"] = "Video";
+
+$lang["change_email_address"] = "Změnit e-mailovou adresu";
+$lang["sales_executive"] = "Obchodní manažer";
+
+$lang['timer_not_available_for_personal_tasks'] = "Časovač není dostupný pro osobní úkoly.";
+$lang['timer_context_required'] = "Časovač vyžaduje platný kontext.";
+
+$lang['general_task_timesheet'] = "Výkaz obecných úkolů";
+$lang['ticket_timesheet'] = "Výkaz požadavků";
+$lang["import_max_row_limit_exceeded"] = "Nahraný soubor překračuje maximální povolený počet řádků. Maximální povolený počet řádků je %s.";
+
+$lang["image"] = "Obraz";
+$lang["show_item_image_in_contract_item_list"] = "Zobrazit obrázek položky v seznamu položek smlouvy";
+$lang["show_item_image_in_proposal_item_list"] = "Zobrazit obrázek položky v seznamu položek nabídky";
+$lang["payment_flow"] = "Platební tok";
+$lang["process_your_payment_to_place_the_order"] = "Zpracujte platbu pro odeslání objednávky.";
+$lang["process_payment"] = "Zpracovat platbu";
+
+$lang["confirm_and_proceed_to_payment"] = "Potvrdit a pokračovat k platbě";
+
+$lang["contracts_expiring_soon"] = "Smlouvy brzy končí";
+$lang["ask_for_confirmation_before_ticket_reply"] = "Před odpovědí na tiket si vyžádejte potvrzení";
+$lang["send_ticket_reply_confirmation_message"] = "Jste si jistý/á? Tuto odpověď pošlete svému klientovi.";
+
+$lang["public_holiday"] = "Svátek";
+
+$lang["client_can_access_knowledge_base_only_after_login"] = "Klient má přístup k znalostní databázi pouze po přihlášení.";
+$lang["knowledge_base_login_required_help_text"] = "Znalostní báze je veřejně přístupná, pokud tuto možnost nepovolíte.";
+
+$lang["import_max_row_limit_exceeded"] = "Nahraný soubor překračuje maximální povolený počet řádků. Maximální povolený počet řádků je %s.";
+
+$lang["recent_chats"] = "Nedávné chaty";
+$lang["no_ai_agents_found"] = "Nenaleženi žádní agenti umělé inteligence";
+$lang["ask_anything"] = "Zeptejte se na cokoli";
+$lang["thinking"] = "Myslící";
+$lang["ai_agent_permission_error_message"] = "K tomuto agentovi s umělou inteligencí nemáte přístup.";
+$lang["mark_as_active"] = "Označit jako aktivní";
+$lang["agent_status_updated"] = "Stav agenta aktualizován!";
+
+$lang["initial_ai_chat_message"] = "Dobrý den! <br /> Jak vám mohu pomoci?";
+
+$lang["contact_type"] = "Typ kontaktu";
+$lang["select_existing"] = "Vyberte existující";
+$lang["use_existing_password"] = "Použít stávající heslo";
+$lang["reject_reason"] = "Důvod odmítnutí";
+$lang["rejection_reason"] = "Důvod odmítnutí";
+
+$lang["order_id"] = "ID objednávky";
+$lang["estimate_id"] = "ID odhadu";
+$lang["proposal_id"] = "ID návrhu";
+$lang["contract_id"] = "ID smlouvy";
+
+$lang["about"] = "O";
+$lang["contact_us"] = "Kontaktujte nás";
+$lang["links"] = "Odkazy";
+
+$lang["import_max_row_limit_exceeded"] = "Nahraný soubor překračuje maximální povolený počet řádků. Maximální povolený počet řádků je %s.";
+$lang["access_denied"] = "Přístup zamítnut!";
+
+$lang["social_link"] = "Sociální odkaz";
+$lang["edit_footer_social_link"] = "Upravit odkaz na sociální sítě v zápatí";
+$lang["brand_profile"] = "Profil značky";
+$lang["custom_column"] = "Vlastní sloupec";
+$lang["link"] = "Odkaz";
+$lang["quick_links"] = "Rychlé odkazy";
+$lang["quick_link_name"] = "Název rychlého odkazu";
+$lang["edit_footer_quick_link"] = "Rychlý odkaz pro úpravu zápatí";
+$lang["upload_icon"] = "Ikona nahrání";
+$lang["link_title"] = "Název odkazu";
+
+/* Version 4.1 */
+$lang["show_topmenu_in_signin_page"] = "Zobrazit horní menu na přihlašovací stránce";
+$lang["disable_gender_input_in_clients"] = "Zakázat zadávání pohlaví v klientech";
+
+$lang["in_a_few_words_tell_us_what_your_enquiry_is_about"] = "Stručně řečeno, čeho se váš dotaz týká";
+$lang["what_can_we_help_you_with"] = "S čím vám můžeme pomoci?";
+$lang["provide_a_detailed_description"] = "Uveďte podrobný popis";
+
+$lang["ai_service_unavailable_message"] = "Asistent s umělou inteligencí momentálně není k dispozici. Zkuste to prosím znovu později nebo kontaktujte svého administrátora.";
+
+/* Version 4.2 */
+
+$lang["editable_by_admins_only"] = "Upravitelné pouze administrátory";
+$lang["parent_category"] = "Nadřazená kategorie";
+$lang["how_can_we_improve_this_article"] = "Jak můžeme tento článek vylepšit?";
+$lang["new_ticket_created_by_ticket_form"] = "Nový požadavek z formuláře požadavků";
+$lang["move_to_left_section"] = "Přesunout do levé sekce";
+$lang["move_to_right_panel"] = "Přesunout na pravý panel";
+
+$lang["enter_a_number"] = "Zadejte prosím platné číslo.";
+$lang["store_item_not_available"] = "Tato položka již není k dispozici. Prosím, odeberte ji z košíku:";
+$lang["digital_delivery"] = "Digitální doručení";
+$lang["digital_delivery_help_message"] = "Kupující obdrží tyto soubory a pokyny na stránce objednávky po zaplacení.";
+$lang["delivery_instructions"] = "Pokyny k doručení";
+$lang["delivery_instructions_placeholder"] = "Např.: odkaz ke stažení, kroky instalace, postup aktivace";
+$lang["downloadable_files"] = "Soubory ke stažení";
+$lang["delivery_details"] = "Podrobnosti o doručení";
+$lang["delivery_details_added"] = "Přidány podrobnosti o doručení";
+$lang["order_item_delivery_details_placeholder"] = "Např.: licenční klíč, přihlašovací údaje, informace o serveru";
+$lang["order_item_delivery_details_help_message"] = "Pouze pro tuto objednávku. Viditelné pro klienta po vydání dodávek.";
+$lang["downloads"] = "Stažení";
+$lang["released"] = "Vydáno";
+$lang["not_released"] = "Nevydáno";
+$lang["deliverables_released_message"] = "Vydáno klientovi v";
+$lang["deliverable_not_available"] = "Není k dispozici";
+$lang["deliverables_paid_not_released_message"] = "Objednávka je zaplacena, ale dodávky nejsou uvolněny.";
+$lang["deliverables_release_after_payment_message"] = "Automaticky se uvolní po úplném zaplacení faktury objednávky. Můžete je také uvolnit ručně.";
+$lang["deliverables_available_after_payment_message"] = "Vaše soubory ke stažení a informace o doručení budou k dispozici zde po zaplacení.";
+$lang["release_deliverables"] = "Uvolnění pro klienta";
+$lang["withhold_deliverables"] = "Zadržovat od klienta";
+$lang["renewal"] = "Obnova";
+$lang["buyer_inputs"] = "Vstupy kupujících";
+$lang["buyer_inputs_help_message"] = "Informace, které kupující poskytne při přidávání této položky do košíku. Např.: název domény.";
+$lang["add_buyer_input"] = "Přidat vstup kupujícího";
+$lang["checkout_field_title_placeholder"] = "Např.: Název domény";
+$lang["checkout_field_options_placeholder"] = "Možnosti oddělené čárkami. Např.: USA, Evropa, Asie";
+$lang["item_checkout_fields_help_message"] = "Prosím, uveďte následující informace.";
+$lang["optional"] = "Volitelný";
+$lang["unlimited"] = "Neomezený";
+$lang["fixed_quantity"] = "Pevné množství";
+$lang["fixed_quantity_help_message"] = "Kupující nemohou měnit množství. Např.: softwarová licence.";
+$lang["item_recurring_help_message"] = "Faktura k objednávce se vztahuje na první období. Po jejím zaplacení se vytvoří předplatné pro fakturaci na další období.";
+$lang["item_cycles_help_message"] = "Celkový počet fakturačních cyklů včetně prvního. Ponechte prázdné pro neomezený počet.";
+$lang["order_summary"] = "Souhrn objednávky";
+$lang["order_payment_cart_kept_message"] = "Váš košík je uložen, dokud není platba dokončena.";
+$lang["one_order_waiting_for_payment"] = "1 objednávka čeká na platbu";
+$lang["orders_waiting_for_payment"] = "%s objednávek čeká na platbu";
+$lang["pay_now"] = "Zaplatit nyní";
+$lang["billed_daily"] = "Fakturováno denně";
+$lang["billed_weekly"] = "Fakturováno týdně";
+$lang["billed_monthly"] = "Fakturováno měsíčně";
+$lang["billed_yearly"] = "Účtováno ročně";
+$lang["billed_every"] = "Fakturováno každých %s";
+$lang["total_payments_count"] = "%s plateb";
+$lang["recurring_item_client_message"] = "Opakující se položka. Za první období platíte nyní; další období se fakturují automaticky.";
+$lang["recurring_items_in_order_message"] = "Vaše objednávka obsahuje opakující se položky. Za první období platíte nyní; další období se účtují automaticky.";
+$lang["add_this_item_from_store_message"] = "K této položce potřebujete od vás nějaké informace. Prosím, přidejte ji z obchodu.";
+$lang["online_payment_not_available_message"] = "Online platba momentálně není k dispozici. Pro dokončení objednávky nás prosím kontaktujte.";
+
+$lang["online_payment_verification_failed_message"] = "Nepodařilo se nám ověřit vaši platbu. Pokud vám byla platba naúčtována, kontaktujte nás prosím s tímto ID transakce:";
+$lang["online_payment_pending_message"] = "Vaše platba čeká na zpracování. Bude přidána, jakmile ji poskytovatel platebních služeb potvrdí.";
+$lang["online_payment_failed_message"] = "Platba nebyla dokončena.";
+$lang["online_payment_not_allowed_message"] = "Online platba není pro váš účet k dispozici. Kontaktujte nás.";
+
+$lang["show_item_details_in"] = "Zobrazit podrobnosti o položce v";
+$lang["modal"] = "Modální okno";
+$lang["details_page"] = "Stránka s podrobnostmi";
+$lang["item_page_content"] = "Obsah stránky";
+$lang["item_page_content_help_message"] = "Úplné podrobnosti se zobrazují na stránce položky. Popis se stále používá v košíku, objednávkách a fakturách.";
+$lang["back_to_store"] = "Zpět do obchodu";
+
+$lang["enable_store_item_comments"] = "Povolit komentáře k položkám";
+$lang["enable_store_item_reviews"] = "Povolit recenze položek";
+$lang["store_feedback_details_page_required_message"] = "Pro použití komentářů a recenzí nastavte „Zobrazit podrobnosti o položce v“ na „Stránka s podrobnostmi“.";
+$lang["store_reviews"] = "Recenze";
+$lang["store_reviews_count"] = "%s recenzí";
+$lang["store_one_review"] = "1 recenze";
+$lang["store_team_badge"] = "Tým";
+$lang["store_write_a_reply"] = "Napište odpověď...";
+$lang["store_comment_signin_message"] = "Přihlaste se pro napsání komentáře";
+$lang["store_comment_hidden"] = "Skrytý";
+$lang["store_hide_comment"] = "Skrýt před veřejností";
+$lang["store_show_comment"] = "Zobrazit veřejnosti";
+$lang["store_no_comments_message"] = "Zatím žádné komentáře.";
+$lang["store_write_a_review"] = "Ohodnoťte tuto položku a sdělte ostatním svůj názor.";
+$lang["store_edit_your_review"] = "Upravte svou recenzi";
+$lang["store_your_review"] = "Vaše recenze";
+$lang["store_review_placeholder"] = "Napište svou recenzi (volitelné)";
+$lang["store_review_signin_message"] = "Přihlaste se a napište recenzi";
+$lang["store_no_reviews_message"] = "Zatím žádné recenze.";
+$lang["store_review_reply_placeholder"] = "Napište odpověď na tuto recenzi";
+$lang["store_review_rating_required"] = "Vyberte prosím hodnocení.";
+$lang["store_review_only_clients_message"] = "Položky mohou hodnotit pouze klienti.";
+$lang["store_review_only_buyers_message"] = "Tuto položku si můžete nechat zkontrolovat po doručení vaší objednávky.";
+$lang["store_review_already_submitted_by_client"] = "Někdo z vaší společnosti již tuto položku zhodnotil.";
+$lang["store_item_comment_created"] = "Položka v obchodě okomentována";
+$lang["store_item_comment_replied"] = "Odpověď na komentář k položce v obchodě";
+$lang["store_item_review_submitted"] = "Položka v obchodě zkontrolována";
+$lang["store_item_review_replied"] = "Odpověď na recenzi položky v obchodě";
+$lang["notification_store_item_comment_created"] = "Komentář k položce v obchodě.";
+$lang["notification_store_item_comment_replied"] = "Odpověď na komentář k položce v obchodě.";
+$lang["notification_store_item_review_submitted"] = "Recenzoval(a) jsem položku v obchodě.";
+$lang["notification_store_item_review_replied"] = "Odpověděl jsem na vaši recenzi.";
+$lang["store_item_managers"] = "Vedoucí prodejen";
+$lang["store_item_comment_participants"] = "Komentář účastníků";
+$lang["store_item_reviewer"] = "Recenzent";
+
+$lang["store_image_ratio"] = "Poměr stran obrazu v obchodě";
+$lang["store_image_size_recommendation"] = "Doporučená velikost obrázku: %s (poměr stran %s).";
+
+$lang["buy_now"] = "Koupit nyní";
+$lang["store_page_button"] = "Tlačítko stránky obchodu";
+
+$lang["store_banner"] = "Banner obchodu";
+$lang["store_banner_image"] = "Obrázek banneru";
+$lang["html_content"] = "HTML obsah";
+$lang["store_banner_html_help_message"] = "Lze použít HTML s tagem &lt;style&gt;. Styly se použijí pouze uvnitř banneru. Skripty se odstraní.";
+
+$lang["store_banner_width"] = "Šířka banneru";
+$lang["store_banner_width_items"] = "Stejné jako položky";
+$lang["store_banner_width_full"] = "Plná šířka";
+
+$lang["cart"] = "Košík";
+$lang["your_details"] = "Vaše údaje";
+$lang["enable_order_note"] = "Povolit poznámku k objednávce";
+$lang["enable_order_note_help_message"] = "Pokud je tato možnost zakázána, klienti nemohou přidávat poznámky ani soubory a přihlášení klienti krok Vaše údaje přeskočí.";
+
+$lang["invoice_by_provider"] = "Faktura od poskytovatele";
+$lang["invoice_by_provider_help_text"] = "Zapněte, pokud poskytovatel platebních služeb zasílá kupujícímu fakturu. Objednávky v obchodě placené touto metodou zde fakturu neobdrží.";
+$lang["invoice_sent_by_payment_provider"] = "Fakturu zasílá poskytovatel platebních služeb.";
+$lang["transaction_id"] = "ID transakce";
+$lang["invoice_number_sequence_per_company"] = "Samostatné číslo faktury pro každou společnost";
+$lang["invoice_number_sequence_per_company_help_text"] = "Každá společnost má svou vlastní sekvenci. Stávající faktury se nezmění.";
+
+$lang["store_pause_checkout"] = "Pozastavit pokladnu";
+$lang["store_pause_checkout_help_message"] = "Klienti a návštěvníci si mohou prohlížet obchod, ale nemohou zadávat ani platit objednávky. Členové týmu si stále mohou objednávat.";
+$lang["store_resume_checkout_at"] = "Obnovit platbu na";
+$lang["store_resume_checkout_at_help_message"] = "Nechte toto pole prázdné, aby se pozastavilo, dokud ho nevypnete.";
+$lang["store_checkout_paused_title"] = "Platba je na chvíli pozastavena";
+$lang["store_checkout_paused_default_message"] = "Nové objednávky jsou pozastaveny z důvodu údržby. Zkuste to prosím znovu později.";
+$lang["store_checkout_paused_cart_note"] = "Váš košík je uložen.";
+$lang["store_checkout_paused_staff_notice"] = "Pokladna je pro klienty a návštěvníky pozastavena. Stále můžete zadávat objednávky.";
+$lang["store_checkout_expected_back_at"] = "Očekávaný výnos:";
+$lang["store_checkout_time_left"] = "zbývá asi %s";
+$lang["store_checkout_hours_short"] = "hod.";
+$lang["store_checkout_minutes_short"] = "m";
+$lang["store_checkout_try_again"] = "Zkuste to znovu";
+
+$lang["store_settings_access"] = "Přístup k obchodu";
+$lang["store_settings_checkout"] = "Pokladna a platba";
+$lang["store_settings_checkout_description"] = "Jak se objednávky zadávají a platí.";
+$lang["store_settings_store_page"] = "Stránka obchodu";
+$lang["store_settings_maintenance"] = "Údržba";
+$lang["store_settings_maintenance_description"] = "Na chvíli zastavte nové objednávky.";
+
+$lang["ai_agent_action_not_allowed_message"] = "Promiňte, tuto akci nemohu provést.";
+
+$lang["import_from_url"] = "Importovat z URL adresy";
+$lang["import_from_url_help_message"] = "Webová stránka nebo soubor sitemap.xml. Čtou se pouze veřejné stránky stejného webu.";
+$lang["link_depth"] = "Hloubka odkazu";
+$lang["link_depth_0"] = "Pouze tato stránka";
+$lang["link_depth_1"] = "Tato stránka a stránky, na které odkazuje (doporučeno)";
+$lang["link_depth_2"] = "2 úrovně odkazů";
+$lang["link_depth_3"] = "3 úrovně odkazů";
+$lang["max_pages"] = "Maximální počet stránek";
+$lang["max_pages_help_message"] = "Až 50 stránek. Import se zastaví po 2 minutách.";
+$lang["only_pages_under_this_path"] = "Pouze stránky pod touto cestou";
+$lang["url_import_result_message"] = "Importováno %s stránek, přeskočeno %s. Začněte s jejich používáním.";
+$lang["invalid_url"] = "URL adresa není platná.";
+$lang["url_port_not_allowed"] = "Povoleny jsou pouze standardní webové porty (80 a 443).";
+$lang["url_not_public"] = "URL adresa není veřejně přístupná.";
+$lang["url_could_not_be_reached"] = "Stránku se nepodařilo načíst.";
+$lang["url_content_too_large"] = "Stránka je příliš velká.";
+$lang["url_content_type_not_supported"] = "URL adresa není webová stránka.";
+$lang["url_too_many_redirects"] = "URL adresa má příliš mnoho přesměrování.";
+$lang["blocked_by_robots_txt"] = "Webová stránka neumožňuje čtení této stránky (robots.txt).";
+$lang["redirected_to_another_site"] = "URL adresa přesměrovává na jiný web.";
+$lang["no_pages_found"] = "Nebyla nalezena žádná stránka s čitelným textem.";
+$lang["invalid_sitemap"] = "Soubor sitemap není platný.";
+
+$lang["ai_triage"] = "Třídění pomocí umělé inteligence";
+$lang["ai_summary"] = "Shrnutí umělé inteligence";
+$lang["ai_suggested_reply"] = "Navrhovaná odpověď";
+$lang["ai_suggested_changes"] = "Navrhované změny";
+$lang["insert_into_reply"] = "Vložit do odpovědi";
+$lang["ai_no_suggestions"] = "Umělá inteligence nemá pro tento tiket žádné návrhy.";
+$lang["ai_ticket_triage"] = "Třídění požadavků pomocí AI";
+$lang["ai_ticket_triage_instructions"] = "Navrhněte typ tiketu, štítky, příjemce a odpověď. Používá se také automatizací tiketu.";
+$lang["ai_ticket_triage_agent_help"] = "Používají se také pokyny agenta.";
+$lang["ai_receipt_scan"] = "Skenování účtenek s umělou inteligencí";
+$lang["ai_receipt_scan_instructions"] = "Vyplňte formulář výdajů z fotografie nebo PDF účtenky.";
+$lang["ai_receipt_scan_agent_help"] = "Jsou uvedeni pouze aktivní agenti s modelem, který umí číst obrázky a PDF soubory.";
+$lang["ai_feature_agent_not_suitable"] = "Tohoto agenta nelze pro tuto funkci použít.";
+$lang["ai_model_text_only"] = "pouze text";
+$lang["ai_scan_receipt"] = "Naskenujte účtenku";
+$lang["ai_scan_receipt_help"] = "Vyplňte formulář z fotografie účtenky nebo PDF";
+$lang["ai_receipt_file_error"] = "Nahrajte prosím soubor JPG, PNG, WEBP, GIF nebo PDF o velikosti do 10 MB.";
+$lang["ai_receipt_scanned"] = "Formulář se vyplňuje z účtenky. Před uložením prosím zkontrolujte hodnoty.";
+$lang["ai_receipt_currency_warning"] = "Měna účtenky je %s.";
+$lang["new_ticket_created"] = "Vytvořen nový tiket";
+$lang["ai_set_ticket_type"] = "AI: nastavit typ požadavku";
+$lang["ai_add_ticket_labels"] = "AI: přidávání štítků";
+$lang["ai_assign_ticket"] = "AI: přiřadit k jednomu z";
+$lang["ai_add_ticket_note"] = "AI: přidejte poznámku se shrnutím a odpovědí";
+
+$lang["create_a_ticket"] = "Vytvořit tiket";
+$lang["visitor"] = "Návštěvník";
+
+$lang["ai_chat"] = "Chat s umělou inteligencí";
+$lang["ai_chats"] = "Chaty s umělou inteligencí";
+$lang["ai_chat_ask_us"] = "Zeptejte se nás";
+$lang["ai_chat_choose_an_assistant"] = "Vyberte si, s kým chcete chatovat.";
+$lang["ai_chat_talk_to_a_person"] = "Promluvte si s osobou";
+$lang["ai_chat_start_new_chat"] = "Začít nový chat";
+$lang["ai_chat_team_member_will_reply"] = "Člen týmu odpoví v tomto chatu.";
+$lang["ai_chat_no_answer_message"] = "Promiňte, na to jsem nenašel odpověď.";
+$lang["ai_chat_human_request_message"] = "Jistě, náš tým vám s tím může pomoci.";
+$lang["ai_chat_related_articles"] = "Tyto články by mohly pomoci:";
+$lang["ai_chat_choose_an_option"] = "Můžete si také vybrat možnost níže.";
+$lang["ai_chat_transferred_message"] = "Předal jsem tento chat uživateli %s. Brzy vám zde odpoví.";
+$lang["ai_chat_ticket_created_message"] = "Příspěvek %s byl vytvořen. Náš tým na něj brzy odpoví.";
+$lang["ai_chat_transcript"] = "Tento tiket byl vytvořen z chatu s umělou inteligencí. Přepis chatu:";
+$lang["ai_chat_too_many_messages"] = "Odeslali jste příliš mnoho zpráv. Zkuste to prosím znovu později.";
+$lang["ai_chat_enter_your_email"] = "Zadejte prosím své jméno a e-mail, aby vás náš tým mohl kontaktovat.";
+$lang["ai_chat_visitors"] = "Veřejní návštěvníci";
+$lang["ai_chat_customer"] = "Zákazník";
+$lang["ai_chat_last_activity"] = "Poslední aktivita";
+$lang["ai_chat_status_active"] = "Odpovídání umělou inteligencí";
+$lang["ai_chat_status_transferred"] = "S týmem";
+$lang["ai_chat_status_closed"] = "ZAVŘENO";
+$lang["ai_chat_write_a_reply"] = "Napište odpověď zákazníkovi...";
+$lang["ai_chat_reply_help"] = "Vaše odpověď zastaví umělou inteligenci v tomto chatu.";
+$lang["ai_chat_send_reply"] = "Poslat";
+$lang["ai_chat_transfer_to"] = "Převod do";
+$lang["ai_chat_return_to_ai"] = "Nechte AI znovu odpovědět";
+$lang["ai_chat_close_chat"] = "Zavřít chat";
+$lang["ai_chat_improve_answer"] = "Vylepšit odpověď";
+$lang["ai_chat_improve_answer_help"] = "Napište správnou odpověď. Bude uložena jako trénovací data %s.";
+$lang["ai_chat_customer_question"] = "Otázka zákazníka";
+$lang["ai_chat_correct_answer"] = "Správná odpověď";
+$lang["ai_chat_feedback_help"] = "Klikněte na „Vylepšit odpověď“ pod odpovědí AI, abyste agenta naučili.";
+$lang["ai_chat_feedback_trained"] = "Odpověď je uložena a agent je s ní trénován.";
+$lang["ai_chat_feedback_saved_not_trained"] = "Odpověď je uložena. Naučte agenta, jak ji používat.";
+
+$lang["ai_customer_chat"] = "Klientský a veřejný chat";
+$lang["ai_customer_chat_instructions"] = "Umožněte klientům a návštěvníkům webových stránek chatovat s agenty s umělou inteligencí.";
+$lang["ai_customer_chat_view_chats"] = "Zobrazit chaty";
+$lang["ai_customer_chat_access"] = "Kdo může chatovat";
+$lang["ai_customer_chat_access_description"] = "Zapněte chat pro klienty, návštěvníky nebo obojí a vyberte jejich agenty.";
+$lang["ai_customer_chat_client_agents"] = "Klientský portál";
+$lang["ai_customer_chat_client_agents_help"] = "Zobrazeno na klientském portálu.";
+$lang["ai_customer_chat_public_agents"] = "Veřejní návštěvníci";
+$lang["ai_customer_chat_public_agents_help"] = "Zobrazuje se na veřejných stránkách (přihlášení, obchod, znalostní báze).";
+$lang["ai_customer_chat_fallback"] = "Když umělá inteligence nedokáže odpovědět";
+$lang["ai_customer_chat_fallback_description"] = "Používá se také, když zákazník požaduje osobu.";
+$lang["ai_customer_chat_suggest_kb_articles"] = "Navrhněte články znalostní báze";
+$lang["ai_customer_chat_offer_ticket"] = "Nabídka vytvoření tiketu";
+$lang["ai_customer_chat_module_disabled"] = "Modul je deaktivován.";
+$lang["ai_customer_chat_offer_transfer"] = "Nabídněte si rozhovor s osobou";
+$lang["ai_customer_chat_offer_transfer_help"] = "Člen týmu odpovídá ve stejném chatu.";
+$lang["ai_customer_chat_transfer_to"] = "Výchozí člen týmu";
+$lang["ai_customer_chat_transfer_client_chats_to_manager"] = "Přenos chatů klientů manažerovi klienta";
+$lang["ai_customer_chat_transfer_client_chats_to_manager_help"] = "Používá správce klienta nebo vlastníka, jinak výchozího člena týmu.";
+$lang["ai_customer_chat_review"] = "Recenze";
+$lang["ai_customer_chat_review_description"] = "Administrátoři a recenzenti vidí všechny chaty, odpovídají na ně a vylepšují je. Ostatní vidí pouze chaty, které jim byly převedeny.";
+$lang["ai_customer_chat_reviewers"] = "Recenzenti";
+$lang["ai_customer_chat_select_agents"] = "Vyberte prosím alespoň jednoho agenta.";
+$lang["ai_customer_chat_select_agents_for_type"] = "Vyberte prosím agenty každého chatu, který jste zapnuli.";
+$lang["ai_customer_chat_enable_client_chat"] = "Povolit chat s klientem";
+$lang["ai_customer_chat_enable_visitor_chat"] = "Povolit chat pro návštěvníky";
+$lang["ai_customer_chat_client_chat"] = "Chat s klientem";
+$lang["ai_customer_chat_visitor_chat"] = "Chat pro návštěvníky";
+$lang["ai_customer_chat_on"] = "Na";
+$lang["ai_customer_chat_off"] = "Vypnuto";
+$lang["unread"] = "Nepřečtený";
+$lang["ai_customer_chat_select_transfer_to"] = "Vyberte prosím výchozího člena týmu.";
+
+$lang["ai_chat_transferred"] = "Chat s umělou inteligencí přenesen";
+$lang["ai_chat_customer_replied"] = "Zákazník odpověděl v chatu s umělou inteligencí";
+$lang["notification_ai_chat_transferred"] = "Chat s umělou inteligencí byl převeden na %s.";
+$lang["notification_ai_chat_customer_replied"] = "Odeslána nová zpráva v chatu s umělou inteligencí.";
+$lang["ai_chat_assignee"] = "Přidělený člen týmu";
+$lang["x_min_ago"] = "Před %s minutami";
+$lang["x_h_ago"] = "Před %sh";
+
+$lang["online"] = "Online";
+$lang["last_seen"] = "Naposledy viděn";
+$lang["tenure"] = "Držba";
+$lang["x_year"] = "%s rok";
+$lang["x_years"] = "%s let";
+$lang["x_month"] = "%s měsíc";
+$lang["x_months"] = "%s měsíců";
+$lang["less_than_a_month"] = "Méně než měsíc";
+$lang["change_photo"] = "Změnit fotografii";
+
+$lang["image_size_error_message"] = "Obrázek by měl být %s.";
+$lang["remove_picture"] = "Odebrat obrázek";
+$lang["profile_picture"] = "Profilový obrázek";
+
+$lang["order_details"] = "Podrobnosti objednávky";
+$lang["submit_order"] = "Odeslat objednávku";
+$lang["confirm_and_pay"] = "Potvrdit a zaplatit";
+$lang["confirm_and_pay_with"] = "Potvrďte a zaplaťte pomocí %s";
+$lang["no_online_payment_method_available"] = "Pro tuto objednávku není k dispozici žádný způsob platby online. Kontaktujte nás.";
+
+$lang["enable_item_taxes"] = "Povolit daně z položek";
+$lang["enable_item_taxes_help_message"] = "Ke každé položce připočítejte až dvě daně. Ty se zkopírují do faktury s danou položkou.";
+$lang["item_tax_code_label"] = "Štítek s daňovým kódem položky";
+$lang["item_tax_code_label_help_message"] = "Zobrazuje pole s daňovým kódem u položek a řádků faktury. Pro skrytí ponechte pole prázdné.";
+$lang["item_tax_code_label_placeholder"] = "Např.: HSN/SAC";
+$lang["item_taxes"] = "Daně z položek";
+$lang["apply_invoice_taxes"] = "Uplatnit fakturační daně";
+$lang["apply_invoice_taxes_help_message"] = "Přidá k tomuto řádku fakturační daně, a to nad rámec daní z položek.";
+
+$lang["shortcut"] = "Zkratka";
+$lang["unpaid_invoices"] = "Nezaplacené faktury";
+$lang["recent_payments"] = "Nedávné platby";
+$lang["recent_orders"] = "Nedávné objednávky";
+$lang["recent_announcements"] = "Nedávná oznámení";
+$lang["view_all"] = "Zobrazit vše";
+$lang["support"] = "Podpora";
+
+$lang["search_widgets"] = "Vyhledávání widgetů";
+$lang["custom_widget"] = "Vlastní widget";
+$lang["add_to_dashboard"] = "Přidat na řídicí panel";
+$lang["remove_from_dashboard"] = "Odebrat z řídicí jednotky";
+$lang["delete_row"] = "Smazat řádek";
+$lang["team_and_time"] = "Tým a čas";
+$lang["clients_and_leads"] = "Klienti a potenciální zákazníci";
+$lang["planning"] = "Plánování";
+$lang["navigation"] = "Navigace";
+$lang["custom_widgets"] = "Vlastní widgety";
+$lang["choose_row_layout"] = "Vyberte rozvržení řádků";
+$lang["widget_library_help_message"] = "Přetáhněte widget do sloupce nebo jej přidejte kliknutím na +.";
+$lang["empty_dashboard_editor_message"] = "Tento dashboard je prázdný. Vyberte níže rozvržení řádků a poté přidejte widgety.";
+$lang["project_management"] = "Řízení projektů";
+
+$lang["add_custom_link"] = "Přidat vlastní odkaz";
+$lang["edit_custom_link"] = "Upravit vlastní odkaz";
+$lang["drag_to_reorder"] = "Přetažením změníte pořadí";
+$lang["social_links_settings_help"] = "Zapněte odkazy na sociální sítě, které si uživatelé mohou přidávat do svých profilů. Přetažením změníte pořadí. Používá se také pro zápatí.";
+$lang["social_link_icon_help"] = "Čtvercový SVG nebo PNG, zobrazený o rozměrech 16 x 16 px.";
+$lang["social_link_icon_required"] = "Prosím nahrajte ikonu.";
+$lang["no_social_links_enabled"] = "Nejsou zapnuté žádné odkazy na sociální sítě. Zapněte je v Nastavení &gt; Odkazy na sociální sítě.";
+$lang["manage_social_links"] = "Spravovat odkazy na sociální sítě";
+$lang["social_links_profile_help"] = "Přidejte odkazy na celý profil. Pro skrytí ponechte prázdné.";
+$lang["invalid_social_link"] = "Odkaz %s není platný. Přidejte prosím zabezpečený odkaz, například %s.";
+$lang["menu"] = "Menu";
+$lang["home"] = "Domov";
+$lang["ai"] = "Umělá inteligence";
+$lang["allow_code_files_in_tickets"] = "Povolit PHP soubory v tiketech";
+$lang["allow_code_files_in_tickets_help_message"] = "Uloženy jako soubory prostého textu. Lze je pouze stáhnout, nikdy ne spustit.";
+
+$lang["old_price"] = "Stará cena";
+$lang["old_price_help_message"] = "Zobrazeno přeškrtnuté, pokud je vyšší než sazba.";
+$lang["show_store_item_sales_count"] = "Zobrazit počet prodejů";
+$lang["show_store_items_by_category"] = "Zobrazit položky podle kategorie";
+$lang["store_one_sale"] = "1 prodej";
+$lang["store_sales_count"] = "%s prodejů";
+$lang["store_grid_columns"] = "Sloupce mřížky";
+
+$lang["store_options"] = "Možnosti obchodu";
+$lang["available_in_store"] = "K dispozici v obchodě";
+$lang["not_available_in_store"] = "Není k dispozici v obchodě";
+
+$lang["featured"] = "Doporučené";
+$lang["store_featured_items"] = "Doporučené položky";
+$lang["show_store_featured_items"] = "Zobrazit vybrané položky";
+
+$lang["store_item_details_info"] = "Informace pod tlačítky";
+$lang["store_item_details_info_help_message"] = "Zobrazeno na stránce s podrobnostmi o položce. Lze použít HTML a ikony pírka.";
+
+$lang["custom_field_group_clients_leads"] = "Klienti a potenciální zákazníci";
+$lang["custom_field_group_projects_work"] = "Projekty a práce";
+$lang["cf_visibility_document_note"] = "Zobrazuje se v dokumentech, takže je viditelné pro všechny, kteří dokument vidí.";
+$lang["cf_style_stacked"] = "Skládané";
+$lang["cf_style_highlight"] = "Zvýraznit";
+$lang["cf_additional_info"] = "Další informace";
+$lang["cf_position_invoice_right_panel"] = "Pravý panel faktury";
+$lang["cf_position_invoice_below_document"] = "Pod fakturou";
+$lang["cf_position_item_below_description"] = "Pod popisem";
+$lang["cf_position_item_below_buy_button"] = "Pod tlačítkem koupit";
+$lang["cf_position_item_info_list"] = "Seznam informací o položce";
+$lang["cf_position_item_details_tab"] = "Karta Podrobnosti";
+
+$lang["use_default_email_settings"] = "Použít výchozí nastavení e-mailu";
+$lang["ticket_email_settings_help_message"] = "Odesílejte e-maily s tiketami z jiné e-mailové adresy.";
+
+$lang["import_articles"] = "Importovat články";
+$lang["html_files"] = "HTML soubory";
+$lang["import_articles_help_message"] = "Jeden článek na soubor. Název pochází z názvu stránky, prvního písmene H1 nebo názvu souboru.";
+$lang["articles_import_result_message"] = "Importováno %s článků, %s přeskočeno.";
+
+$lang["hide_fields_on_ticket_embedded_form"] = "Skrýt pole z vloženého formuláře";
+$lang["default_ticket_type"] = "Výchozí typ požadavku";
+$lang["success_message"] = "Zpráva o úspěchu";
+$lang["ticket_form_shortcode_help_message"] = "Chcete-li tento formulář zobrazit na stránce, přidejte do obsahu stránky {TICKET_FORM}. Pro skrytí záhlaví nebo výběr typu požadavku použijte {TICKET_FORM hide_title=1 ticket_type_id=2}.";
+
+$lang["email_log"] = "Protokol e-mailů";
+$lang["email_logs"] = "Protokoly e-mailů";
+$lang["cc"] = "Kópie";
+$lang["bcc"] = "Skrytá kopie";
+$lang["reply_to"] = "Odpovědět na";
+$lang["email_log_message_hidden"] = "Neuloženo, protože je chráněno heslem nebo zabezpečeným odkazem.";
+$lang["system"] = "Systém";
+
+$lang["delivered"] = "Doručeno";
+
+$lang["lead_contact_exists_on_client"] = "%s je již kontaktem uživatele %s.";
+$lang["merge_into_client"] = "Sloučit do %s";
+$lang["merge_lead_into_client_help_message"] = "Přesune kontakty, soubory, poznámky, úkoly, události, odhady, nabídky a smlouvy tohoto potenciálního zákazníka ke klientovi a odebere potenciálního zákazníka. Vyplní se pouze prázdná pole klienta.";
+
+$lang["ticket_from_client_contact_email"] = "Nový tiket z e-mailu kontaktu klienta (nejste přihlášeni)";
+$lang["email_authentication"] = "Ověření e-mailu (DMARC/DKIM/SPF)";
+$lang["email_authentication_passed"] = "Prošel";
+$lang["email_authentication_failed"] = "Neprošel";
+$lang["email_authentication_unknown"] = "Neznámý";
+$lang["email_authentication_not_passed"] = "Neprošel / Neznámý";
+$lang["ticket_source"] = "Zdroj požadavku";
+$lang["ticket_source_email"] = "E-mail";
+$lang["ticket_source_ticket_form"] = "Formulář požadavku";
+$lang["link_ticket_to_client"] = "Propojit tiket s klientem";
+$lang["do_not_link_ticket_to_client"] = "Nepropojujte tiket s klientem";
+$lang["create_lead_from_sender"] = "Propojte tiket s potenciálním zákazníkem odesílatele (pokud žádný neexistuje, vytvořte nového potenciálního zákazníka)";
+$lang["link_ticket_to_existing_lead_of_sender"] = "Propojte tiket s existujícím potenciálním zákazníkem odesílatele";
+$lang["link_ticket_to_client_or_lead_of_sender"] = "Propojte tiket s klientem odesílatele, jinak s jeho potenciálním zákazníkem, jinak s novým potenciálním zákazníkem.";
+$lang["create_lead_if_sender_is_new"] = "Vytvořit nového potenciálního klienta, pokud odesílatel není klient ani potenciální klient (jinak ponechat požadavek nepropojený)";
+$lang["automation_no_conditions_help"] = "Žádné podmínky: akce se spustí pokaždé.";
+$lang["link_to_existing_lead"] = "Odkaz na existujícího potenciálního zákazníka";
+$lang["link_to_new_lead"] = "Odkaz na nového potenciálního zákazníka";
+$lang["link_to_this_lead"] = "Odkaz na tohoto potenciálního zákazníka";
+$lang["unlink_lead"] = "Odpojit potenciálního zákazníka";
+$lang["ticket_email_belongs_to_client_contact"] = "Tento e-mail patří uživateli %s na adrese %s.";
+$lang["ticket_email_belongs_to_lead"] = "Tento e-mail patří zájemci %s.";
+$lang["link_to_this_client"] = "Odkaz na tohoto klienta";
+$lang["verified_sender"] = "Ověřený odesílatel";
+$lang["unverified_sender"] = "Neověřený odesílatel";
+$lang["verified_sender_help_message"] = "Doména odesílatele prošla certifikací DMARC, DKIM nebo SPF.";
+$lang["unverified_sender_help_message"] = "Doména odesílatele neprošla certifikací DMARC, DKIM ani SPF. Odesílatel pravděpodobně nevlastní tento e-mail.";
+$lang["ticket_reply_by_email"] = "Odpověď na tiket e-mailem";
+$lang["save_reply_as_new_ticket"] = "Nepřidávejte odpověď do tiketu, uložte ji jako nový tiket";
+
+$lang["enable_ticket_live_updates_via_pusher"] = "Povolit aktualizace tiketů v reálném čase";
+$lang["enable_ticket_live_updates_via_pusher_help_message"] = "Zobrazit nové tikety a odpovědi bez nutnosti opětovného načítání stránky.";
+$lang["ticket_has_new_reply"] = "Tento tiket má novou odpověď.";
+$lang["check_new_reply_before_sending"] = "Dorazila nová odpověď. Před odesláním si ji prosím zkontrolujte.";
+$lang["new_ticket_received"] = "Přijat nový požadavek.";
+
+$lang["enable_pusher"] = "Povolit tlačnou jednotku";
+$lang["enable_pusher_help_message"] = "Push notifikace a živé aktualizace fungují bez Pusheru. Zapněte tuto možnost pouze pro použití Pusheru.";
+
+$lang["add_video_link"] = "Přidat odkaz na video";
+$lang["video_link_placeholder"] = "Odkaz na YouTube, Vimeo, Loom nebo Dailymotion";
+$lang["wishlist"] = "Seznam přání";
+$lang["add_to_wishlist"] = "Přidat do seznamu přání";
+$lang["remove_from_wishlist"] = "Odebrat ze seznamu přání";
+$lang["enable_store_wishlist"] = "Povolit seznam přání";
+$lang["enable_store_wishlist_help"] = "Klienti si mohou označit položky srdíčkem a zobrazit je ve widgetu Seznam přání.";
+$lang["no_wishlist_items"] = "Ve vašem seznamu přání zatím nejsou žádné položky.";
+$lang["go_to_store"] = "Obchod";
+$lang["too_many_attempts"] = "Příliš mnoho pokusů. Zkuste to prosím znovu později.";
+$lang["import_preview_rows_info"] = "Zobrazeno %s z %s řádků: první řádky a řádky s chybami. Všechny řádky jsou zkontrolovány a budou importovány.";
+$lang["color"] = "Barva";
+$lang["transparent_top_menu"] = "Průhledné pozadí";
+
+$lang["expanded_messages"] = "Rozšířené zprávy";
+$lang["last_message"] = "Poslední zpráva";
+$lang["last_received_messages"] = "Poslední přijaté zprávy";
+
+$lang["check_your_email"] = "Zkontrolujte si e-mail";
+$lang["signup_verification_link_sent"] = "Ověřovací odkaz jsme odeslali na adresu {EMAIL}. Otevřením odkazu dokončete vytvoření účtu. Platnost odkazu vyprší za 24 hodin.";
+$lang["signup_verification_email_not_received"] = "Neobdrželi jste e-mail? Zkontrolujte složku s nevyžádanou poštou nebo to zkuste znovu. Pokud již máte účet:";
+$lang["try_again"] = "Zkuste to znovu";
+$lang["account_created_message"] = "Nyní se můžete přihlásit pomocí svého e-mailu a hesla.";
+$lang["signup_link_invalid"] = "Tento odkaz již není platný";
+$lang["signup_link_invalid_message"] = "Ověřovací odkaz je neplatný, již použitý nebo jeho platnost vypršela. Zaregistrujte se znovu a získejte nový odkaz.";
+
+$lang["email_could_not_be_imported"] = "E-mail se nepodařilo importovat";
+$lang["email_could_not_be_imported_details"] = "Tento e-mail se po několika pokusech nepodařilo importovat. Zkontrolujte prosím schránku, zda tento e-mail neobsahuje.";
+
+/* Version 4.3 */
+
+$lang["select_all_matching_records"] = "Vybrat všech %s odpovídajících záznamů";
+$lang["batch_update_selected_records"] = "Vybráno záznamů: %s";
+$lang["dont_send_notifications"] = "Neodesílat oznámení";
+$lang["batch_update_notifications_muted_help"] = "Vždy zapnuto od %s záznamů.";
+$lang["batch_update_summary_notification_help"] = "Řešitelé dostanou jedno souhrnné oznámení.";
+$lang["batch_update_completed"] = "Hromadná aktualizace dokončena";
+$lang["notification_batch_update_completed"] = "Vám přiřadil záznamy v hromadné aktualizaci.";
+$lang["batch_update_assignees"] = "Řešitelé hromadné aktualizace";
+
+$lang["show_page_number_in_pdf"] = "Zobrazit číslo stránky v PDF";
+
+$lang["default_ticket_type_on_client_portal"] = "Výchozí typ požadavku v klientském portálu";
+
+$lang["ticket_source_app"] = "Aplikace (člen týmu)";
+$lang["ticket_source_client_portal"] = "Klientský portál";
+$lang["unknown_email"] = "Neznámý e-mail";
+$lang["free"] = "Zdarma";
+
+$lang["automation"] = "Automatizace";
+$lang["client_created"] = "Klient vytvořen";
+$lang["task_created"] = "Úkol vytvořen";
+$lang["order_created"] = "Objednávka vytvořena";
+$lang["lead_status_changed"] = "Stav potenciálního klienta změněn";
+$lang["project_status_changed"] = "Stav projektu změněn";
+$lang["task_status_changed"] = "Stav úkolu změněn";
+$lang["order_status_changed"] = "Stav objednávky změněn";
+$lang["created_by_recurring_task"] = "Vytvořeno opakujícím se úkolem";
+$lang["create_task"] = "Vytvořit úkol";
+$lang["clear_custom_field"] = "Vymazat vlastní pole";
+$lang["small_letter_condition_is_includes"] = "obsahuje";
+$lang["small_letter_condition_is_not_includes"] = "neobsahuje";
+$lang["invoice_created"] = "Faktura vytvořena";
+$lang["invoice_status_changed"] = "Stav faktury změněn";
+$lang["invoice_payment_received"] = "Platba faktury přijata";
+$lang["estimate_created"] = "Kalkulace vytvořena";
+$lang["estimate_status_changed"] = "Stav kalkulace změněn";
+$lang["proposal_created"] = "Návrh vytvořen";
+$lang["proposal_status_changed"] = "Stav návrhu změněn";
+$lang["created_by_recurring_invoice"] = "Vytvořeno opakující se fakturou";
+$lang["for_a_lead"] = "Pro potenciálního klienta";
+$lang["create_invoice_from_estimate"] = "Vytvořit koncept faktury z kalkulace";
+
+$lang["enable_time_and_task_billing"] = "Fakturovat úkoly, čas a výdaje";
+$lang["enable_time_and_task_billing_help_message"] = "Nastavte hodinové sazby u projektů a úkolů a přidávejte do faktur nevyfakturovaný čas, úkoly s pevnou cenou a výdaje. Vyfakturované záznamy jsou označeny jako vyfakturované.";
+$lang["default_hourly_rate"] = "Výchozí hodinová sazba";
+$lang["hourly_rate"] = "Hodinová sazba";
+$lang["project_hourly_rate_help_message"] = "Sazba za čas tohoto projektu. Úkoly mohou mít vlastní sazbu. Prázdné = výchozí hodinová sazba.";
+$lang["billing_type"] = "Typ fakturace";
+$lang["task_billing_type_help_message"] = "Hodinová sazba: čas úkolu se fakturuje touto sazbou. Pevná cena: úkol se fakturuje jednou touto cenou. Prázdné = hodinová sazba projektu.";
+$lang["fixed_price"] = "Pevná cena";
+$lang["add_tasks_and_time"] = "Přidat úkoly a čas";
+$lang["bill_per_task_or_ticket"] = "Jeden řádek na úkol / požadavek";
+$lang["bill_each_entry"] = "Jeden řádek na časový záznam";
+$lang["bill_as_one_line"] = "Jeden řádek za veškerý čas";
+$lang["add_to_invoice"] = "Přidat do faktury";
+$lang["nothing_to_bill"] = "Nenalezen žádný nevyfakturovaný čas, úkoly s pevnou cenou ani výdaje.";
+$lang["billed"] = "Vyfakturováno";
+$lang["unbilled"] = "Nevyfakturováno";
+$lang["billing_status"] = "Stav fakturace";
+$lang["billed_hours"] = "Vyfakturované hodiny";
+$lang["billing_item_for_time"] = "Položka pro časové řádky";
+$lang["billing_item_for_tasks"] = "Položka pro úkoly s pevnou cenou";
+$lang["billing_item_for_expenses"] = "Položka pro výdaje";
+$lang["billing_item_help_message"] = "Volitelné. Řádky faktury se propojí s touto položkou: převezmou její vlastní pole (pro e-faktury), její typ jednotky a při daních položek i její daně. Název, popis, množství a sazba se stále berou z vyfakturované práce.";
+$lang["billed_record_edit_notice"] = "Toto je vyfakturováno na faktuře. Změny zde fakturu neaktualizují.";
+$lang["invoice_has_billed_work_client_change_error"] = "Tato faktura obsahuje vyfakturovaný čas, úkoly nebo výdaje svého klienta. Pro změnu klienta nejprve tyto řádky odstraňte.";
+$lang["invoice_has_billed_work_recurring_error"] = "Tato faktura obsahuje vyfakturovaný čas, úkoly nebo výdaje. Opakující se faktura by je vyfakturovala znovu v každé kopii. Nejprve tyto řádky odstraňte.";
+$lang["billing_item_not_found"] = "Vybraná položka nebyla nalezena. Vyberte prosím jinou položku.";
+
+$lang["carried_forward"] = "Převedeno";
+$lang["leave_allowed"] = "Povoleno";
+$lang["leave_used"] = "Čerpáno";
+$lang["leave_remaining"] = "Zbývá";
+$lang["leave_allocations"] = "Přidělení";
+$lang["leave_allocations_help"] = "Prázdné = výchozí hodnota typu dovolené. Změny se ukládají automaticky.";
+$lang["leave_allocation_empty_help"] = "Ponechte povolené dny prázdné pro použití výchozí hodnoty typu dovolené.";
+$lang["leave_copy_from_previous_year"] = "Kopírovat z předchozího roku";
+$lang["leave_year_started_message"] = "Hotovo. Z předchozího roku vytvořeno přidělení: %s.";
+$lang["leave_invalid_days"] = "Zadejte platný počet dní.";
+$lang["leave_days_per_year"] = "Dní za rok";
+$lang["leave_days_per_year_help"] = "Výchozí nárok každého člena týmu. Prázdné = neomezeně. Jiný počet pro člena můžete nastavit v Dovolené > Přidělení.";
+$lang["leave_max_carry_forward"] = "Max. převod";
+$lang["leave_max_carry_forward_help"] = "Nevyčerpané dny převedené do dalšího roku, až do tohoto počtu. 0 = žádné.";
+$lang["leave_auto_approve"] = "Schvalovat automaticky";
+$lang["leave_auto_approve_help"] = "Žádosti o dovolenou tohoto typu se schvalují bez vedoucího.";
+$lang["leave_auto_approved"] = "Schváleno automaticky";
+$lang["leave_count_workdays_only"] = "Počítat jen pracovní dny";
+$lang["leave_count_workdays_only_help"] = "Víkendy (Nastavení > Lokalizace) a události státních svátků se nepočítají jako dny dovolené.";
+$lang["leave_prorate_new_members"] = "Poměrný nárok pro nové členy";
+$lang["leave_prorate_new_members_help"] = "Členové přijatí v tomto roce dostanou výchozí nárok jen za zbývající měsíce (podle data nástupu).";
+$lang["leave_auto_start_new_year"] = "Automaticky zahájit nový rok dovolené";
+$lang["leave_auto_start_new_year_help"] = "Vytvoří nároky nového roku: vlastní nárok každého člena a nevyčerpané dny, pokud je převod zapnutý. Vyžaduje Cron Job.";
+$lang["leave_settings"] = "Nastavení dovolené";
+$lang["leave_applies_to"] = "Platí pro";
+$lang["leave_applies_to_help"] = "Tento typ dovolené dostanou jen tito členové týmu (podle pohlaví v jejich profilu).";
+$lang["leave_type_not_applicable"] = "Tento typ dovolené se na tohoto člena týmu nevztahuje.";
+$lang["leave_carry_forward"] = "Převádět nevyčerpané dny";
+$lang["leave_carry_forward_help"] = "Při zahájení nového roku dovolené se nevyčerpané dny přidají do nového roku, až do max. převodu každého typu dovolené.";
+$lang["leave_start_year_early"] = "Zahájit nový rok dříve (dní předem)";
+$lang["leave_start_year_early_help"] = "Zahájí další rok dovolené tolik dní před 1. lednem, aby členové mohli žádat o dovolenou předem se zůstatkem nového roku. Převedené dny se znovu aktualizují 1. ledna. 0 = 1. ledna.";
+$lang["leave_over_balance"] = "Dovolená nad zůstatek";
+$lang["leave_over_balance_help"] = "Pokud je povoleno, zobrazí se upozornění a zůstatek bude záporný.";
+$lang["leave_over_balance_none"] = "Nepovoleno";
+$lang["leave_over_balance_assign"] = "Povoleno, když ji přidělí vedoucí";
+$lang["leave_over_balance_all"] = "Povoleno pro všechny";
+$lang["leave_hours_per_day"] = "Hodin na den dovolené";
+$lang["leave_no_working_days"] = "Vybraná data neobsahují žádné pracovní dny.";
+$lang["leave_overlaps_existing_leave"] = "Na vybraná data již existuje dovolená.";
+$lang["leave_balance_not_enough"] = "Nedostatečný zůstatek. K dispozici: %s dní.";
+$lang["leave_balance_summary"] = "%s z %s dní zbývá v roce %s";
+$lang["leave_others_on_leave"] = "Další na dovolené v těchto dnech";
+
+$lang["recurring_invoice_creation_time"] = "Vytvářet opakující se faktury a faktury předplatného v";
+$lang["recurring_invoice_creation_time_help_message"] = "Opakující se faktury a faktury předplatného se vytvoří a odešlou v jejich den po tomto čase (časové pásmo systému), do jedné hodiny. Vyžaduje Cron Job.";
+
+$lang["currency_rates"] = "Směnné kurzy";
+$lang["add_currency"] = "Přidat měnu";
+$lang["sync_now"] = "Synchronizovat nyní";
+$lang["api_rate"] = "Kurz API";
+$lang["auto"] = "Automaticky";
+$lang["manual"] = "Ručně";
+$lang["adjustment"] = "Úprava (%)";
+$lang["manual_rate"] = "Ruční kurz";
+$lang["last_synced"] = "Poslední synchronizace";
+$lang["not_available"] = "Není k dispozici";
+$lang["update_rates_daily"] = "Aktualizovat kurzy denně";
+$lang["currency_rates_info"] = "Kurzy pocházejí z %s a jednou denně je aktualizuje %s. Pokud není dostupný, použije se %s. Použijte Automaticky + Úprava pro sledování kurzu API s vaší místní marží, nebo Ručně pro pevný kurz.";
+$lang["currency_rates_format_info"] = "Kurz = kolik měny odpovídá 1 %s.";
+$lang["currency_rate_not_available"] = "Tato měna v API není. Nastavte ruční kurz.";
+$lang["currency_rate_adjustment_help"] = "Přičtěte nebo odečtěte procento od kurzu API, aby odpovídal vašemu místnímu kurzu, např. 2 nebo -1,5.";
+$lang["currency_rates_sync_failed"] = "Kurzy se nepodařilo získat. Zůstávají poslední kurzy.";
+$lang["currency_rates_outdated"] = "Kurzy jsou starší než 3 dny. Zkontrolujte, zda běží Cron Job.";
+$lang["amount_in_currency"] = "Celkem v %s";
+$lang["payment_rates"] = "Kurzy dat plateb";
+$lang["payment_rates_progress"] = "%s / %s plateb";
+$lang["payment_rates_info"] = "Každá platba v jiné měně se přepočítá kurzem data její platby (+ úprava její měny). Cron Job získává minulé kurzy po malých dávkách. Neuhrazené částky používají dnešní kurz.";
+$lang["payment_rates_not_exact"] = "Plateb s nejbližším známým kurzem: %s, pro jejich datum nebyl nalezen kurz. V případě potřeby u těchto plateb nastavte směnný kurz.";
+$lang["no_total_multiple_currencies"] = "Bez součtu: řádky mají různé měny.";
+$lang["recent_invoices"] = "Nedávné faktury";
+$lang["overdue_invoices"] = "Faktury po splatnosti";
+$lang["invoices_due_soon"] = "Faktury s blížící se splatností";
+$lang["top_clients_by_due"] = "Nejvýznamnější klienti podle dlužné částky";
+$lang["payments_by_method"] = "Platby podle způsobu";
+
+$lang["client_portal_layout"] = "Rozvržení klientského portálu";
+$lang["client_portal_layout_help_message"] = "Vyberte, jak se budou vaši klienti pohybovat po portálu. Platí pro každý kontakt klienta.";
+$lang["client_portal_left_menu_layout_description"] = "Plné rozvržení aplikace s nabídkou na levé straně.";
+$lang["client_portal_top_menu_layout_description"] = "Čisté rozvržení jako na webu, s horní lištou a mřížkou rychlých odkazů.";
+$lang["import_notes"] = "Importovat poznámky";
+$lang["client_label_added"] = "Štítek přidán ke klientovi";
+$lang["lead_label_added"] = "Štítek přidán k potenciálnímu klientovi";
+$lang["project_label_added"] = "Štítek přidán k projektu";
+$lang["task_label_added"] = "Štítek přidán k úkolu";
+$lang["added_labels"] = "Přidaný štítek";
+
+$lang["attendance_clocked_in"] = "Příchod označen";
+$lang["attendance_clocked_out"] = "Odchod označen";
+$lang["attendance_not_clocked_out"] = "Stále přítomen (kontrola každou hodinu)";
+$lang["leave_application_created"] = "Žádost o dovolenou vytvořena";
+$lang["leave_status_changed"] = "Stav dovolené změněn";
+$lang["worked_hours"] = "Odpracované hodiny";
+$lang["hours_since_clock_in"] = "Hodin od příchodu";
+$lang["day_type"] = "Den";
+$lang["workday"] = "Pracovní den";
+$lang["weekend"] = "Víkend";
+$lang["on_leave"] = "Na dovolené";
+$lang["notice_days"] = "Dní před začátkem dovolené";
+$lang["applied_by"] = "Požádal";
+$lang["over_balance"] = "Nad zůstatek dovolené";
+$lang["next_to_weekend_or_holiday"] = "Vedle víkendu nebo svátku";
+$lang["approve_leave_if_pending"] = "Schválit dovolenou (pokud čeká)";
+$lang["reject_leave_if_pending"] = "Zamítnout dovolenou (pokud čeká), důvod";
+$lang["small_letter_condition_is_greater_than"] = "je větší než";
+$lang["small_letter_condition_is_less_than"] = "je menší než";
+$lang["small_letter_condition_is_later_than"] = "je později než";
+$lang["small_letter_condition_is_earlier_than"] = "je dříve než";
+$lang["clock_in_time"] = "Čas příchodu";
+$lang["clock_out_time"] = "Čas odchodu";
+$lang["current_time"] = "Aktuální čas";
+$lang["clock_out_at"] = "Označit odchod v";
+$lang["automation_time_required"] = "Vyberte prosím čas pro časové podmínky.";
+$lang["automation_number_required"] = "Zadejte prosím číslo pro podmínky větší než / menší než.";
+
+$lang["show_store_items_by_sub_category"] = "Zobrazit podkategorie jako sekce";
+$lang["store_filters"] = "Filtry obchodu";
+$lang["show_category_filters"] = "Zobrazit filtry kategorií";
+$lang["store_filter_recent"] = "Nedávno přidané";
+$lang["store_filter_top_selling"] = "Nejprodávanější";
+$lang["store_filter_best_rated"] = "Nejlépe hodnocené";
+$lang["store_filter_on_sale"] = "Ve slevě";
+$lang["store_filter_days_placeholder"] = "Přidáno za posledních X dní (prázdné = vše)";
+$lang["show_unavailable_store_items_to_staff"] = "Zobrazit členům týmu položky, které nejsou dostupné v obchodě";
+$lang["order_assigned"] = "Objednávka přiřazena";
+$lang["notification_order_assigned"] = "Přiřadil(a) objednávku uživateli %s";
+$lang["order_assignee"] = "Řešitel objednávky";
+$lang["yes_assigned_orders_only"] = "Ano, pouze přiřazené objednávky";
+$lang["calendar_show_more_link_when_day_is_full"] = "Zobrazit odkaz \"+ další\", když je den plný";
+$lang["calendar_show_more_link_when_day_is_full_help_message"] = "V měsíčním zobrazení se zobrazí jen události, které se do dne vejdou, a ostatní se skryjí pod odkaz \"+ další\". Když je vypnuto, zobrazí se všechny události dne.";
+
+$lang["columns_to_export"] = "Sloupce k exportu";
+$lang["exporting_rows"] = "Exportuje se %s z %s řádků...";
+$lang["select_at_least_one_column"] = "Vyberte alespoň jeden sloupec.";
+$lang["read_only_session_message"] = "Toto je relace pouze pro čtení. Změny nelze uložit.";
+$lang["maintenance_mode_message"] = "Na webu probíhá údržba. Zkuste to prosím znovu za několik minut.";
 
 return $lang;

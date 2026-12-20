@@ -136,7 +136,7 @@ $lang["list_view"] = "Προβολή σε Λίστα";
 $lang["profile_image_changed"] = "Η εικόνα προφίλ έχει αλλάξει.";
 $lang["send_invitation"] = "Αποστολή πρόσκλησης";
 $lang["invitation_sent"] = "Η πρόσκληση εστάλη.";
-$lang["reset_info_send"] = "Μήνυμα εστάλη!<br />Παρακαλώ κοιτάξτε τα εισερχόμενα σας για οδηγίες.";
+$lang["reset_info_send"] = "Αν υπάρχει λογαριασμός με αυτή τη διεύθυνση email, θα σας στείλουμε οδηγίες. Ελέγξτε το email σας.";
 $lang["profile"] = "Προφίλ";
 $lang["my_profile"] = "Το Προφίλ μου";
 $lang["change_password"] = "Αλλαγή Κωδικού";
@@ -165,7 +165,7 @@ $lang["in_date"] = "Ημερομηνία Έναρξης";
 $lang["out_date"] = "Ημερομηνία Λήξης";
 $lang["in_time"] = "Ώρα Έναρξης";
 $lang["out_time"] = "Ώρα Λήξης";
-$lang["clock_started_at"] = "Η μέτρηση ξεκίνησε στις";
+$lang["clock_started_at"] = "Η προσέλευση καταγράφηκε στις";
 $lang["you_are_currently_clocked_out"] = "Αυτή τη στιγμή δεν εργάζεστε";
 $lang["members_clocked_in"] = "Μέλη που εργάζονται";
 $lang["members_clocked_out"] = "Μέλη που δεν εργάζονται";
@@ -615,10 +615,10 @@ $lang["rows_per_page"] = "Σειρές ανά σελίδα";
 $lang["price"] = "Τιμή";
 $lang["security_type"] = "Τύπος Ασφάλειας";
 
-$lang["client_can_view_tasks"] = "Ο πελάτης μπορεί να παρακολουθήσει εργασίες;";
-$lang["client_can_create_tasks"] = "Ο πελάτης μπορεί να δημιουργήσει εργασίες;";
-$lang["client_can_edit_tasks"] = "Ο πελάτης μπορεί να επεξεργαστεί εργασίες;";
-$lang["client_can_comment_on_tasks"] = "Ο πελάτης μπορεί να σχολιάσει εργασίες;";
+$lang["client_can_view_tasks"] = "Ο πελάτης μπορεί να παρακολουθήσει εργασίες";
+$lang["client_can_create_tasks"] = "Ο πελάτης μπορεί να δημιουργήσει εργασίες";
+$lang["client_can_edit_tasks"] = "Ο πελάτης μπορεί να επεξεργαστεί εργασίες";
+$lang["client_can_comment_on_tasks"] = "Ο πελάτης μπορεί να σχολιάσει εργασίες";
 
 $lang["set_project_permissions"] = "Ορισμός δικαιωμάτων Έργων";
 $lang["can_create_projects"] = "Μπορεί να δημιουργήσει Έργα";
@@ -670,7 +670,7 @@ $lang["project_comment_replied"] = "Απαντήθηκε σχόλιο στο Έ�
 $lang["project_customer_feedback_added"] = "Προστέθηκε ανατροφοδότηση πελάτη στο Έργο";
 $lang["project_customer_feedback_replied"] = "Απαντήθηκε ανατροφοδότηση πελάτη στο Έργο";
 $lang["client_signup"] = "Εγγραφή Πελάτη";
-$lang["invoice_online_payment_received"] = "Invoice online payment received";
+$lang["invoice_online_payment_received"] = "Λήφθηκε ηλεκτρονική πληρωμή τιμολογίου";
 $lang["leave_application_submitted"] = "Η αίτηση άδειας υποβλήθηκε";
 $lang["leave_approved"] = "Η άδεια εγκρίθηκε";
 $lang["leave_assigned"] = "Η άδεια ανατέθηκε";
@@ -730,9 +730,9 @@ $lang["general_notification"] = "Γενική ειδοποίηση";
 $lang["disable_online_payment"] = "Απενεργοποίηση ηλεκτρονικών πληρωμών";
 $lang["disable_online_payment_description"] = "Απόκρυψη επιλογών ηλεκτρονικών πληρωμών για αυτόν τον πελάτη.";
 
-$lang["client_can_view_project_files"] = "Ο πελάτης μπορεί να δει αρχεία του Έργου;";
-$lang["client_can_add_project_files"] = "Ο πελάτης μπορεί να προσθέσει αρχεία στο Έργο;";
-$lang["client_can_comment_on_files"] = "Ο πελάτης μπορεί να σχολιάσει αρχεία;";
+$lang["client_can_view_project_files"] = "Ο πελάτης μπορεί να δει αρχεία του Έργου";
+$lang["client_can_add_project_files"] = "Ο πελάτης μπορεί να προσθέσει αρχεία στο Έργο";
+$lang["client_can_comment_on_files"] = "Ο πελάτης μπορεί να σχολιάσει αρχεία";
 $lang["mark_invoice_as_not_paid"] = "Σήμανση τιμολογίου ως ανεξόφλητο"; //Change invoice status to Not Paid;
 
 $lang["set_team_members_permission"] = "Ορισμός δικαιωμάτων μέλους ομάδας";
@@ -931,11 +931,11 @@ $lang["notification_invoice_payment_confirmation"] = "Επιβεβαίωση Π�
 
 /* Version 1.7 */
 
-$lang["client_can_create_projects"] = "Ο πελάτης μπορεί να δημιουργήσει Έργα;";
-$lang["client_can_view_timesheet"] = "Ο πελάτης μπορεί να δει χρονοδιαγράμματα;";
-$lang["client_can_view_gantt"] = "Ο πελάτης μπορεί να δει το Gantt;";
-$lang["client_can_view_overview"] = "Ο πελάτης μπορεί να δει την Επισκόπηση Έργου;";
-$lang["client_can_view_milestones"] = "Ο πελάτης μπορεί να δει Ορόσημα;";
+$lang["client_can_create_projects"] = "Ο πελάτης μπορεί να δημιουργήσει Έργα";
+$lang["client_can_view_timesheet"] = "Ο πελάτης μπορεί να δει χρονοδιαγράμματα";
+$lang["client_can_view_gantt"] = "Ο πελάτης μπορεί να δει το Gantt";
+$lang["client_can_view_overview"] = "Ο πελάτης μπορεί να δει την Επισκόπηση Έργου";
+$lang["client_can_view_milestones"] = "Ο πελάτης μπορεί να δει Ορόσημα";
 
 $lang["items"] = "Προϊόντα";
 $lang["edit_item"] = "Επεξεργασία αντικειμένου";
@@ -1009,8 +1009,8 @@ $lang["recommended_execution_interval"] = "Συνιστώμενη συχνότη
 
 $lang["integration"] = "Ενσωάτωση";
 $lang["get_your_key_from_here"] = "Προμηθευτείτε:";
-$lang["re_captcha_site_key"] = "Site key";
-$lang["re_captcha_secret_key"] = "Secret key";
+$lang["re_captcha_site_key"] = "Κλειδί ιστότοπου";
+$lang["re_captcha_secret_key"] = "Μυστικό κλειδί";
 
 $lang["re_captcha_error-missing-input-secret"] = "Το reCAPTCHA secret λείπει";
 $lang["re_captcha_error-invalid-input-secret"] = "Το reCAPTCHA secret δεν είναι έγκυρο.";
@@ -1027,7 +1027,7 @@ $lang["show_most_recent_ticket_comments_at_the_top"] = "Προβολή των π
 $lang["new_event_added_in_calendar"] = "Η νέα Εκδήλωση προστέθηκε στο Ημερολόγιο";
 $lang["notification_new_event_added_in_calendar"] = "Προστέθηκε μια νέα Εκδήλωση.";
 
-$lang["todo"] = "Προς Διεκπαιρέωση";
+$lang["todo"] = "Προς διεκπεραίωση";
 $lang["add_a_todo"] = "Προσθήκη αντικειμένου προς διεκπαιρέωση...";
 
 /* Version 1.9 */
@@ -1062,9 +1062,9 @@ $lang["summary_details"] = "Περίληψη λεπτομερειών";
 $lang["chat"] = "Συνομιλία";
 $lang["my_preferences"] = "Οι προτιμήσεις μου";
 $lang["show_push_notification"] = "Εμφάνιση ειδοποίησης push";
-$lang["notification_sound_volume"] = "Notification sound volume";
+$lang["notification_sound_volume"] = "Ένταση ήχου ειδοποιήσεων";
 
-$lang["project_reference_in_tickets"] = "Enable project reference";
+$lang["project_reference_in_tickets"] = "Ενεργοποίηση αναφοράς έργου";
 
 $lang["hide_menus_from_client_portal"] = "Απόκρυψη μενού από την πύλη πελάτη";
 $lang["hidden_menus"] = "Κρυφό μενού";
@@ -1075,7 +1075,7 @@ $lang["notification_new_announcement_created"] = "δημιούργησε νέα 
 $lang["month"] = "Μήνας";
 $lang["profit"] = "Κέρδος";
 
-$lang["invoice_due_reminder_before_due_date"] = "Invoice due reminder before due date";
+$lang["invoice_due_reminder_before_due_date"] = "Υπενθύμιση οφειλής τιμολογίου πριν από την ημερομηνία λήξης";
 $lang["send_due_invoice_reminder_notification_before"] = "Αποστολή υπενθύμισης τιμολογίου πριν την ημερομηνία λήξης";
 $lang["send_invoice_overdue_reminder_after"] = "Στείλτε μια υπενθύμιση ληξιπρόθεσμης τιμολόγησης μετά από";
 $lang["invoice_overdue_reminder"] = "ληξιπρόθεσμη υπενθύμιση τιμολογίου";
@@ -1086,14 +1086,14 @@ $lang["notification_invoice_due_reminder_before_due_date"] = "Υπενθύμισ
 $lang["notification_invoice_overdue_reminder"] = "Υπενθύμιση: τιμολόγιο εκπρόθεσμος";
 $lang["notification_recurring_invoice_creation_reminder"] = "Θα δημιουργηθεί σύντομα ένα τιμολόγιο.";
 
-$lang["can_delete_leave_application"] = "Can delete leave application?";
+$lang["can_delete_leave_application"] = "Μπορεί να διαγράψει αίτηση άδειας;";
 $lang["no_of_decimals"] = "όχι. των δεκαδικών";
 
 $lang["checklist"] = "Λίστα ελέγχου";
 $lang["delete_checklist_item"] = "Διαγράψτε το στοιχείο Λίστα ελέγχου";
 
 $lang["save_and_show"] = "Αποθήκευση και εμφάνιση";
-$lang["total_leave_yearly"] = "Total Leave (Yearly)";
+$lang["total_leave_yearly"] = "Συνολική άδεια (ετήσια)";
 
 $lang["new_conversation"] = "Νέα συζήτηση";
 
@@ -1141,7 +1141,7 @@ $lang["edit_widget"] = "Επεξεργασία widget";
 $lang["delete_widget"] = "Διαγραφή widget";
 
 $lang["content"] = "Περιεχόμενο";
-$lang["clock_in_out"] = "Ρολόι in-out";
+$lang["clock_in_out"] = "Προσέλευση / αποχώρηση";
 $lang["custom_widget_details"] = "Προσαρμοσμένες λεπτομέρειες widget";
 
 $lang["total_projects"] = "Σύνολο έργων";
@@ -1158,11 +1158,11 @@ $lang["open_projects_list"] = "Άνοιγμα λίστας έργων";
 $lang["starred_projects"] = "Έργα με αστέρι";
 $lang["completed_projects"] = "Ολοκληρωμένα Έργα";
 
-$lang["new_tickets"] = "Νέα εισιτήρια";
-$lang["closed_tickets"] = "Κλειστά εισιτήρια";
+$lang["new_tickets"] = "Νέα αιτήματα";
+$lang["closed_tickets"] = "Κλειστά αιτήματα";
 
-$lang["clocked_in_team_members"] = "Ρολόι στα μέλη της ομάδας";
-$lang["clocked_out_team_members"] = "Κλειστά μέλη της ομάδας";
+$lang["clocked_in_team_members"] = "Μέλη ομάδας σε βάρδια";
+$lang["clocked_out_team_members"] = "Μέλη ομάδας που αποχώρησαν";
 $lang["latest_online_client_contacts"] = "Τελευταίες επαφές πελατών στο διαδίκτυο";
 $lang["latest_online_team_members"] = "Τώρα online μέλη της ομάδας";
 $lang["my_tasks_list"] = "Λίστα εργασιών μου";
@@ -1243,7 +1243,7 @@ $lang["filters"] = "Φίλτρα";
 $lang["authorized"] = "Εξουσιοδοτημένο";
 $lang["unauthorized"] = "Ανεξουσιοδότητος";
 
-$lang["not_clocked_id_yet"] = "Δεν έχει χρονομετρηθεί ακόμα";
+$lang["not_clocked_id_yet"] = "Δεν έχει καταγραφεί προσέλευση ακόμα";
 
 $lang["create_estimate_request"] = "Δημιουργία αιτήματος εκτίμηση";
 
@@ -1263,7 +1263,7 @@ $lang["unknown_client"] = "Άγνωστος πελάτης";
 
 $lang["income_expenses_widget_help_message"] = "Η έκθεση αυτή μπορεί να χρησιμοποιηθεί μόνο αν χρησιμοποιείτε ενιαίο νόμισμα.";
 
-$lang["assign_myself_in_this_ticket"] = "Αναθέστε τον εαυτό μου σε αυτό το εισιτήριο";
+$lang["assign_myself_in_this_ticket"] = "Ανάθεση του αιτήματος σε εμένα";
 
 $lang["create_new_task"] = "Δημιουργήστε νέα εργασία";
 
@@ -1280,18 +1280,18 @@ $lang["all_timesheets_statistics"] = "Όλα τα στατιστικά φύλλ�
 
 $lang["no_field_has_selected"] = "Δεν έχει επιλεγεί πεδίο!";
 
-$lang["imap_help_message_1"] = "Μπορείτε να ρυθμίσετε μια διεύθυνση email για να δημιουργήσετε αυτόματα τα εισιτήρια όταν λαμβάνετε email σε αυτήν τη διεύθυνση.";
-$lang["imap_help_message_2"] = "Λάβετε υπόψη ότι, το σύστημα θα δημιουργήσει εισιτήρια βάσει των μη αναγνωσμένων email. Μετά τη δημιουργία του εισιτηρίου, τα μηνύματα θα επισημαίνονται ως αναγνωσμένα. Για να λάβετε τις απαντήσεις στα ίδια εισιτήρια, το σύστημα θα ελέγξει την ταυτότητα του εισιτηρίου στο θέμα του email. Εάν δεν υπάρχει αναγνωριστικό εισιτηρίου στο θέμα, αυτό θα θεωρείται νέο εισιτήριο. Μπορείτε να ρυθμίσετε το θέμα του email από το";
+$lang["imap_help_message_1"] = "Μπορείτε να ρυθμίσετε μια διεύθυνση email ώστε να δημιουργούνται αυτόματα αιτήματα όταν λαμβάνετε email σε αυτήν τη διεύθυνση.";
+$lang["imap_help_message_2"] = "Λάβετε υπόψη ότι το σύστημα θα δημιουργεί αιτήματα βάσει των μη αναγνωσμένων email. Μετά τη δημιουργία του αιτήματος, τα μηνύματα θα επισημαίνονται ως αναγνωσμένα. Για να λαμβάνετε τις απαντήσεις στα ίδια αιτήματα, το σύστημα θα ελέγχει το ID του αιτήματος στο θέμα του email. Εάν δεν υπάρχει ID αιτήματος στο θέμα, θα θεωρείται νέο αίτημα. Μπορείτε να ρυθμίσετε το θέμα του email από το";
 $lang["imap_error_credentials_message"] = "Λάθος! Δεν είναι δυνατή η σύνδεση με το imap χρησιμοποιώντας τα διαπιστευτήρια.";
 
-$lang["client_message_own_contacts"] = "Ο πελάτης μπορεί να στείλει/λάβει μήνυμα προς/από δικές του επαφές;";
+$lang["client_message_own_contacts"] = "Ο πελάτης μπορεί να στείλει/λάβει μήνυμα προς/από δικές του επαφές";
 
 $lang["print_invoice"] = "Εκτύπωση τιμολογίου";
 
 $lang["mark_invoice_as_cancelled"] = "Επισήμανση ως ακυρωμένη";
 $lang["cancelled"] = "Ακυρώθηκε";
 $lang["cancelled_at"] = "Ακυρώθηκε στις";
-$lang["cancelled_by"] = "Cancelled by";
+$lang["cancelled_by"] = "Ακυρώθηκε από";
 
 /* Version 2.3 */
 
@@ -1319,17 +1319,17 @@ $lang["past_recurring_date_error_message_title_for_tasks"] = "Ο επιλεγμ�
 $lang["recurring_task_created_via_cron_job"] = "Επαναλαμβανόμενη εργασία που δημιουργήθηκε μέσω του Cron Job";
 $lang["notification_recurring_task_created_via_cron_job"] = "Δημιουργήθηκε νέα εργασία";
 $lang["repeat_type"] = "Επανάληψη τύπου";
-$lang["lead_status"] = "Κατάσταση μολύβδου";
+$lang["lead_status"] = "Κατάσταση δυνητικού πελάτη";
 $lang["add_lead_status"] = "Προσθήκη κατάστασης δυνητικού πελάτη";
 $lang["edit_lead_status"] = "Επεξεργασία κατάστασης δυνητικού πελάτη";
 $lang["delete_lead_status"] = "Διαγραφή κατάστασης δυνητικού πελάτη";
 $lang["owner"] = "Ιδιοκτήτης";
 $lang["make_client"] = "Κάντε πελάτη";
 $lang["client_contacts"] = "Επαφές πελάτη";
-$lang["lead_contacts"] = "Επικεφαλής επαφών";
+$lang["lead_contacts"] = "Επαφές δυνητικού πελάτη";
 $lang["add_a_lead"] = "Προσθέστε δυνητικό πελάτη";
 $lang["source"] = "Πηγή";
-$lang["lead_source"] = "Πηγή μολύβδου";
+$lang["lead_source"] = "Πηγή δυνητικού πελάτη";
 $lang["add_lead_source"] = "Προσθήκη πηγής δυνητικού πελάτη";
 $lang["edit_lead_source"] = "Επεξεργασία πηγής δυνητικού πελάτη";
 $lang["delete_lead_source"] = "Διαγραφή πηγής δυνητικού πελάτη";
@@ -1338,7 +1338,7 @@ $lang["merge_custom_fields"] = "Συγχώνευση προσαρμοσμένω�
 $lang["do_not_merge"] = "Μην συγχωνεύσετε";
 $lang["merge_custom_fields_help_message"] = "Εάν υπάρχουν παρόμοια προσαρμοσμένα πεδία για %s, αυτές οι τιμές θα προστεθούν σε αυτές. Διαφορετικά, αυτό θα δημιουργήσει νέα προσαρμοσμένα πεδία για %s και θα προσθέσει τιμές σε αυτά.";
 $lang["lead_created"] = "Δημιουργήθηκε δυνητικός πελάτης";
-$lang["notification_lead_created"] = "Δημιούργησε ένα νέο προβάδισμα.";
+$lang["notification_lead_created"] = "Δημιούργησε νέο δυνητικό πελάτη.";
 $lang["client_created_from_lead"] = "Δημιουργήθηκε πελάτης από δυνητικό πελάτη";
 $lang["notification_client_created_from_lead"] = "Μετατροπή δυνητικού πελάτη σε πελάτη.";
 $lang["project_deadline"] = "Προθεσμία έργου";
@@ -1349,8 +1349,8 @@ $lang["calendar_event_modified"] = "Το συμβάν ημερολογίου τ�
 $lang["notification_calendar_event_modified"] = "Τροποποιήθηκε ένα συμβάν.";
 
 $lang["there_has_leads_with_this_status"] = "Υπάρχουν δυνητικοί πελάτες με αυτήν την κατάσταση";
-$lang["lead_created_at"] = "Ο μόλυβδος δημιουργήθηκε στις";
-$lang["past_lead_information"] = "Πληροφορίες προηγούμενου μολύβδου";
+$lang["lead_created_at"] = "Ο δυνητικός πελάτης δημιουργήθηκε στις";
+$lang["past_lead_information"] = "Πληροφορίες προηγούμενου δυνητικού πελάτη";
 $lang["last_status"] = "Τελευταία κατάσταση";
 $lang["migrated_to_client_at"] = "Μετανάστευσαν στον πελάτη σε";
 $lang["edit_estimate_form"] = "Επεξεργασία φόρμας εκτίμησης";
@@ -1386,15 +1386,15 @@ $lang["the_invoices_id_must_be_larger_then_last_invoice_id"] = "Το αναγν�
 
 $lang["client_dashboard_help_message"] = "Αυτός θα είναι ο προεπιλεγμένος πίνακας ελέγχου για όλους τους πελάτες. Λάβετε υπόψη ότι, οι πληροφορίες που βλέπετε εδώ στα γραφικά στοιχεία, δεν είναι πραγματικές πληροφορίες των πελατών.";
 
-$lang["send_to_lead"] = "Στείλτε στο προβάδισμα";
-$lang["lead"] = "Μόλυβδος";
-$lang["leads"] = "Οδηγεί";
-$lang["add_lead"] = "Προσθήκη μολύβδου";
-$lang["edit_lead"] = "Edit lead";
+$lang["send_to_lead"] = "Αποστολή σε δυνητικό πελάτη";
+$lang["lead"] = "Δυνητικός πελάτης";
+$lang["leads"] = "Δυνητικοί πελάτες";
+$lang["add_lead"] = "Προσθήκη δυνητικού πελάτη";
+$lang["edit_lead"] = "Επεξεργασία δυνητικού πελάτη";
 $lang["delete_lead"] = "Διαγραφή δυνητικού πελάτη";
-$lang["lead_details"] = "Λεπτομέρειες μολύβδου";
-$lang["can_access_leads_information"] = "Μπορεί να έχει πρόσβαση στις πληροφορίες του μολύβδου;";
-$lang["lead_info"] = "Μόλυβδος πληροφορίες";
+$lang["lead_details"] = "Λεπτομέρειες δυνητικού πελάτη";
+$lang["can_access_leads_information"] = "Μπορεί να έχει πρόσβαση στις πληροφορίες δυνητικών πελατών;";
+$lang["lead_info"] = "Πληροφορίες δυνητικού πελάτη";
 
 $lang["send_task_reminder_on_the_day_of_deadline"] = "Στείλτε υπενθύμιση εργασιών την ημέρα της προθεσμίας";
 $lang["send_task_deadline_pre_reminder"] = "Αποστολή προειδοποίησης προθεσμίας εργασίας";
@@ -1491,9 +1491,9 @@ $lang["account"] = "λογαριασμός";
 $lang["common"] = "Κοινός";
 
 $lang["tax_deducted_at_source"] = "TDS";
-$lang["auto_close_ticket_after"] = "Αυτόματο κλείσιμο εισιτηρίου μετά"; //after x days
+$lang["auto_close_ticket_after"] = "Αυτόματο κλείσιμο αιτήματος μετά από"; //after x days
 $lang["disable_user_invitation_option_by_clients"] = "Απενεργοποιήστε την επιλογή πρόσκλησης χρήστη από πελάτες";
-$lang["create_tickets_only_by_registered_emails"] = "Δημιουργήστε εισιτήρια μόνο με καταχωρημένα email";
+$lang["create_tickets_only_by_registered_emails"] = "Δημιουργία αιτημάτων μόνο από καταχωρημένα email";
 $lang["icon"] = "Εικονίδιο";
 $lang["help_articles"] = "Άρθρα βοήθειας";
 $lang["help_categories"] = "Κατηγορίες βοήθειας";
@@ -1533,9 +1533,9 @@ $lang["client_can_pay_invoice_without_login_help_message"] = "Προσθέστε
 $lang["link_to_existing_client"] = "Σύνδεσμος με υπάρχοντα πελάτη";
 $lang["link_to_new_client"] = "Σύνδεση με νέο πελάτη";
 
-$lang["client_can_view_files"] = "Ο πελάτης μπορεί να δει αρχεία;";
-$lang["client_can_add_files"] = "Ο πελάτης μπορεί να προσθέσει αρχεία;";
-$lang["client_can_edit_projects"] = "Ο πελάτης μπορεί να επεξεργαστεί έργα;";
+$lang["client_can_view_files"] = "Ο πελάτης μπορεί να δει αρχεία";
+$lang["client_can_add_files"] = "Ο πελάτης μπορεί να προσθέσει αρχεία";
+$lang["client_can_edit_projects"] = "Ο πελάτης μπορεί να επεξεργαστεί έργα";
 
 $lang["view_pdf"] = "Προβολή PDF";
 
@@ -1544,7 +1544,7 @@ $lang["disable_keyboard_shortcuts"] = "Απενεργοποιήστε τις σ�
 $lang["keyboard_shortcuts_info"] = "Πληροφορίες συντομεύσεων πληκτρολογίου";
 $lang["edit_shortcuts"] = "Επεξεργασία συντομεύσεων";
 
-$lang["pending_leave_approval"] = "Έγκριση εκκρεμών διακοπών";
+$lang["pending_leave_approval"] = "Άδειες σε αναμονή έγκρισης";
 $lang["add_attachment"] = "Προσθήκη συνημμένου";
 
 $lang["hidden_topbar_menus"] = "Μενού κρυφής επάνω γραμμής";
@@ -1602,8 +1602,8 @@ $lang["project_tab_order_help_message"] = "Λάβετε υπόψη ότι, αυ�
 $lang["project_tab_order_help_message_of_client"] = "Λάβετε υπόψη ότι, αυτές οι καρτέλες θα εμφανίζονται σύμφωνα με τα δικαιώματα επαφών πελάτη.";
 $lang["client_projects"] = "Εργα";
 
-$lang["ticket_assigned"] = "Το εισιτήριο εκχωρήθηκε";
-$lang["notification_ticket_assigned"] = "Ανατέθηκε ένα εισιτήριο στο %s";
+$lang["ticket_assigned"] = "Το αίτημα ανατέθηκε";
+$lang["notification_ticket_assigned"] = "Ανέθεσε ένα αίτημα στον/στην %s";
 
 $lang["disable_access_favorite_project_option_for_clients"] = "Απενεργοποιήστε την επιλογή αγαπημένου έργου πρόσβασης για πελάτες";
 $lang["disable_editing_left_menu_by_clients"] = "Απενεργοποίηση επεξεργασίας αριστερού μενού από πελάτες";
@@ -1627,7 +1627,7 @@ $lang["open_in_new_tab"] = "Άνοιγμα σε νέα καρτέλα";
 
 $lang["client_can_delete_own_files_in_project"] = "Ο πελάτης μπορεί να διαγράψει τα δικά του αρχεία στο έργο";
 
-$lang["enable_slack"] = "Enable slack";
+$lang["enable_slack"] = "Ενεργοποίηση Slack";
 $lang["get_the_webhook_url_of_your_app_from_here"] = "Αποκτήστε το Webhook διεύθυνση URL της εφαρμογής σας από εδώ:";
 $lang["slack_webhook_url"] = "Webhook URL";
 $lang["send_a_test_message"] = "Στείλτε ένα δοκιμαστικό μήνυμα";
@@ -1641,7 +1641,7 @@ $lang["copy_sub_tasks"] = "Αντιγραφή δευτερευουσών εργ�
 $lang["can_update_only_assigned_tasks_status"] = "Μπορεί να ενημερώσει μόνο την κατάσταση εργασιών που έχουν ανατεθεί";
 
 $lang["import_leads"] = "Εισαγωγή δυνητικών πελατών";
-$lang["import_lead_error_contact_name"] = "Απαιτείται και το επώνυμο και το επώνυμο της επαφής για την προσθήκη μιας κύριας επαφής.";
+$lang["import_lead_error_contact_name"] = "Απαιτούνται το όνομα και το επώνυμο της επαφής για την προσθήκη επαφής δυνητικού πελάτη.";
 
 $lang["deadline_must_be_equal_or_greater_than_start_date"] = "Η προθεσμία πρέπει να είναι ίση ή μεγαλύτερη από την ημερομηνία έναρξης.";
 
@@ -1668,9 +1668,9 @@ $lang["weekends"] = "Σαββατοκύριακα";
 $lang["invited_client_contact_signed_up"] = "Η προσκεκλημένη επαφή πελάτη εγγράφηκε";
 $lang["notification_invited_client_contact_signed_up"] = "Η προσκεκλημένη επαφή πελάτη εγγράφηκε.";
 
-$lang["ticket_templates"] = "Πρότυπα εισιτηρίων";
-$lang["ticket_template"] = "Πρότυπο εισιτηρίων";
-$lang["tickets_list"] = "Λίστα εισιτηρίων";
+$lang["ticket_templates"] = "Πρότυπα αιτημάτων";
+$lang["ticket_template"] = "Πρότυπο αιτήματος";
+$lang["tickets_list"] = "Λίστα αιτημάτων";
 $lang["add_template"] = "Προσθήκη προτύπου";
 $lang["edit_template"] = "Επεξεργασία προτύπου";
 $lang["insert_template"] = "Εισαγωγή προτύπου";
@@ -1713,7 +1713,7 @@ $lang["paytm_checksum_hash_error_message"] = "Δεν ήταν δυνατή η δ
 
 $lang["testing_environment"] = "Περιβάλλον δοκιμών";
 
-$lang["auto_reply_to_tickets"] = "Αυτόματη απάντηση στα εισιτήρια";
+$lang["auto_reply_to_tickets"] = "Αυτόματη απάντηση στα αιτήματα";
 
 $lang["total_time_logged"] = "Συνολικός χρόνος καταγραφής";
 $lang["total_duration"] = "Συνολική διάρκεια";
@@ -1734,7 +1734,7 @@ $lang["process_order"] = "Διαδικασία παραγγελίας";
 $lang["place_order"] = "Κάντε παραγγελία";
 $lang["edit_item"] = "Επεξεργασία αντικειμένου";
 $lang["store"] = "Κατάστημα";
-$lang["client_can_access_store"] = "Ο πελάτης μπορεί να έχει πρόσβαση στο κατάστημα;";
+$lang["client_can_access_store"] = "Ο πελάτης μπορεί να έχει πρόσβαση στο κατάστημα";
 $lang["added_to_cart"] = "Προστέθηκε στο καλάθι";
 $lang["can_access_orders"] = "Μπορεί να έχει πρόσβαση σε παραγγελίες;";
 
@@ -1776,7 +1776,7 @@ $lang["notification_order_status_updated"] = "Η κατάσταση της πα�
 
 $lang["add_more_items"] = "Προσθέστε περισσότερα αντικείμενα";
 
-$lang["yes_only_own_leads"] = "μόνο Ναι, το δικό οδηγεί";
+$lang["yes_only_own_leads"] = "Ναι, μόνο τους δικούς του δυνητικούς πελάτες";
 $lang["yes_all_leads"] = "Ναι, όλοι οι δυνητικοί πελάτες";
 
 $lang["yes_only_own_clients"] = "μόνο Ναι, τη δική τους πελάτες";
@@ -1808,17 +1808,17 @@ $lang["active_members_on_projects"] = "Ενεργά μέλη σε έργα";
 
 /* Version 2.6.1 */
 
-$lang["open_tickets_list"] = "Λίστα ανοιχτών εισιτηρίων";
+$lang["open_tickets_list"] = "Λίστα ανοιχτών αιτημάτων";
 
 $lang["login_attempt_failed"] = "Η προσπάθεια σύνδεσης απέτυχε";
 $lang["profile_image_error_message"] = "Η εικόνα πρέπει να είναι 200x200px.";
 
 $lang["re_captcha_info_text"] = "Πριν αποσυνδεθείτε, ανοίξτε ένα νέο πρόγραμμα περιήγησης και βεβαιωθείτε ότι το reCaptcha λειτουργεί.";
-$lang["yes_assigned_tickets_only"] = "Ναι, εκχωρούνται μόνο εισιτήρια";
+$lang["yes_assigned_tickets_only"] = "Ναι, μόνο τα ανατεθειμένα αιτήματα";
 $lang["no_such_custom_field_found"] = "Δεν βρέθηκε τέτοιο προσαρμοσμένο πεδίο.";
 $lang["open_in_google_calendar"] = "Άνοιγμα στο ημερολόγιο google";
 
-$lang["enable_embedded_form_to_get_tickets"] = "Ενεργοποίηση της ενσωματωμένης φόρμας για λήψη εισιτηρίων";
+$lang["enable_embedded_form_to_get_tickets"] = "Ενεργοποίηση ενσωματωμένης φόρμας για λήψη αιτημάτων";
 $lang["submit_your_request"] = "Υποβάλετε το αίτημά σας";
 $lang["submit"] = "υποβάλλουν";
 $lang["ticket_submission_message"] = "Το εισιτήριό σας έχει υποβληθεί με επιτυχία!";
@@ -1974,7 +1974,7 @@ $lang["save_and_continue"] = "Αποθήκευση & συνέχεια";
 $lang["add_new_project_member"] = "Προσθήκη νέου μέλους έργου";
 
 $lang["field_type_time"] = "Ώρα";
-$lang["client_can_assign_tasks"] = "Ο πελάτης μπορεί να αναθέσει εργασίες;";
+$lang["client_can_assign_tasks"] = "Ο πελάτης μπορεί να αναθέσει εργασίες";
 $lang["can_create_lead_from_public_form"] = "Μπορεί να δημιουργήσει δυνητικούς πελάτες από δημόσια φόρμα";
 $lang["lead_html_form_code"] = "Κώδικας φόρμας HTML δημιουργίας δυνητικού πελάτη";
 
@@ -2008,8 +2008,8 @@ $lang["clients_has_accepted_estimates"] = "Οι πελάτες έχουν απο
 $lang["clients_has_new_estimate_requests"] = "Οι πελάτες έχουν νέα αιτήματα εκτίμησης";
 $lang["clients_has_estimate_requests_in_progress"] = "Οι πελάτες έχουν αιτήματα εκτίμησης σε εξέλιξη";
 
-$lang["has_open_tickets"] = "Έχει ανοιχτά εισιτήρια";
-$lang["clients_has_open_tickets"] = "Οι πελάτες έχουν ανοιχτά εισιτήρια";
+$lang["has_open_tickets"] = "Έχει ανοιχτά αιτήματα";
+$lang["clients_has_open_tickets"] = "Πελάτες με ανοιχτά αιτήματα";
 
 $lang["has_new_orders"] = "Έχει νέες παραγγελίες";
 $lang["clients_has_new_orders"] = "Οι πελάτες έχουν νέες παραγγελίες";
@@ -2067,7 +2067,7 @@ $lang["use_template_from"] = "Χρήση προτύπου από";
 $lang["print_contract"] = "Εκτύπωση συμβολαίου";
 $lang["contract_template_inserting_instruction"] = "Θα χάσετε όλες τις μη αποθηκευμένες αλλαγές εισάγοντας ένα πρότυπο.";
 
-$lang["ticket_info"] = "Πληροφορίες εισιτηρίου";
+$lang["ticket_info"] = "Πληροφορίες αιτήματος";
 
 $lang["recurring_tasks"] = "Επαναλαμβανόμενες εργασίες";
 $lang["add_multiple_contacts"] = "Προσθήκη πολλαπλών επαφών";
@@ -2160,7 +2160,7 @@ $lang["edit_checklist_group"] = "Επεξεργασία ομάδας λίστα�
 $lang["delete_checklist_group"] = "Διαγραφή ομάδας λίστας ελέγχου";
 $lang["select_from_checklist_group"] = "Επιλογή από την ομάδα λίστας ελέγχου";
 
-$lang["import_leaves"] = "Εισαγωγή φύλλων";
+$lang["import_leaves"] = "Εισαγωγή αδειών";
 
 $lang["import_tasks"] = "Εισαγωγή εργασιών";
 
@@ -2198,7 +2198,7 @@ $lang["minutes"] = "Λεπτά";
 $lang["reminder_sound_volume"] = "Ένταση ήχου υπενθύμισης";
 $lang["reminder_details"] = "Λεπτομέρειες υπενθύμισης";
 $lang["mark_as_done"] = "Επισήμανση ως ολοκληρωμένου";
-$lang["client_can_create_reminders"] = "Ο πελάτης μπορεί να δημιουργήσει υπενθυμίσεις;";
+$lang["client_can_create_reminders"] = "Ο πελάτης μπορεί να δημιουργήσει υπενθυμίσεις";
 
 $lang["php_file_format_is_not_allowed"] = "Δεν επιτρέπεται η μορφή αρχείου PHP!";
 
@@ -2261,7 +2261,7 @@ $lang["invoice_overview"] = "Επισκόπηση τιμολογίου";
 
 $lang["next_reminder"] = "Επόμενη υπενθύμιση";
 
-$lang["new_tickets_in_last_30_days"] = "Νέα εισιτήρια τις τελευταίες 30 ημέρες";
+$lang["new_tickets_in_last_30_days"] = "Νέα αιτήματα τις τελευταίες 30 ημέρες";
 
 $lang["individual"] = "Ατομικό";
 
@@ -2334,7 +2334,7 @@ $lang["invoice_number"] = "Αριθμός τιμολογίου";
 $lang["estimate_number"] = "Εκτίμηση αριθμού";
 $lang["order_number"] = "Αριθμός παραγγελίας";
 
-$lang["client_can_access_notes"] = "Ο πελάτης έχει πρόσβαση στις σημειώσεις;";
+$lang["client_can_access_notes"] = "Ο πελάτης έχει πρόσβαση στις σημειώσεις";
 
 $lang["my_tasks_overview"] = "Επισκόπηση των εργασιών μου";
 
@@ -2494,7 +2494,7 @@ $lang["team_members_summary"] = "Σύνοψη μελών ομάδας";
 $lang["created_date_wise"] = "Δημιουργήθηκε κατά την ημερομηνία";
 $lang["conversion_date_wise"] = "Ημερομηνία μετατροπής";
 
-$lang["ticket_statistics"] = "Στατιστικά εισιτηρίων";
+$lang["ticket_statistics"] = "Στατιστικά αιτημάτων";
 
 $lang["can_activate_deactivate_team_members"] = "Μπορείτε να ενεργοποιήσετε την απενεργοποίηση των μελών της ομάδας";
 $lang["can_delete_team_members"] = "Μπορείτε να διαγράψετε μέλη της ομάδας";
@@ -2711,10 +2711,10 @@ $lang["email_subject"] = "Θέμα email";
 $lang["email_content"] = "Περιεχόμενο email";
 
 $lang["imap_email_received"] = "Έλαβε email IMAP";
-$lang["new_ticket_created_by_imap_email"] = "Δημιουργήθηκε νέο εισιτήριο μέσω email IMAP";
+$lang["new_ticket_created_by_imap_email"] = "Νέο αίτημα από email (email piping)";
 
 $lang["conditions"] = "Προϋποθέσεις";
-$lang["block_ticket_creation"] = "Αποκλεισμός δημιουργίας εισιτηρίου";
+$lang["block_ticket_creation"] = "Αποκλεισμός δημιουργίας αιτήματος";
 $lang["if"] = "Αν";
 
 $lang["small_letter_field"] = "______ πεδίο";
@@ -2736,7 +2736,7 @@ $lang["select_placeholder"] = "Επιλέξτε...";
 $lang["select_placeholder_type_and_press_enter"] = "Πληκτρολογήστε και πατήστε Enter";
 
 $lang["do_something"] = "Κάνε κάτι...";
-$lang["do_not_create_ticket"] = "Μην δημιουργήσετε εισιτήριο";
+$lang["do_not_create_ticket"] = "Να μη δημιουργηθεί αίτημα";
 $lang["set_field_"] = "Ορισμός";
 $lang["please_input_all_required_fields"] = "Παρακαλώ εισάγετε όλα τα απαιτούμενα πεδία.";
 $lang["grid"] = "Πλέγμα";
@@ -2774,8 +2774,8 @@ $lang["support_info"] = "Πληροφορίες υποστήριξης";
 $lang["in_messages"] = "Στα μηνύματα";
 $lang["out_messages"] = "Εξερχόμενα μηνύματα";
 
-$lang["ticket_tasks"] = "Εργασίες εισιτηρίου";
-$lang["has_number_of_tickets_tickets"] = "Έχει %s εισιτήρια";
+$lang["ticket_tasks"] = "Εργασίες αιτήματος";
+$lang["has_number_of_tickets_tickets"] = "Έχει %s αιτήματα";
 
 $lang["signup_and_login"] = "Εγγραφή & Σύνδεση";
 $lang["ui"] = "UI";
@@ -2818,7 +2818,7 @@ $lang["template_variable_name"] = "Όνομα μεταβλητής προτύπ�
 $lang["e_invoice_template_custom_field_variable_info"] = "Αν ψάχνετε για περισσότερες μεταβλητές, προσθέστε τες στο σχετικό προσαρμοσμένο πεδίο.";
 $lang["send_e_invoice_attachment_with_email"] = "Αποστολή συνημμένου ηλεκτρονικού τιμολογίου με email";
 
-$lang["validate_and_save"] = "Επικύρωση &amp; Αποθήκευση";
+$lang["validate_and_save"] = "Επικύρωση & Αποθήκευση";
 $lang["copied"] = "Αντιγράφηκε!";
 $lang["undefined_variables"] = "Μη ορισμένες μεταβλητές";
 
@@ -2923,7 +2923,7 @@ $lang["this_action_will_do_the_following"] = "Αυτή η ενέργεια θα 
 $lang["create_new_client"] = "Δημιουργήστε έναν νέο πελάτη";
 $lang["create_client_contact"] = "Δημιουργία επαφής πελάτη";
 $lang["add_client_contact"] = "Προσθήκη επαφής πελάτη";
-$lang["link_the_client_with_this_ticket"] = "Συνδέστε τον πελάτη με αυτό το εισιτήριο";
+$lang["link_the_client_with_this_ticket"] = "Σύνδεση του πελάτη με αυτό το αίτημα";
 $lang["link_client_to_existing_client_suggestion"] = "Υπάρχει ήδη ένας πελάτης με αυτήν τη διεύθυνση ηλεκτρονικού ταχυδρομείου. Αντί να δημιουργήσετε έναν νέο πελάτη, μπορείτε να συνδέσετε τον πελάτη με αυτό το αίτημα.";
 
 $lang["client_vat_or_gst_number"] = "Αριθμός ΦΠΑ/GST";
@@ -3003,5 +3003,863 @@ $lang["send_early_reminder_of_events_before"] = "Αποστολή έγκαιρη
 $lang["send_early_reminder_of_reminders_before"] = "Αποστολή πρόωρης υπενθύμισης για υπενθυμίσεις πριν";
 $lang["send_early_reminder_of_events_before_help_message"] = "Οποιεσδήποτε αλλαγές εδώ θα εφαρμοστούν μόνο σε νέα συμβάντα.";
 $lang["send_early_reminder_of_reminders_before_help_message"] = "Οποιεσδήποτε αλλαγές εδώ θα εφαρμοστούν μόνο σε νέες υπενθυμίσεις.";
+
+/* Version 4.0 */
+
+$lang["enable_chatgpt"] = "Ενεργοποίηση ChatGPT";
+$lang["get_your_api_key_from_here"] = "Αποκτήστε το κλειδί API σας από εδώ:";
+$lang["api_key"] = "Κλειδί API";
+$lang["model"] = "Μοντέλο";
+$lang["chatgpt_error_credentials_message"] = "Το κλειδί API ChatGPT δεν είναι έγκυρο.";
+
+$lang["custom_prompt"] = "Προσαρμοσμένη προτροπή";
+$lang["enter_prompt_here"] = "Εισαγάγετε εδώ την προτροπή...";
+
+$lang["ai_summarize"] = "Συνοψίζω";
+$lang["ai_improve"] = "Βελτιώ";
+$lang["ai_improve_selection"] = "Βελτίωση επιλογής";
+$lang["ai_describe"] = "Περιγράφω";
+$lang["ai_key_points"] = "Βασικά σημεία";
+
+$lang["import_training_data"] = "Εισαγωγή δεδομένων εκπαίδευσης";
+$lang["prompt"] = "Ταχύς";
+$lang["response"] = "Απάντηση";
+$lang["base_model"] = "Βασικό μοντέλο";
+$lang["max_output_tokens_placeholder"] = "Εισαγάγετε τον μέγιστο αριθμό διακριτικών εξόδου. Κρατήστε το κενό για το άπειρο.";
+$lang["max_output_tokens"] = "Μέγιστος αριθμός διακριτικών εξόδου";
+$lang["training_failed_message"] = "Η εκπαίδευση απέτυχε!";
+$lang["training_file"] = "Αρχείο εκπαίδευσης";
+$lang["import_knowledge_base_data"] = "Εισαγωγή δεδομένων γνωσιακής βάσης";
+$lang["system_prompt"] = "Προτροπή συστήματος";
+$lang["import"] = "Εισαγωγή";
+$lang["import_excel_data"] = "Εισαγωγή δεδομένων excel";
+$lang["sources"] = "Πηγές";
+$lang["add_ai_agent"] = "Προσθήκη πράκτορα τεχνητής νοημοσύνης";
+$lang["ai_agents"] = "Πράκτορες Τεχνητής Νοημοσύνης";
+$lang["ai_agent"] = "Πράκτορας Τεχνητής Νοημοσύνης";
+$lang["train_agent"] = "πράκτορας τρένων";
+$lang["edit_agent"] = "Επεξεργασία πράκτορα";
+$lang["import_text"] = "Εισαγωγή κειμένου";
+$lang["text_snippet"] = "Απόσπασμα κειμένου";
+$lang["start_training"] = "Έναρξη εκπαίδευσης";
+$lang["data_trained"] = "Εκπαιδευμένα δεδομένα";
+$lang["of"] = "του";
+$lang["import_knowledge_base_articles"] = "Εισαγωγή άρθρων γνωσιακής βάσης";
+$lang["import_from_excel_file"] = "Εισαγωγή από αρχείο excel";
+$lang["import_from_txt_file"] = "Εισαγωγή από αρχείο txt";
+$lang["input_text_prompt"] = "Προτροπή εισαγωγής κειμένου";
+$lang["no_training_data_messgae"] = "Δεν έχετε προσθέσει ακόμη δεδομένα εκπαίδευσης.<br /> Παρακαλώ προσθέστε πρώτα τα δεδομένα εκπαίδευσής σας!";
+$lang["temperature"] = "Θερμοκρασία";
+$lang["temperature_help_message"] = "Η ρύθμιση χαμηλότερης θερμοκρασίας (π.χ., 0,2) έχει ως αποτέλεσμα πιο συνεπή και προβλέψιμα αποτελέσματα, ενώ μια υψηλότερη θερμοκρασία (π.χ., 1,0) οδηγεί σε πιο ποικίλες και δημιουργικές αποκρίσεις. Επιλέξτε τη θερμοκρασία με βάση την ανάγκη σας για αξιοπιστία έναντι της πρωτοτυπίας. Η τιμή μπορεί να κυμαίνεται μεταξύ 0 και 1.";
+$lang["chatgpt_not_authorized_message"] = "Το ChatGPT δεν είναι εξουσιοδοτημένο. Παρακαλούμε πρώτα να εξουσιοδοτήσετε το ChatGPT.";
+$lang["import_from_existing_agent"] = "Εισαγωγή από υπάρχοντα αντιπρόσωπο";
+$lang["kb_articles_source_exists_error_message_for_agent_importing"] = "Ο τρέχων εκπρόσωπος έχει ήδη μια πηγή άρθρων γνωσιακής βάσης. Για να εισαγάγετε αυτόν τον εκπρόσωπο, διαγράψτε την υπάρχουσα πηγή άρθρων γνωσιακής βάσης από τον τρέχοντα εκπρόσωπο!";
+$lang["kb_articles_source_exists_error_message"] = "Αυτός ο εκπρόσωπος έχει ήδη μια πηγή άρθρων γνωσιακής βάσης. Διαγράψτε πρώτα την υπάρχουσα πηγή άρθρων γνωσιακής βάσης για να την εισαγάγετε ξανά!";
+$lang["data_total"] = "Σύνολο δεδομένων";
+$lang["pending_deletion"] = "Εκκρεμεί διαγραφή";
+$lang["agent_type"] = "Τύπος πράκτορα";
+$lang["app_action"] = "Ενέργεια εφαρμογής";
+$lang["assistant"] = "Βοηθός";
+$lang["model_type"] = "Τύπος μοντέλου";
+$lang["text"] = "Κείμενο";
+$lang["image"] = "Εικών";
+$lang["parameters"] = "Παράμετροι";
+$lang["all_agents"] = "Όλοι οι πράκτορες";
+$lang["specific_agents"] = "Συγκεκριμένοι παράγοντες";
+$lang["choose_agents"] = "Επιλέξτε πράκτορες";
+$lang["app_actions"] = "Ενέργειες εφαρμογής";
+$lang["ai_assistant"] = "Βοηθός Τεχνητής Νοημοσύνης";
+$lang["chatgpt"] = "ChatGPT";
+$lang["write_with"] = "Γράψτε με";
+$lang["ai_assistant_general"] = "Γενικές ρυθμίσεις";
+$lang["no_ai_integration_error_message"] = "Δεν έχετε ενεργή ενσωμάτωση τεχνητής νοημοσύνης. Ενεργοποιήστε πρώτα το ChatGPT ή το Gemini.";
+$lang["quick_assistant"] = "Γρήγορος βοηθός";
+$lang["quick_assistant_instructions"] = "Ενεργοποιεί εργαλεία επεξεργασίας κειμένου με τεχνητή νοημοσύνη σε όλη την εφαρμογή, συμπεριλαμβανομένων λειτουργιών όπως σύνοψη, περιγραφή, βελτίωση και προσαρμοσμένες προτροπές.";
+$lang["ticket_assistant"] = "Βοηθός αιτημάτων";
+$lang["ticket_assistant_instructions"] = "Προσθέτει τη δυνατότητα δημιουργίας απαντήσεων με τη βοήθεια τεχνητής νοημοσύνης στο σύστημα αιτημάτων.";
+$lang["ai_chatbox"] = "Κουτί συνομιλίας τεχνητής νοημοσύνης";
+$lang["ai_chatbox_instructions"] = "Παρέχει πρόσβαση στον βοηθό τεχνητής νοημοσύνης μέσω μιας μόνιμης διεπαφής συνομιλίας. Μπορείτε να αποκτήσετε πρόσβαση σε αυτόν από την επάνω γραμμή πλοήγησης.";
+$lang["quick_assistant_settings"] = "Ρυθμίσεις γρήγορου βοηθού";
+$lang["ticket_assistant_settings"] = "Ρυθμίσεις βοηθού αιτημάτων";
+$lang["ai_chatbox_settings"] = "Ρυθμίσεις συνομιλίας τεχνητής νοημοσύνης";
+$lang["can_access_quick_assistant"] = "Μπορώ να έχω πρόσβαση στον γρήγορο βοηθό;";
+$lang["set_ai_assistant_permissions"] = "Ορισμός δικαιωμάτων βοηθού AI";
+$lang["can_access_ai_chatbox"] = "Μπορώ να έχω πρόσβαση στο chatbox της τεχνητής νοημοσύνης;";
+$lang["accessible_ai_agents"] = "Προσβάσιμοι πράκτορες τεχνητής νοημοσύνης";
+
+$lang["gemini"] = "Gemini";
+$lang["enable_gemini"] = "Ενεργοποίηση Διδύμων";
+$lang["gemini_api_key"] = "Κλειδί API Gemini";
+$lang["enter_your_gemini_api_key"] = "Εισαγάγετε το κλειδί API Gemini σας";
+$lang["gemini_error_credentials_message"] = "Αποτυχία ελέγχου ταυτότητας με το Gemini. Ελέγξτε το κλειδί API σας.";
+$lang["ai_service"] = "Υπηρεσία Τεχνητής Νοημοσύνης";
+$lang["tts"] = "TTS (Μετατροπή κειμένου σε ομιλία)";
+$lang["video"] = "Βίντεο";
+
+$lang["change_email_address"] = "Αλλαγή διεύθυνσης ηλεκτρονικού ταχυδρομείου";
+$lang["sales_executive"] = "Στέλεχος Πωλήσεων";
+
+$lang['timer_not_available_for_personal_tasks'] = "Το χρονόμετρο δεν είναι διαθέσιμο για προσωπικές εργασίες.";
+$lang['timer_context_required'] = "Το χρονόμετρο απαιτεί έγκυρο πλαίσιο.";
+
+$lang['general_task_timesheet'] = "Χρόνος εργασίας γενικών εργασιών";
+$lang['ticket_timesheet'] = "Χρόνος εργασίας αιτημάτων";
+$lang["import_max_row_limit_exceeded"] = "Το μεταφορτωμένο αρχείο υπερβαίνει τον μέγιστο επιτρεπόμενο αριθμό γραμμών. Ο μέγιστος επιτρεπόμενος αριθμός γραμμών είναι %s.";
+
+$lang["image"] = "Εικών";
+$lang["show_item_image_in_contract_item_list"] = "Εμφάνιση εικόνας αντικειμένου στη λίστα αντικειμένων σύμβασης";
+$lang["show_item_image_in_proposal_item_list"] = "Εμφάνιση εικόνας αντικειμένου στη λίστα προτεινόμενων στοιχείων";
+$lang["payment_flow"] = "Ροή πληρωμών";
+$lang["process_your_payment_to_place_the_order"] = "Επεξεργαστείτε την πληρωμή σας για να υποβάλετε την παραγγελία.";
+$lang["process_payment"] = "Επεξεργασία πληρωμής";
+
+$lang["confirm_and_proceed_to_payment"] = "Επιβεβαίωση και συνέχιση πληρωμής";
+
+$lang["contracts_expiring_soon"] = "Συμβάσεις που λήγουν σύντομα";
+$lang["ask_for_confirmation_before_ticket_reply"] = "Ζητήστε επιβεβαίωση πριν από την απάντηση του αιτήματος";
+$lang["send_ticket_reply_confirmation_message"] = "Είστε σίγουροι; Θα στείλετε αυτήν την απάντηση στον πελάτη σας.";
+
+$lang["public_holiday"] = "Δημόσια αργία";
+
+$lang["client_can_access_knowledge_base_only_after_login"] = "Ο πελάτης μπορεί να έχει πρόσβαση στη βάση γνώσεων μόνο μετά την είσοδό του";
+$lang["knowledge_base_login_required_help_text"] = "Η βάση γνώσεων είναι δημόσια προσβάσιμη, εκτός εάν ενεργοποιήσετε αυτήν την επιλογή.";
+
+$lang["import_max_row_limit_exceeded"] = "Το μεταφορτωμένο αρχείο υπερβαίνει τον μέγιστο επιτρεπόμενο αριθμό γραμμών. Ο μέγιστος επιτρεπόμενος αριθμός γραμμών είναι %s.";
+
+$lang["recent_chats"] = "Πρόσφατες συνομιλίες";
+$lang["no_ai_agents_found"] = "Δεν βρέθηκαν πράκτορες τεχνητής νοημοσύνης";
+$lang["ask_anything"] = "Ρώτα οτιδήποτε";
+$lang["thinking"] = "Σκέψη";
+$lang["ai_agent_permission_error_message"] = "Δεν έχετε πρόσβαση σε αυτόν τον πράκτορα Τεχνητής Νοημοσύνης.";
+$lang["mark_as_active"] = "Επισήμανση ως ενεργή";
+$lang["agent_status_updated"] = "Η κατάσταση του πράκτορα ενημερώθηκε!";
+
+$lang["initial_ai_chat_message"] = "Γεια σας! <br /> Πώς μπορώ να βοηθήσω;";
+
+$lang["contact_type"] = "Τύπος επαφής";
+$lang["select_existing"] = "Επιλογή υπάρχουσας";
+$lang["use_existing_password"] = "Χρήση υπάρχοντος κωδικού πρόσβασης";
+$lang["reject_reason"] = "Αιτιολογία απόρριψης";
+$lang["rejection_reason"] = "Λόγος απόρριψης";
+
+$lang["order_id"] = "Αναγνωριστικό παραγγελίας";
+$lang["estimate_id"] = "Αναγνωριστικό εκτίμησης";
+$lang["proposal_id"] = "Αναγνωριστικό πρότασης";
+$lang["contract_id"] = "Αναγνωριστικό σύμβασης";
+
+$lang["about"] = "Για";
+$lang["contact_us"] = "Επικοινωνήστε μαζί μας";
+$lang["links"] = "Εδαφος διά παιγνίδι γκολφ";
+
+$lang["import_max_row_limit_exceeded"] = "Το μεταφορτωμένο αρχείο υπερβαίνει τον μέγιστο επιτρεπόμενο αριθμό γραμμών. Ο μέγιστος επιτρεπόμενος αριθμός γραμμών είναι %s.";
+$lang["access_denied"] = "Δεν επιτρέπεται η πρόσβαση!";
+
+$lang["social_link"] = "Κοινωνικός σύνδεσμος";
+$lang["edit_footer_social_link"] = "Επεξεργασία συνδέσμου κοινωνικής δικτύωσης υποσέλιδου";
+$lang["brand_profile"] = "Προφίλ μάρκας";
+$lang["custom_column"] = "Προσαρμοσμένη στήλη";
+$lang["link"] = "Σύνδεσμος";
+$lang["quick_links"] = "Γρήγοροι σύνδεσμοι";
+$lang["quick_link_name"] = "Όνομα γρήγορου συνδέσμου";
+$lang["edit_footer_quick_link"] = "Επεξεργασία γρήγορου συνδέσμου υποσέλιδου";
+$lang["upload_icon"] = "Εικονίδιο μεταφόρτωσης";
+$lang["link_title"] = "Τίτλος συνδέσμου";
+
+/* Version 4.1 */
+$lang["show_topmenu_in_signin_page"] = "Εμφάνιση επάνω μενού στη σελίδα σύνδεσης";
+$lang["disable_gender_input_in_clients"] = "Απενεργοποίηση εισαγωγής φύλου σε πελάτες";
+
+$lang["in_a_few_words_tell_us_what_your_enquiry_is_about"] = "Με λίγα λόγια, πείτε μας περί τίνος πρόκειται το ερώτημά σας";
+$lang["what_can_we_help_you_with"] = "Σε τι μπορούμε να σας βοηθήσουμε;";
+$lang["provide_a_detailed_description"] = "Δώστε μια λεπτομερή περιγραφή";
+
+$lang["ai_service_unavailable_message"] = "Ο βοηθός τεχνητής νοημοσύνης δεν είναι διαθέσιμος αυτήν τη στιγμή. Δοκιμάστε ξανά αργότερα ή επικοινωνήστε με τον διαχειριστή σας.";
+
+/* Version 4.2 */
+
+$lang["editable_by_admins_only"] = "Επεξεργάσιμο μόνο από διαχειριστές";
+$lang["parent_category"] = "Γονική κατηγορία";
+$lang["how_can_we_improve_this_article"] = "Πώς μπορούμε να βελτιώσουμε αυτό το άρθρο;";
+$lang["new_ticket_created_by_ticket_form"] = "Νέο αίτημα από τη φόρμα αιτημάτων";
+$lang["move_to_left_section"] = "Μετακίνηση στην αριστερή ενότητα";
+$lang["move_to_right_panel"] = "Μετακίνηση στο δεξιό πλαίσιο";
+
+$lang["enter_a_number"] = "Παρακαλώ εισάγετε έναν έγκυρο αριθμό.";
+$lang["store_item_not_available"] = "Αυτό το προϊόν δεν είναι πλέον διαθέσιμο. Παρακαλώ αφαιρέστε το από το καλάθι:";
+$lang["digital_delivery"] = "Ψηφιακή παράδοση";
+$lang["digital_delivery_help_message"] = "Οι αγοραστές λαμβάνουν αυτά τα αρχεία και τις οδηγίες στη σελίδα παραγγελίας μετά την πληρωμή.";
+$lang["delivery_instructions"] = "Οδηγίες παράδοσης";
+$lang["delivery_instructions_placeholder"] = "Π.χ.: σύνδεσμος λήψης, βήματα εγκατάστασης, τρόπος ενεργοποίησης";
+$lang["downloadable_files"] = "Αρχεία προς λήψη";
+$lang["delivery_details"] = "Λεπτομέρειες παράδοσης";
+$lang["delivery_details_added"] = "Προστέθηκαν λεπτομέρειες παράδοσης";
+$lang["order_item_delivery_details_placeholder"] = "Π.χ.: κλειδί άδειας χρήσης, στοιχεία σύνδεσης, πληροφορίες διακομιστή";
+$lang["order_item_delivery_details_help_message"] = "Μόνο για αυτήν την παραγγελία. Ορατό στον πελάτη μετά την κυκλοφορία των παραδοτέων.";
+$lang["downloads"] = "Λήψεις";
+$lang["released"] = "Κυκλοφόρησε";
+$lang["not_released"] = "Δεν έχει κυκλοφορήσει";
+$lang["deliverables_released_message"] = "Δημοσιεύτηκε στον πελάτη στις";
+$lang["deliverable_not_available"] = "Δεν είναι διαθέσιμο";
+$lang["deliverables_paid_not_released_message"] = "Η παραγγελία πληρώνεται, αλλά τα παραδοτέα δεν εκδίδονται.";
+$lang["deliverables_release_after_payment_message"] = "Αποδεσμεύονται αυτόματα όταν το τιμολόγιο της παραγγελίας εξοφληθεί πλήρως. Μπορείτε επίσης να τα αποδεσμεύσετε χειροκίνητα.";
+$lang["deliverables_available_after_payment_message"] = "Οι λήψεις σας και οι λεπτομέρειες παράδοσης θα είναι διαθέσιμες εδώ μετά την πληρωμή.";
+$lang["release_deliverables"] = "Παράδοση στον πελάτη";
+$lang["withhold_deliverables"] = "Απόκρυψη από τον πελάτη";
+$lang["renewal"] = "Ανανέωση";
+$lang["buyer_inputs"] = "Εισαγωγές αγοραστή";
+$lang["buyer_inputs_help_message"] = "Πληροφορίες που παρέχει ο αγοραστής κατά την προσθήκη αυτού του προϊόντος στο καλάθι. Π.χ.: όνομα τομέα.";
+$lang["add_buyer_input"] = "Προσθήκη στοιχείων αγοραστή";
+$lang["checkout_field_title_placeholder"] = "Π.χ.: Όνομα τομέα";
+$lang["checkout_field_options_placeholder"] = "Επιλογές διαχωρισμένες με κόμμα. Π.χ.: ΗΠΑ, Ευρώπη, Ασία";
+$lang["item_checkout_fields_help_message"] = "Παρακαλώ δώστε τις ακόλουθες πληροφορίες.";
+$lang["optional"] = "Προαιρετικός";
+$lang["unlimited"] = "Απεριόριστος";
+$lang["fixed_quantity"] = "Σταθερή ποσότητα";
+$lang["fixed_quantity_help_message"] = "Οι αγοραστές δεν μπορούν να αλλάξουν την ποσότητα. Π.χ.: άδεια χρήσης λογισμικού.";
+$lang["item_recurring_help_message"] = "Το τιμολόγιο παραγγελίας καλύπτει την πρώτη περίοδο. Μετά την εξόφληση, δημιουργείται μια συνδρομή για τη χρέωση των επόμενων περιόδων.";
+$lang["item_cycles_help_message"] = "Συνολικοί κύκλοι χρέωσης, συμπεριλαμβανομένου του πρώτου. Διατηρήστε το κενό για απεριόριστο χρονικό διάστημα.";
+$lang["order_summary"] = "Σύνοψη παραγγελίας";
+$lang["order_payment_cart_kept_message"] = "Το καλάθι σας διατηρείται μέχρι να ολοκληρωθεί η πληρωμή.";
+$lang["one_order_waiting_for_payment"] = "1 παραγγελία αναμένει πληρωμή";
+$lang["orders_waiting_for_payment"] = "%s παραγγελίες αναμένουν πληρωμή";
+$lang["pay_now"] = "Πληρώστε τώρα";
+$lang["billed_daily"] = "Χρεώνεται καθημερινά";
+$lang["billed_weekly"] = "Χρέωση εβδομαδιαίως";
+$lang["billed_monthly"] = "Χρέωση μηνιαίως";
+$lang["billed_yearly"] = "Χρεώνεται ετησίως";
+$lang["billed_every"] = "Χρέωση κάθε %s";
+$lang["total_payments_count"] = "%s πληρωμές";
+$lang["recurring_item_client_message"] = "Επαναλαμβανόμενο στοιχείο. Πληρώνετε τώρα για την πρώτη περίοδο. Οι επόμενες περίοδοι χρεώνονται αυτόματα.";
+$lang["recurring_items_in_order_message"] = "Η παραγγελία σας περιέχει επαναλαμβανόμενα είδη. Πληρώνετε τώρα για την πρώτη περίοδο. Οι επόμενες περίοδοι χρεώνονται αυτόματα.";
+$lang["add_this_item_from_store_message"] = "Αυτό το στοιχείο χρειάζεται κάποιες πληροφορίες από εσάς. Προσθέστε το από το κατάστημα.";
+$lang["online_payment_not_available_message"] = "Η ηλεκτρονική πληρωμή δεν είναι διαθέσιμη αυτήν τη στιγμή. Επικοινωνήστε μαζί μας για να ολοκληρώσετε την παραγγελία.";
+
+$lang["online_payment_verification_failed_message"] = "Δεν ήταν δυνατή η επαλήθευση της πληρωμής σας. Εάν χρεωθήκατε, επικοινωνήστε μαζί μας με αυτό το αναγνωριστικό συναλλαγής:";
+$lang["online_payment_pending_message"] = "Η πληρωμή σας εκκρεμεί. Θα προστεθεί μόλις την επιβεβαιώσει ο πάροχος πληρωμών.";
+$lang["online_payment_failed_message"] = "Η πληρωμή δεν ολοκληρώθηκε.";
+$lang["online_payment_not_allowed_message"] = "Η ηλεκτρονική πληρωμή δεν είναι διαθέσιμη για τον λογαριασμό σας. Επικοινωνήστε μαζί μας.";
+
+$lang["show_item_details_in"] = "Εμφάνιση λεπτομερειών αντικειμένου σε";
+$lang["modal"] = "Τροπικός";
+$lang["details_page"] = "Σελίδα λεπτομερειών";
+$lang["item_page_content"] = "Περιεχόμενο σελίδας";
+$lang["item_page_content_help_message"] = "Πλήρεις λεπτομέρειες εμφανίζονται στη σελίδα του προϊόντος. Η περιγραφή εξακολουθεί να χρησιμοποιείται στο καλάθι αγορών, στις παραγγελίες και στα τιμολόγια.";
+$lang["back_to_store"] = "Επιστροφή στο κατάστημα";
+
+$lang["enable_store_item_comments"] = "Ενεργοποίηση σχολίων σε στοιχεία";
+$lang["enable_store_item_reviews"] = "Ενεργοποίηση κριτικών για αντικείμενα";
+$lang["store_feedback_details_page_required_message"] = "Ορίστε το «Εμφάνιση λεπτομερειών αντικειμένου σε» σε «Σελίδα λεπτομερειών» για να χρησιμοποιήσετε σχόλια και κριτικές.";
+$lang["store_reviews"] = "Κριτικές";
+$lang["store_reviews_count"] = "%s κριτικές";
+$lang["store_one_review"] = "1 κριτική";
+$lang["store_team_badge"] = "Ομάδα";
+$lang["store_write_a_reply"] = "Γράψτε μια απάντηση...";
+$lang["store_comment_signin_message"] = "Συνδεθείτε για να γράψετε ένα σχόλιο";
+$lang["store_comment_hidden"] = "Κεκρυμμένος";
+$lang["store_hide_comment"] = "Απόκρυψη από το κοινό";
+$lang["store_show_comment"] = "Εμφάνιση στο κοινό";
+$lang["store_no_comments_message"] = "Δεν υπάρχουν σχόλια ακόμα.";
+$lang["store_write_a_review"] = "Βαθμολογήστε αυτό το στοιχείο και πείτε στους άλλους τη γνώμη σας.";
+$lang["store_edit_your_review"] = "Επεξεργαστείτε την αξιολόγησή σας";
+$lang["store_your_review"] = "Η αξιολόγησή σας";
+$lang["store_review_placeholder"] = "Γράψτε την αξιολόγησή σας (προαιρετικό)";
+$lang["store_review_signin_message"] = "Συνδεθείτε για να γράψετε μια κριτική";
+$lang["store_no_reviews_message"] = "Δεν υπάρχουν ακόμη αξιολογήσεις.";
+$lang["store_review_reply_placeholder"] = "Γράψτε μια απάντηση σε αυτήν την αξιολόγηση";
+$lang["store_review_rating_required"] = "Επιλέξτε μια αξιολόγηση.";
+$lang["store_review_only_clients_message"] = "Μόνο οι πελάτες μπορούν να αξιολογήσουν τα στοιχεία.";
+$lang["store_review_only_buyers_message"] = "Μπορείτε να ελέγξετε αυτό το προϊόν μετά την παράδοση της παραγγελίας σας.";
+$lang["store_review_already_submitted_by_client"] = "Κάποιος από την εταιρεία σας έχει ήδη αξιολογήσει αυτό το στοιχείο.";
+$lang["store_item_comment_created"] = "Το στοιχείο καταστήματος σχολιάστηκε";
+$lang["store_item_comment_replied"] = "Απάντηση στο σχόλιο για το προϊόν στο κατάστημα";
+$lang["store_item_review_submitted"] = "Το στοιχείο του καταστήματος αξιολογήθηκε";
+$lang["store_item_review_replied"] = "Η αξιολόγηση του προϊόντος στο κατάστημα απάντησε.";
+$lang["notification_store_item_comment_created"] = "Σχολίασε ένα προϊόν από το κατάστημα.";
+$lang["notification_store_item_comment_replied"] = "Απάντηση σε ένα σχόλιο για ένα προϊόν καταστήματος.";
+$lang["notification_store_item_review_submitted"] = "Αξιολόγησα ένα προϊόν από το κατάστημα.";
+$lang["notification_store_item_review_replied"] = "Απάντησε στην αξιολόγησή σας.";
+$lang["store_item_managers"] = "Διευθυντές καταστημάτων";
+$lang["store_item_comment_participants"] = "Συμμετέχοντες σε σχόλια";
+$lang["store_item_reviewer"] = "Κριτής";
+
+$lang["store_image_ratio"] = "Αναλογία εικόνας καταστήματος";
+$lang["store_image_size_recommendation"] = "Προτεινόμενο μέγεθος εικόνας: %s (αναλογία %s).";
+
+$lang["buy_now"] = "Αγοράστε τώρα";
+$lang["store_page_button"] = "Κουμπί σελίδας καταστήματος";
+
+$lang["store_banner"] = "banner καταστήματος";
+$lang["store_banner_image"] = "Εικόνα banner";
+$lang["html_content"] = "Περιεχόμενο HTML";
+$lang["store_banner_html_help_message"] = "Μπορεί να χρησιμοποιηθεί HTML με ετικέτα &lt;style&gt;. Τα στυλ εφαρμόζονται μόνο μέσα στο banner. Τα σενάρια αφαιρούνται.";
+
+$lang["store_banner_width"] = "Πλάτος banner";
+$lang["store_banner_width_items"] = "Το ίδιο με τα αντικείμενα";
+$lang["store_banner_width_full"] = "Πλήρες πλάτος";
+
+$lang["cart"] = "Καλάθι";
+$lang["your_details"] = "Τα στοιχεία σας";
+$lang["enable_order_note"] = "Ενεργοποίηση σημείωσης στην παραγγελία";
+$lang["enable_order_note_help_message"] = "Όταν είναι απενεργοποιημένη, οι πελάτες δεν μπορούν να προσθέσουν σημείωση ή αρχεία και οι συνδεδεμένοι πελάτες παραλείπουν το βήμα \"Τα στοιχεία σας\".";
+
+$lang["invoice_by_provider"] = "Τιμολόγιο από πάροχο";
+$lang["invoice_by_provider_help_text"] = "Ενεργοποιήστε την επιλογή εάν ο πάροχος πληρωμών στέλνει το τιμολόγιο στον αγοραστή. Οι παραγγελίες καταστήματος που πληρώνονται με αυτήν τη μέθοδο δεν θα λαμβάνουν τιμολόγιο εδώ.";
+$lang["invoice_sent_by_payment_provider"] = "Το τιμολόγιο αποστέλλεται από τον πάροχο πληρωμών.";
+$lang["transaction_id"] = "Αναγνωριστικό συναλλαγής";
+$lang["invoice_number_sequence_per_company"] = "Ξεχωριστός αριθμός τιμολογίου για κάθε εταιρεία";
+$lang["invoice_number_sequence_per_company_help_text"] = "Κάθε εταιρεία έχει τη δική της ακολουθία. Τα υπάρχοντα τιμολόγια δεν θα αλλάξουν.";
+
+$lang["store_pause_checkout"] = "Παύση ολοκλήρωσης αγοράς";
+$lang["store_pause_checkout_help_message"] = "Οι πελάτες και οι επισκέπτες μπορούν να περιηγηθούν στο κατάστημα, αλλά δεν μπορούν να υποβάλουν ή να πληρώσουν παραγγελίες. Τα μέλη της ομάδας μπορούν ακόμα να παραγγείλουν.";
+$lang["store_resume_checkout_at"] = "Συνέχιση ολοκλήρωσης αγοράς στο";
+$lang["store_resume_checkout_at_help_message"] = "Αφήστε το κενό για να το διατηρήσετε σε παύση μέχρι να το απενεργοποιήσετε.";
+$lang["store_checkout_paused_title"] = "Η ολοκλήρωση της αγοράς έχει διακοπεί για λίγο";
+$lang["store_checkout_paused_default_message"] = "Οι νέες παραγγελίες έχουν τεθεί σε παύση για συντήρηση. Δοκιμάστε ξανά αργότερα.";
+$lang["store_checkout_paused_cart_note"] = "Το καλάθι σας αποθηκεύτηκε.";
+$lang["store_checkout_paused_staff_notice"] = "Η ολοκλήρωση της αγοράς έχει διακοπεί για πελάτες και επισκέπτες. Μπορείτε ακόμα να κάνετε παραγγελίες.";
+$lang["store_checkout_expected_back_at"] = "Αναμενόμενη επιστροφή:";
+$lang["store_checkout_time_left"] = "περίπου %s απομένουν";
+$lang["store_checkout_hours_short"] = "ω";
+$lang["store_checkout_minutes_short"] = "μ";
+$lang["store_checkout_try_again"] = "Δοκιμάστε ξανά";
+
+$lang["store_settings_access"] = "Πρόσβαση στο κατάστημα";
+$lang["store_settings_checkout"] = "Ολοκλήρωση αγοράς και πληρωμή";
+$lang["store_settings_checkout_description"] = "Πώς γίνονται οι παραγγελίες και πώς πληρώνονται.";
+$lang["store_settings_store_page"] = "Σελίδα καταστήματος";
+$lang["store_settings_maintenance"] = "Συντήρηση";
+$lang["store_settings_maintenance_description"] = "Σταματήστε τις νέες παραγγελίες για λίγο.";
+
+$lang["ai_agent_action_not_allowed_message"] = "Λυπάμαι, δεν μπορώ να κάνω αυτήν την ενέργεια.";
+
+$lang["import_from_url"] = "Εισαγωγή από URL";
+$lang["import_from_url_help_message"] = "Μια ιστοσελίδα ή ένα αρχείο sitemap.xml. Διαβάζονται μόνο οι δημόσιες σελίδες του ίδιου ιστότοπου.";
+$lang["link_depth"] = "Βάθος συνδέσμου";
+$lang["link_depth_0"] = "Μόνο αυτή η σελίδα";
+$lang["link_depth_1"] = "Αυτή η σελίδα και οι σελίδες στις οποίες συνδέεται (συνιστάται)";
+$lang["link_depth_2"] = "2 επίπεδα συνδέσμων";
+$lang["link_depth_3"] = "3 επίπεδα συνδέσμων";
+$lang["max_pages"] = "Μέγιστος αριθμός σελίδων";
+$lang["max_pages_help_message"] = "Έως 50 σελίδες. Η εισαγωγή σταματά μετά από 2 λεπτά.";
+$lang["only_pages_under_this_path"] = "Μόνο σελίδες κάτω από αυτήν τη διαδρομή";
+$lang["url_import_result_message"] = "Εισήχθησαν %s σελίδες, παραλείφθηκαν %s. Ξεκινήστε την εκπαίδευση για να τις χρησιμοποιήσετε.";
+$lang["invalid_url"] = "Η διεύθυνση URL δεν είναι έγκυρη.";
+$lang["url_port_not_allowed"] = "Επιτρέπονται μόνο οι τυπικές θύρες web (80 και 443).";
+$lang["url_not_public"] = "Η διεύθυνση URL δεν είναι δημόσιος ιστότοπος.";
+$lang["url_could_not_be_reached"] = "Δεν ήταν δυνατή η φόρτωση της σελίδας.";
+$lang["url_content_too_large"] = "Η σελίδα είναι πολύ μεγάλη.";
+$lang["url_content_type_not_supported"] = "Η διεύθυνση URL δεν είναι ιστοσελίδα.";
+$lang["url_too_many_redirects"] = "Η διεύθυνση URL έχει πάρα πολλές ανακατευθύνσεις.";
+$lang["blocked_by_robots_txt"] = "Ο ιστότοπος δεν επιτρέπει την ανάγνωση αυτής της σελίδας (robots.txt).";
+$lang["redirected_to_another_site"] = "Η διεύθυνση URL ανακατευθύνει σε άλλον ιστότοπο.";
+$lang["no_pages_found"] = "Δεν βρέθηκε σελίδα με ευανάγνωστο κείμενο.";
+$lang["invalid_sitemap"] = "Ο χάρτης ιστότοπου δεν είναι έγκυρος.";
+
+$lang["ai_triage"] = "Ταξινόμηση Τεχνητής Νοημοσύνης";
+$lang["ai_summary"] = "Σύνοψη Τεχνητής Νοημοσύνης";
+$lang["ai_suggested_reply"] = "Προτεινόμενη απάντηση";
+$lang["ai_suggested_changes"] = "Προτεινόμενες αλλαγές";
+$lang["insert_into_reply"] = "Εισαγωγή στην απάντηση";
+$lang["ai_no_suggestions"] = "Η Τεχνητή Νοημοσύνη δεν έχει προτάσεις για αυτό το αίτημα.";
+$lang["ai_ticket_triage"] = "Διαλογή αιτημάτων με Τεχνητή Νοημοσύνη";
+$lang["ai_ticket_triage_instructions"] = "Προτείνει τον τύπο αιτήματος, τις ετικέτες, τον υπεύθυνο και μια απάντηση. Χρησιμοποιείται επίσης από τους αυτοματισμούς αιτημάτων.";
+$lang["ai_ticket_triage_agent_help"] = "Χρησιμοποιούνται επίσης οι οδηγίες του πράκτορα.";
+$lang["ai_receipt_scan"] = "Σάρωση αποδείξεων με τεχνητή νοημοσύνη";
+$lang["ai_receipt_scan_instructions"] = "Συμπληρώστε τη φόρμα εξόδων από μια φωτογραφία ή ένα PDF μιας απόδειξης.";
+$lang["ai_receipt_scan_agent_help"] = "Παρατίθενται μόνο ενεργοί πράκτορες με μοντέλο που μπορεί να διαβάσει εικόνες και PDF.";
+$lang["ai_feature_agent_not_suitable"] = "Αυτός ο παράγοντας δεν μπορεί να χρησιμοποιηθεί για αυτήν τη λειτουργία.";
+$lang["ai_model_text_only"] = "μόνο κείμενο";
+$lang["ai_scan_receipt"] = "Σάρωση απόδειξης";
+$lang["ai_scan_receipt_help"] = "Συμπληρώστε τη φόρμα από μια φωτογραφία απόδειξης ή ένα PDF";
+$lang["ai_receipt_file_error"] = "Παρακαλώ ανεβάστε ένα αρχείο JPG, PNG, WEBP, GIF ή PDF έως και 10 MB.";
+$lang["ai_receipt_scanned"] = "Η φόρμα συμπληρώνεται από την απόδειξη. Ελέγξτε τις τιμές πριν από την αποθήκευση.";
+$lang["ai_receipt_currency_warning"] = "Το νόμισμα της απόδειξης είναι %s.";
+$lang["new_ticket_created"] = "Δημιουργήθηκε νέο αίτημα";
+$lang["ai_set_ticket_type"] = "AI: ορισμός τύπου αιτήματος";
+$lang["ai_add_ticket_labels"] = "Τεχνητή Νοημοσύνη: προσθήκη ετικετών";
+$lang["ai_assign_ticket"] = "AI: ανάθεση σε ένα από";
+$lang["ai_add_ticket_note"] = "AI: προσθήκη σημείωσης με περίληψη και απάντηση";
+
+$lang["create_a_ticket"] = "Δημιουργία αιτήματος";
+$lang["visitor"] = "Επισκέπτης";
+
+$lang["ai_chat"] = "Συνομιλία με τεχνητή νοημοσύνη";
+$lang["ai_chats"] = "Συνομιλίες με τεχνητή νοημοσύνη";
+$lang["ai_chat_ask_us"] = "Ρωτήστε μας";
+$lang["ai_chat_choose_an_assistant"] = "Επιλέξτε με ποιον θέλετε να συνομιλήσετε.";
+$lang["ai_chat_talk_to_a_person"] = "Μιλήστε με ένα άτομο";
+$lang["ai_chat_start_new_chat"] = "Έναρξη νέας συνομιλίας";
+$lang["ai_chat_team_member_will_reply"] = "Ένα μέλος της ομάδας θα απαντήσει σε αυτήν τη συνομιλία.";
+$lang["ai_chat_no_answer_message"] = "Λυπάμαι, δεν μπόρεσα να βρω απάντηση σε αυτό.";
+$lang["ai_chat_human_request_message"] = "Σίγουρα, η ομάδα μας μπορεί να σας βοηθήσει σε αυτό.";
+$lang["ai_chat_related_articles"] = "Αυτά τα άρθρα μπορεί να βοηθήσουν:";
+$lang["ai_chat_choose_an_option"] = "Μπορείτε επίσης να επιλέξετε μια από τις παρακάτω επιλογές.";
+$lang["ai_chat_transferred_message"] = "Έχω μεταβιβάσει αυτήν τη συνομιλία στον/στην %s. Θα απαντήσουν σύντομα εδώ.";
+$lang["ai_chat_ticket_created_message"] = "Το %s δημιουργήθηκε. Η ομάδα μας θα απαντήσει σύντομα.";
+$lang["ai_chat_transcript"] = "Αυτό το αίτημα δημιουργήθηκε από συνομιλία με Τεχνητή Νοημοσύνη. Μεταγραφή συνομιλίας:";
+$lang["ai_chat_too_many_messages"] = "Έχετε στείλει πάρα πολλά μηνύματα. Δοκιμάστε ξανά αργότερα.";
+$lang["ai_chat_enter_your_email"] = "Παρακαλούμε εισάγετε το όνομά σας και το email σας, ώστε η ομάδα μας να μπορέσει να επικοινωνήσει μαζί σας.";
+$lang["ai_chat_visitors"] = "Δημόσιοι επισκέπτες";
+$lang["ai_chat_customer"] = "Πελάτης";
+$lang["ai_chat_last_activity"] = "Τελευταία δραστηριότητα";
+$lang["ai_chat_status_active"] = "Απάντηση από την Τεχνητή Νοημοσύνη";
+$lang["ai_chat_status_transferred"] = "Με την ομάδα";
+$lang["ai_chat_status_closed"] = "Κλειστό";
+$lang["ai_chat_write_a_reply"] = "Γράψτε μια απάντηση στον πελάτη...";
+$lang["ai_chat_reply_help"] = "Η απάντησή σου σταματά την Τεχνητή Νοημοσύνη σε αυτήν τη συνομιλία.";
+$lang["ai_chat_send_reply"] = "Στέλνω";
+$lang["ai_chat_transfer_to"] = "Μεταφορά σε";
+$lang["ai_chat_return_to_ai"] = "Ας απαντήσει ξανά η Τεχνητή Νοημοσύνη";
+$lang["ai_chat_close_chat"] = "Κλείσιμο συνομιλίας";
+$lang["ai_chat_improve_answer"] = "Βελτίωση απάντησης";
+$lang["ai_chat_improve_answer_help"] = "Γράψτε τη σωστή απάντηση. Αποθηκεύεται ως δεδομένα εκπαίδευσης του %s.";
+$lang["ai_chat_customer_question"] = "Ερώτηση πελάτη";
+$lang["ai_chat_correct_answer"] = "Ορθή απάντηση";
+$lang["ai_chat_feedback_help"] = "Κάντε κλικ στο «Βελτίωση απάντησης» κάτω από μια απάντηση της Τεχνητής Νοημοσύνης για να εκπαιδεύσετε τον πράκτορα.";
+$lang["ai_chat_feedback_trained"] = "Η απάντηση αποθηκεύεται και ο πράκτορας εκπαιδεύεται με αυτήν.";
+$lang["ai_chat_feedback_saved_not_trained"] = "Η απάντηση αποθηκεύτηκε. Εκπαιδεύστε τον πράκτορα να τη χρησιμοποιεί.";
+
+$lang["ai_customer_chat"] = "Συνομιλία πελατών και δημόσια συνομιλία";
+$lang["ai_customer_chat_instructions"] = "Επιτρέψτε στους πελάτες και τους επισκέπτες του ιστότοπου να συνομιλούν με εκπροσώπους Τεχνητής Νοημοσύνης.";
+$lang["ai_customer_chat_view_chats"] = "Προβολή συνομιλιών";
+$lang["ai_customer_chat_access"] = "Ποιος μπορεί να συνομιλήσει";
+$lang["ai_customer_chat_access_description"] = "Ενεργοποιήστε τη συνομιλία για πελάτες, επισκέπτες ή και για τα δύο και επιλέξτε τους αντιπροσώπους τους.";
+$lang["ai_customer_chat_client_agents"] = "Πύλη πελατών";
+$lang["ai_customer_chat_client_agents_help"] = "Εμφανίζεται στην πύλη πελάτη.";
+$lang["ai_customer_chat_public_agents"] = "Δημόσιοι επισκέπτες";
+$lang["ai_customer_chat_public_agents_help"] = "Εμφανίζεται σε δημόσιες σελίδες (σύνδεση, κατάστημα, βάση γνώσεων).";
+$lang["ai_customer_chat_fallback"] = "Όταν η Τεχνητή Νοημοσύνη δεν μπορεί να απαντήσει";
+$lang["ai_customer_chat_fallback_description"] = "Χρησιμοποιείται επίσης όταν ο πελάτης ζητά ένα άτομο.";
+$lang["ai_customer_chat_suggest_kb_articles"] = "Προτείνετε άρθρα βάσης γνώσεων";
+$lang["ai_customer_chat_offer_ticket"] = "Πρόταση δημιουργίας αιτήματος";
+$lang["ai_customer_chat_module_disabled"] = "Η ενότητα είναι απενεργοποιημένη.";
+$lang["ai_customer_chat_offer_transfer"] = "Προσφέρετε να μιλήσετε σε ένα άτομο";
+$lang["ai_customer_chat_offer_transfer_help"] = "Ένα μέλος της ομάδας απαντά στην ίδια συνομιλία.";
+$lang["ai_customer_chat_transfer_to"] = "Προεπιλεγμένο μέλος ομάδας";
+$lang["ai_customer_chat_transfer_client_chats_to_manager"] = "Μεταφορά συνομιλιών πελατών στον διαχειριστή του πελάτη";
+$lang["ai_customer_chat_transfer_client_chats_to_manager_help"] = "Χρησιμοποιεί τον διαχειριστή πελατών ή τον κάτοχο, διαφορετικά το προεπιλεγμένο μέλος της ομάδας.";
+$lang["ai_customer_chat_review"] = "Κριτική";
+$lang["ai_customer_chat_review_description"] = "Οι διαχειριστές και οι αξιολογητές βλέπουν όλες τις συνομιλίες, απαντούν και βελτιώνουν τις απαντήσεις. Άλλοι βλέπουν μόνο τις συνομιλίες που τους έχουν μεταφερθεί.";
+$lang["ai_customer_chat_reviewers"] = "Κριτές";
+$lang["ai_customer_chat_select_agents"] = "Επιλέξτε τουλάχιστον έναν αντιπρόσωπο.";
+$lang["ai_customer_chat_select_agents_for_type"] = "Επιλέξτε τους εκπροσώπους κάθε συνομιλίας που ενεργοποιήσατε.";
+$lang["ai_customer_chat_enable_client_chat"] = "Ενεργοποίηση συνομιλίας πελατών";
+$lang["ai_customer_chat_enable_visitor_chat"] = "Ενεργοποίηση συνομιλίας επισκεπτών";
+$lang["ai_customer_chat_client_chat"] = "Συνομιλία πελατών";
+$lang["ai_customer_chat_visitor_chat"] = "Συνομιλία επισκεπτών";
+$lang["ai_customer_chat_on"] = "Επί";
+$lang["ai_customer_chat_off"] = "Μακριά από";
+$lang["unread"] = "Αδιάβαστος";
+$lang["ai_customer_chat_select_transfer_to"] = "Επιλέξτε το προεπιλεγμένο μέλος της ομάδας.";
+
+$lang["ai_chat_transferred"] = "Η συνομιλία με τεχνητή νοημοσύνη μεταφέρθηκε";
+$lang["ai_chat_customer_replied"] = "Ο πελάτης απάντησε σε συνομιλία με τεχνητή νοημοσύνη";
+$lang["notification_ai_chat_transferred"] = "Μεταφέρθηκε μια συνομιλία τεχνητής νοημοσύνης στο %s.";
+$lang["notification_ai_chat_customer_replied"] = "Έστειλα ένα νέο μήνυμα σε μια συνομιλία με τεχνητή νοημοσύνη.";
+$lang["ai_chat_assignee"] = "Μέλος ομάδας που έχει ανατεθεί";
+$lang["x_min_ago"] = "%s λεπτά πριν";
+$lang["x_h_ago"] = "%sh πριν";
+
+$lang["online"] = "Διαδικτυακά";
+$lang["last_seen"] = "Τελευταία φορά που τον είδαμε";
+$lang["tenure"] = "Κατοχή";
+$lang["x_year"] = "%s έτος";
+$lang["x_years"] = "%s χρόνια";
+$lang["x_month"] = "%s μήνα";
+$lang["x_months"] = "%s μήνες";
+$lang["less_than_a_month"] = "Λιγότερο από ένα μήνα";
+$lang["change_photo"] = "Αλλαγή φωτογραφίας";
+
+$lang["image_size_error_message"] = "Η εικόνα θα πρέπει να είναι %s.";
+$lang["remove_picture"] = "Αφαίρεση εικόνας";
+$lang["profile_picture"] = "Εικόνα προφίλ";
+
+$lang["order_details"] = "Λεπτομέρειες παραγγελίας";
+$lang["submit_order"] = "Υποβολή παραγγελίας";
+$lang["confirm_and_pay"] = "Επιβεβαίωση και πληρωμή";
+$lang["confirm_and_pay_with"] = "Επιβεβαίωση και πληρωμή με %s";
+$lang["no_online_payment_method_available"] = "Δεν υπάρχει διαθέσιμη μέθοδος ηλεκτρονικής πληρωμής για αυτήν την παραγγελία. Επικοινωνήστε μαζί μας.";
+
+$lang["enable_item_taxes"] = "Ενεργοποίηση φόρων ειδών";
+$lang["enable_item_taxes_help_message"] = "Προσθέστε έως και δύο φόρους σε κάθε είδος. Αντιγράφονται στο τιμολόγιο που συνοδεύει το είδος.";
+$lang["item_tax_code_label"] = "Ετικέτα κωδικού φόρου είδους";
+$lang["item_tax_code_label_help_message"] = "Εμφανίζει ένα πεδίο κωδικού φόρου σε είδη και γραμμές τιμολογίου. Αφήστε το κενό για να το αποκρύψετε.";
+$lang["item_tax_code_label_placeholder"] = "Π.χ.: HSN/SAC";
+$lang["item_taxes"] = "Φόροι ειδών";
+$lang["apply_invoice_taxes"] = "Εφαρμογή φόρων τιμολογίου";
+$lang["apply_invoice_taxes_help_message"] = "Προσθέτει τους φόρους τιμολογίου σε αυτήν τη γραμμή, πάνω από τους φόρους είδους.";
+
+$lang["shortcut"] = "Συντομότερος τρόπος";
+$lang["unpaid_invoices"] = "Απλήρωτα τιμολόγια";
+$lang["recent_payments"] = "Πρόσφατες πληρωμές";
+$lang["recent_orders"] = "Πρόσφατες παραγγελίες";
+$lang["recent_announcements"] = "Πρόσφατες ανακοινώσεις";
+$lang["view_all"] = "Δείτε όλα";
+$lang["support"] = "Υποστήριξη";
+
+$lang["search_widgets"] = "Γραφικά στοιχεία αναζήτησης";
+$lang["custom_widget"] = "Προσαρμοσμένο γραφικό στοιχείο";
+$lang["add_to_dashboard"] = "Προσθήκη στον πίνακα ελέγχου";
+$lang["remove_from_dashboard"] = "Κατάργηση από τον πίνακα ελέγχου";
+$lang["delete_row"] = "Διαγραφή σειράς";
+$lang["team_and_time"] = "Ομάδα & χρόνος";
+$lang["clients_and_leads"] = "Πελάτες και υποψήφιοι πελάτες";
+$lang["planning"] = "Σχεδίαση";
+$lang["navigation"] = "Πλοήγηση";
+$lang["custom_widgets"] = "Προσαρμοσμένα γραφικά στοιχεία";
+$lang["choose_row_layout"] = "Επιλέξτε μια διάταξη γραμμής";
+$lang["widget_library_help_message"] = "Σύρετε ένα γραφικό στοιχείο σε μια στήλη ή κάντε κλικ στο + για να το προσθέσετε.";
+$lang["empty_dashboard_editor_message"] = "Αυτός ο πίνακας ελέγχου είναι κενός. Επιλέξτε μια διάταξη γραμμής παρακάτω και, στη συνέχεια, προσθέστε γραφικά στοιχεία.";
+$lang["project_management"] = "Διαχείριση Έργου";
+
+$lang["add_custom_link"] = "Προσθήκη προσαρμοσμένου συνδέσμου";
+$lang["edit_custom_link"] = "Επεξεργασία προσαρμοσμένου συνδέσμου";
+$lang["drag_to_reorder"] = "Σύρετε για αναδιάταξη";
+$lang["social_links_settings_help"] = "Ενεργοποιήστε τους κοινωνικούς συνδέσμους που μπορούν να προσθέσουν οι χρήστες στα προφίλ τους. Σύρετε για αναδιάταξη. Χρησιμοποιείται επίσης για το υποσέλιδο.";
+$lang["social_link_icon_help"] = "Τετράγωνο SVG ή PNG, εμφανίζεται σε μέγεθος 16 x 16 px.";
+$lang["social_link_icon_required"] = "Παρακαλώ ανεβάστε ένα εικονίδιο.";
+$lang["no_social_links_enabled"] = "Δεν υπάρχουν ενεργοποιημένοι σύνδεσμοι κοινωνικής δικτύωσης. Ενεργοποιήστε τους στις Ρυθμίσεις &gt; Σύνδεσμοι κοινωνικής δικτύωσης.";
+$lang["manage_social_links"] = "Διαχείριση κοινωνικών συνδέσμων";
+$lang["social_links_profile_help"] = "Προσθέστε τους συνδέσμους πλήρους προφίλ. Αφήστε το κενό για απόκρυψη.";
+$lang["invalid_social_link"] = "Ο σύνδεσμος %s δεν είναι έγκυρος. Προσθέστε έναν ασφαλή σύνδεσμο όπως %s";
+$lang["menu"] = "Μενού";
+$lang["home"] = "Σπίτι";
+$lang["ai"] = "Όλα συμπεριλαμβάνονται";
+$lang["allow_code_files_in_tickets"] = "Να επιτρέπονται αρχεία PHP στα αιτήματα";
+$lang["allow_code_files_in_tickets_help_message"] = "Αποθηκεύονται ως αρχεία απλού κειμένου. Μπορούν μόνο να ληφθούν, ποτέ να εκτελεστούν.";
+
+$lang["old_price"] = "Παλιά τιμή";
+$lang["old_price_help_message"] = "Εμφανίζεται διαγραμμένο όταν είναι υψηλότερο από το επιτόκιο.";
+$lang["show_store_item_sales_count"] = "Εμφάνιση αριθμού πωλήσεων";
+$lang["show_store_items_by_category"] = "Εμφάνιση στοιχείων ανά κατηγορία";
+$lang["store_one_sale"] = "1 πώληση";
+$lang["store_sales_count"] = "%s πωλήσεις";
+$lang["store_grid_columns"] = "Στήλες πλέγματος";
+
+$lang["store_options"] = "Επιλογές καταστήματος";
+$lang["available_in_store"] = "Διαθέσιμο στο κατάστημα";
+$lang["not_available_in_store"] = "Δεν είναι διαθέσιμο στο κατάστημα";
+
+$lang["featured"] = "Προτεινόμενα";
+$lang["store_featured_items"] = "Προτεινόμενα στοιχεία";
+$lang["show_store_featured_items"] = "Εμφάνιση επιλεγμένων στοιχείων";
+
+$lang["store_item_details_info"] = "Πληροφορίες κάτω από τα κουμπιά";
+$lang["store_item_details_info_help_message"] = "Εμφανίζεται στη σελίδα λεπτομερειών του αντικειμένου. Μπορούν να χρησιμοποιηθούν εικονίδια HTML και φτερών.";
+
+$lang["custom_field_group_clients_leads"] = "Πελάτες και υποψήφιοι πελάτες";
+$lang["custom_field_group_projects_work"] = "Έργα & εργασίες";
+$lang["cf_visibility_document_note"] = "Εμφανίζεται σε έγγραφα, επομένως είναι ορατό σε όλους όσους μπορούν να δουν το έγγραφο.";
+$lang["cf_style_stacked"] = "Στοιβαγμένο";
+$lang["cf_style_highlight"] = "Αποκορύφωμα";
+$lang["cf_additional_info"] = "Πρόσθετες πληροφορίες";
+$lang["cf_position_invoice_right_panel"] = "Δεξί πλαίσιο τιμολογίου";
+$lang["cf_position_invoice_below_document"] = "Κάτω από το τιμολόγιο";
+$lang["cf_position_item_below_description"] = "Κάτω από την περιγραφή";
+$lang["cf_position_item_below_buy_button"] = "Κάτω από το κουμπί αγοράς";
+$lang["cf_position_item_info_list"] = "Λίστα πληροφοριών αντικειμένου";
+$lang["cf_position_item_details_tab"] = "Καρτέλα Λεπτομέρειες";
+
+$lang["use_default_email_settings"] = "Χρησιμοποιήστε τις προεπιλεγμένες ρυθμίσεις email";
+$lang["ticket_email_settings_help_message"] = "Στείλτε email με αιτήματα από διαφορετική διεύθυνση email.";
+
+$lang["import_articles"] = "Εισαγωγή άρθρων";
+$lang["html_files"] = "Αρχεία HTML";
+$lang["import_articles_help_message"] = "Ένα άρθρο ανά αρχείο. Ο τίτλος προέρχεται από τον τίτλο της σελίδας, το πρώτο h1 ή το όνομα του αρχείου.";
+$lang["articles_import_result_message"] = "Εισήχθησαν %s άρθρα, παραλείφθηκαν %s.";
+
+$lang["hide_fields_on_ticket_embedded_form"] = "Απόκρυψη πεδίων από την ενσωματωμένη φόρμα";
+$lang["default_ticket_type"] = "Προεπιλεγμένος τύπος αιτήματος";
+$lang["success_message"] = "Μήνυμα επιτυχίας";
+$lang["ticket_form_shortcode_help_message"] = "Για να εμφανίσετε αυτήν τη φόρμα σε μια σελίδα, προσθέστε το {TICKET_FORM} στο περιεχόμενο της σελίδας. Χρησιμοποιήστε το {TICKET_FORM hide_title=1 ticket_type_id=2} για να αποκρύψετε την επικεφαλίδα ή για να επιλέξετε τύπο αιτήματος.";
+
+$lang["email_log"] = "Αρχείο καταγραφής ηλεκτρονικού ταχυδρομείου";
+$lang["email_logs"] = "Αρχεία καταγραφής ηλεκτρονικού ταχυδρομείου";
+$lang["cc"] = "CC";
+$lang["bcc"] = "Ιδιωτική κοινοποίηση";
+$lang["reply_to"] = "Απάντηση σε";
+$lang["email_log_message_hidden"] = "Δεν αποθηκεύτηκε επειδή έχει κωδικό πρόσβασης ή ασφαλή σύνδεσμο.";
+$lang["system"] = "Σύστημα";
+
+$lang["delivered"] = "Παραδόθηκε";
+
+$lang["lead_contact_exists_on_client"] = "Ο/Η %s είναι ήδη μια επαφή του/της %s.";
+$lang["merge_into_client"] = "Συγχώνευση σε %s";
+$lang["merge_lead_into_client_help_message"] = "Μετακινεί τις επαφές, τα αρχεία, τις σημειώσεις, τις εργασίες, τα συμβάντα, τις εκτιμήσεις, τις προτάσεις και τις συμβάσεις αυτού του υποψήφιου πελάτη στον πελάτη και αφαιρεί τον υποψήφιο πελάτη. Συμπληρώνονται μόνο τα κενά πεδία του πελάτη.";
+
+$lang["ticket_from_client_contact_email"] = "Νέο αίτημα από το email μιας επαφής πελάτη (μη συνδεδεμένος)";
+$lang["email_authentication"] = "Έλεγχος ταυτότητας email (DMARC/DKIM/SPF)";
+$lang["email_authentication_passed"] = "Πέρασε";
+$lang["email_authentication_failed"] = "Δεν πέρασε";
+$lang["email_authentication_unknown"] = "Αγνωστος";
+$lang["email_authentication_not_passed"] = "Δεν πέρασε / Άγνωστο";
+$lang["ticket_source"] = "Πηγή αιτήματος";
+$lang["ticket_source_email"] = "E-mail";
+$lang["ticket_source_ticket_form"] = "Φόρμα αιτήματος";
+$lang["link_ticket_to_client"] = "Σύνδεση του αιτήματος με τον πελάτη";
+$lang["do_not_link_ticket_to_client"] = "Να μη συνδεθεί το αίτημα με τον πελάτη";
+$lang["create_lead_from_sender"] = "Σύνδεση του αιτήματος με τον δυνητικό πελάτη του αποστολέα (δημιουργία νέου δυνητικού πελάτη αν δεν υπάρχει)";
+$lang["link_ticket_to_existing_lead_of_sender"] = "Σύνδεση του αιτήματος με τον υπάρχοντα δυνητικό πελάτη του αποστολέα";
+$lang["link_ticket_to_client_or_lead_of_sender"] = "Σύνδεση του αιτήματος με τον πελάτη του αποστολέα, αλλιώς με τον δυνητικό πελάτη του, αλλιώς με νέο δυνητικό πελάτη";
+$lang["create_lead_if_sender_is_new"] = "Δημιουργήστε έναν νέο υποψήφιο πελάτη εάν ο αποστολέας δεν είναι πελάτης ή υποψήφιος πελάτης (διαφορετικά αφήστε το αίτημα αποσυνδεδεμένο)";
+$lang["automation_no_conditions_help"] = "Χωρίς συνθήκες: οι ενέργειες εκτελούνται κάθε φορά.";
+$lang["link_to_existing_lead"] = "Σύνδεσμος προς υπάρχον υποψήφιο πελάτη";
+$lang["link_to_new_lead"] = "Σύνδεσμος προς νέο υποψήφιο πελάτη";
+$lang["link_to_this_lead"] = "Σύνδεσμος προς αυτόν τον υποψήφιο πελάτη";
+$lang["unlink_lead"] = "Αποσύνδεση υποψήφιου πελάτη";
+$lang["ticket_email_belongs_to_client_contact"] = "Αυτό το email ανήκει στον/στην %s στη διεύθυνση %s.";
+$lang["ticket_email_belongs_to_lead"] = "Αυτό το email ανήκει στον υποψήφιο πελάτη %s.";
+$lang["link_to_this_client"] = "Σύνδεσμος προς αυτόν τον πελάτη";
+$lang["verified_sender"] = "Επαληθευμένος αποστολέας";
+$lang["unverified_sender"] = "Μη επαληθευμένος αποστολέας";
+$lang["verified_sender_help_message"] = "Ο τομέας του αποστολέα πέρασε τις απαιτήσεις DMARC, DKIM ή SPF.";
+$lang["unverified_sender_help_message"] = "Ο τομέας του αποστολέα δεν πέρασε τα DMARC, DKIM ή SPF. Ο αποστολέας ενδέχεται να μην κατέχει αυτό το μήνυμα ηλεκτρονικού ταχυδρομείου.";
+$lang["ticket_reply_by_email"] = "Απάντηση σε ένα αίτημα μέσω email";
+$lang["save_reply_as_new_ticket"] = "Μην προσθέσετε την απάντηση στο αίτημα, αποθηκεύστε το ως νέο αίτημα";
+
+$lang["enable_ticket_live_updates_via_pusher"] = "Ενεργοποίηση ζωντανών ενημερώσεων αιτημάτων";
+$lang["enable_ticket_live_updates_via_pusher_help_message"] = "Εμφάνιση νέων αιτημάτων και απαντήσεων χωρίς επαναφόρτωση της σελίδας.";
+$lang["ticket_has_new_reply"] = "Αυτό το αίτημα έχει μια νέα απάντηση.";
+$lang["check_new_reply_before_sending"] = "Έχει φτάσει μια νέα απάντηση. Ελέγξτε την πριν στείλετε τη δική σας.";
+$lang["new_ticket_received"] = "Ελήφθη νέο αίτημα.";
+
+$lang["enable_pusher"] = "Ενεργοποίηση Προώθησης";
+$lang["enable_pusher_help_message"] = "Οι ειδοποιήσεις push και οι ζωντανές ενημερώσεις λειτουργούν χωρίς το Pusher. Ενεργοποιήστε αυτήν τη λειτουργία μόνο για να χρησιμοποιήσετε το Pusher.";
+
+$lang["add_video_link"] = "Προσθήκη συνδέσμου βίντεο";
+$lang["video_link_placeholder"] = "Σύνδεσμος YouTube, Vimeo, Loom ή Dailymotion";
+$lang["wishlist"] = "Λίστα επιθυμιών";
+$lang["add_to_wishlist"] = "Προσθήκη στη λίστα επιθυμιών";
+$lang["remove_from_wishlist"] = "Αφαίρεση από τη λίστα επιθυμιών";
+$lang["enable_store_wishlist"] = "Ενεργοποίηση λίστας επιθυμιών";
+$lang["enable_store_wishlist_help"] = "Οι πελάτες μπορούν να επισημάνουν αντικείμενα με μια καρδιά και να τα δουν στο γραφικό στοιχείο του πίνακα ελέγχου της Λίστας Επιθυμιών.";
+$lang["no_wishlist_items"] = "Δεν υπάρχουν ακόμη στοιχεία στη λίστα επιθυμιών σας.";
+$lang["go_to_store"] = "Κατάστημα";
+$lang["too_many_attempts"] = "Πάρα πολλές προσπάθειες. Δοκιμάστε ξανά αργότερα.";
+$lang["import_preview_rows_info"] = "Εμφάνιση %s από %s γραμμές: οι πρώτες γραμμές και οι γραμμές με σφάλματα. Όλες οι γραμμές έχουν ελεγχθεί και θα εισαχθούν.";
+$lang["color"] = "Χρώμα";
+$lang["transparent_top_menu"] = "Διαφανές φόντο";
+
+$lang["expanded_messages"] = "Εκτεταμένα μηνύματα";
+$lang["last_message"] = "Τελευταίο μήνυμα";
+$lang["last_received_messages"] = "Τελευταία ληφθέντα μηνύματα";
+
+$lang["check_your_email"] = "Ελέγξτε το email σας";
+$lang["signup_verification_link_sent"] = "Στείλαμε έναν σύνδεσμο επαλήθευσης στη διεύθυνση {EMAIL}. Ανοίξτε τον σύνδεσμο για να ολοκληρώσετε τη δημιουργία του λογαριασμού σας. Λήγει σε 24 ώρες.";
+$lang["signup_verification_email_not_received"] = "Δεν λάβατε το μήνυμα ηλεκτρονικού ταχυδρομείου; Ελέγξτε τον φάκελο ανεπιθύμητης αλληλογραφίας ή δοκιμάστε ξανά. Εάν έχετε ήδη λογαριασμό:";
+$lang["try_again"] = "Δοκιμάστε ξανά";
+$lang["account_created_message"] = "Μπορείτε πλέον να συνδεθείτε με το email και τον κωδικό πρόσβασής σας.";
+$lang["signup_link_invalid"] = "Αυτός ο σύνδεσμος δεν είναι πλέον έγκυρος";
+$lang["signup_link_invalid_message"] = "Ο σύνδεσμος επαλήθευσης δεν είναι έγκυρος, έχει ήδη χρησιμοποιηθεί ή έχει λήξει. Εγγραφείτε ξανά για να λάβετε έναν νέο σύνδεσμο.";
+
+$lang["email_could_not_be_imported"] = "Δεν ήταν δυνατή η εισαγωγή του ηλεκτρονικού ταχυδρομείου";
+$lang["email_could_not_be_imported_details"] = "Δεν ήταν δυνατή η εισαγωγή αυτού του μηνύματος ηλεκτρονικού ταχυδρομείου μετά από αρκετές προσπάθειες. Ελέγξτε το γραμματοκιβώτιο για αυτό το μήνυμα ηλεκτρονικού ταχυδρομείου.";
+
+/* Version 4.3 */
+
+$lang["select_all_matching_records"] = "Επιλογή όλων των %s εγγραφών που ταιριάζουν";
+$lang["batch_update_selected_records"] = "%s εγγραφές επιλεγμένες";
+$lang["dont_send_notifications"] = "Να μην αποστέλλονται ειδοποιήσεις";
+$lang["batch_update_notifications_muted_help"] = "Πάντα ενεργό από %s εγγραφές και πάνω.";
+$lang["batch_update_summary_notification_help"] = "Οι υπεύθυνοι λαμβάνουν μία συνοπτική ειδοποίηση.";
+$lang["batch_update_completed"] = "Η μαζική ενημέρωση ολοκληρώθηκε";
+$lang["notification_batch_update_completed"] = "Σας ανέθεσε εγγραφές σε μια μαζική ενημέρωση.";
+$lang["batch_update_assignees"] = "Υπεύθυνοι της μαζικής ενημέρωσης";
+
+$lang["show_page_number_in_pdf"] = "Εμφάνιση αριθμού σελίδας στο PDF";
+
+$lang["default_ticket_type_on_client_portal"] = "Προεπιλεγμένος τύπος αιτήματος στην πύλη πελάτη";
+
+$lang["ticket_source_app"] = "Εφαρμογή (μέλος ομάδας)";
+$lang["ticket_source_client_portal"] = "Πύλη πελάτη";
+$lang["unknown_email"] = "Άγνωστο email";
+$lang["free"] = "Δωρεάν";
+
+$lang["automation"] = "Αυτοματισμός";
+$lang["client_created"] = "Δημιουργήθηκε πελάτης";
+$lang["task_created"] = "Δημιουργήθηκε εργασία";
+$lang["order_created"] = "Δημιουργήθηκε παραγγελία";
+$lang["lead_status_changed"] = "Άλλαξε η κατάσταση υποψήφιου πελάτη";
+$lang["project_status_changed"] = "Άλλαξε η κατάσταση έργου";
+$lang["task_status_changed"] = "Άλλαξε η κατάσταση εργασίας";
+$lang["order_status_changed"] = "Άλλαξε η κατάσταση παραγγελίας";
+$lang["created_by_recurring_task"] = "Δημιουργήθηκε από επαναλαμβανόμενη εργασία";
+$lang["create_task"] = "Δημιουργία εργασίας";
+$lang["clear_custom_field"] = "Εκκαθάριση προσαρμοσμένου πεδίου";
+$lang["small_letter_condition_is_includes"] = "περιέχει";
+$lang["small_letter_condition_is_not_includes"] = "δεν περιέχει";
+$lang["invoice_created"] = "Δημιουργήθηκε τιμολόγιο";
+$lang["invoice_status_changed"] = "Άλλαξε η κατάσταση τιμολογίου";
+$lang["invoice_payment_received"] = "Λήφθηκε πληρωμή τιμολογίου";
+$lang["estimate_created"] = "Δημιουργήθηκε εκτίμηση";
+$lang["estimate_status_changed"] = "Άλλαξε η κατάσταση εκτίμησης";
+$lang["proposal_created"] = "Δημιουργήθηκε πρόταση";
+$lang["proposal_status_changed"] = "Άλλαξε η κατάσταση πρότασης";
+$lang["created_by_recurring_invoice"] = "Δημιουργήθηκε από επαναλαμβανόμενο τιμολόγιο";
+$lang["for_a_lead"] = "Για υποψήφιο πελάτη";
+$lang["create_invoice_from_estimate"] = "Δημιουργία πρόχειρου τιμολογίου από την εκτίμηση";
+
+$lang["enable_time_and_task_billing"] = "Χρέωση εργασιών, χρόνου και εξόδων";
+$lang["enable_time_and_task_billing_help_message"] = "Ορίστε ωριαίες χρεώσεις σε έργα και εργασίες και προσθέστε στα τιμολόγια μη χρεωμένο χρόνο, εργασίες σταθερής τιμής και έξοδα. Οι χρεωμένες εγγραφές επισημαίνονται ως χρεωμένες.";
+$lang["default_hourly_rate"] = "Προεπιλεγμένη ωριαία χρέωση";
+$lang["hourly_rate"] = "Ωριαία χρέωση";
+$lang["project_hourly_rate_help_message"] = "Χρέωση για τον χρόνο αυτού του έργου. Οι εργασίες μπορούν να έχουν δική τους χρέωση. Κενό = προεπιλεγμένη ωριαία χρέωση.";
+$lang["billing_type"] = "Τύπος χρέωσης";
+$lang["task_billing_type_help_message"] = "Ωριαία χρέωση: ο χρόνος της εργασίας χρεώνεται με αυτή τη χρέωση. Σταθερή τιμή: η εργασία χρεώνεται μία φορά με αυτή την τιμή. Κενό = η ωριαία χρέωση του έργου.";
+$lang["fixed_price"] = "Σταθερή τιμή";
+$lang["add_tasks_and_time"] = "Προσθήκη εργασιών και χρόνου";
+$lang["bill_per_task_or_ticket"] = "Μία γραμμή ανά εργασία / αίτημα";
+$lang["bill_each_entry"] = "Μία γραμμή ανά καταχώριση χρόνου";
+$lang["bill_as_one_line"] = "Μία γραμμή για όλο τον χρόνο";
+$lang["add_to_invoice"] = "Προσθήκη στο τιμολόγιο";
+$lang["nothing_to_bill"] = "Δεν βρέθηκε μη χρεωμένος χρόνος, εργασίες σταθερής τιμής ή έξοδα.";
+$lang["billed"] = "Χρεωμένο";
+$lang["unbilled"] = "Μη χρεωμένο";
+$lang["billing_status"] = "Κατάσταση χρέωσης";
+$lang["billed_hours"] = "Χρεωμένες ώρες";
+$lang["billing_item_for_time"] = "Είδος για γραμμές χρόνου";
+$lang["billing_item_for_tasks"] = "Είδος για εργασίες σταθερής τιμής";
+$lang["billing_item_for_expenses"] = "Είδος για έξοδα";
+$lang["billing_item_help_message"] = "Προαιρετικό. Οι γραμμές του τιμολογίου συνδέονται με αυτό το είδος: παίρνουν τα προσαρμοσμένα πεδία του (για ηλεκτρονικά τιμολόγια), τη μονάδα του και, με φόρους ειδών, τους φόρους του. Ο τίτλος, η περιγραφή, η ποσότητα και η χρέωση εξακολουθούν να προέρχονται από τη χρεωμένη εργασία.";
+$lang["billed_record_edit_notice"] = "Αυτό έχει χρεωθεί σε τιμολόγιο. Οι αλλαγές εδώ δεν ενημερώνουν το τιμολόγιο.";
+$lang["invoice_has_billed_work_client_change_error"] = "Αυτό το τιμολόγιο περιέχει χρεωμένο χρόνο, εργασίες ή έξοδα του πελάτη του. Αφαιρέστε πρώτα αυτές τις γραμμές για να αλλάξετε πελάτη.";
+$lang["invoice_has_billed_work_recurring_error"] = "Αυτό το τιμολόγιο περιέχει χρεωμένο χρόνο, εργασίες ή έξοδα. Ένα επαναλαμβανόμενο τιμολόγιο θα τα χρέωνε ξανά σε κάθε αντίγραφο. Αφαιρέστε πρώτα αυτές τις γραμμές.";
+$lang["billing_item_not_found"] = "Το επιλεγμένο είδος δεν βρέθηκε. Επιλέξτε άλλο είδος.";
+
+$lang["carried_forward"] = "Μεταφέρθηκε";
+$lang["leave_allowed"] = "Επιτρέπονται";
+$lang["leave_used"] = "Χρησιμοποιήθηκαν";
+$lang["leave_remaining"] = "Απομένουν";
+$lang["leave_allocations"] = "Κατανομές";
+$lang["leave_allocations_help"] = "Κενό = η προεπιλογή του τύπου άδειας. Οι αλλαγές αποθηκεύονται αυτόματα.";
+$lang["leave_allocation_empty_help"] = "Αφήστε τις επιτρεπόμενες ημέρες κενές για να χρησιμοποιηθεί η προεπιλογή του τύπου άδειας.";
+$lang["leave_copy_from_previous_year"] = "Αντιγραφή από το προηγούμενο έτος";
+$lang["leave_year_started_message"] = "Ολοκληρώθηκε. Δημιουργήθηκαν %s κατανομές από το προηγούμενο έτος.";
+$lang["leave_invalid_days"] = "Εισαγάγετε έγκυρο αριθμό ημερών.";
+$lang["leave_days_per_year"] = "Ημέρες ανά έτος";
+$lang["leave_days_per_year_help"] = "Προεπιλεγμένο δικαίωμα κάθε μέλους ομάδας. Κενό = απεριόριστο. Μπορείτε να ορίσετε διαφορετικό αριθμό για ένα μέλος στις Άδειες > Κατανομές.";
+$lang["leave_max_carry_forward"] = "Μέγ. μεταφορά";
+$lang["leave_max_carry_forward_help"] = "Αχρησιμοποίητες ημέρες που μεταφέρονται στο επόμενο έτος, έως αυτόν τον αριθμό. 0 = καμία.";
+$lang["leave_auto_approve"] = "Αυτόματη έγκριση";
+$lang["leave_auto_approve_help"] = "Οι αιτήσεις άδειας αυτού του τύπου εγκρίνονται χωρίς διευθυντή.";
+$lang["leave_auto_approved"] = "Εγκρίθηκε αυτόματα";
+$lang["leave_count_workdays_only"] = "Μέτρηση μόνο εργάσιμων ημερών";
+$lang["leave_count_workdays_only_help"] = "Τα Σαββατοκύριακα (Ρυθμίσεις > Εντοπισμός) και τα συμβάντα αργιών δεν μετρώνται ως ημέρες άδειας.";
+$lang["leave_prorate_new_members"] = "Αναλογικό δικαίωμα για νέα μέλη";
+$lang["leave_prorate_new_members_help"] = "Τα μέλη που προσλήφθηκαν φέτος λαμβάνουν το προεπιλεγμένο δικαίωμα μόνο για τους υπόλοιπους μήνες (βάσει της ημερομηνίας πρόσληψης).";
+$lang["leave_auto_start_new_year"] = "Αυτόματη έναρξη νέου έτους αδειών";
+$lang["leave_auto_start_new_year_help"] = "Δημιουργεί τα δικαιώματα του νέου έτους: το δικαίωμα κάθε μέλους και τις αχρησιμοποίητες ημέρες όταν η μεταφορά είναι ενεργή. Απαιτείται Cron Job.";
+$lang["leave_settings"] = "Ρυθμίσεις αδειών";
+$lang["leave_applies_to"] = "Ισχύει για";
+$lang["leave_applies_to_help"] = "Μόνο αυτά τα μέλη ομάδας λαμβάνουν αυτόν τον τύπο άδειας (βάσει του φύλου στο προφίλ τους).";
+$lang["leave_type_not_applicable"] = "Αυτός ο τύπος άδειας δεν ισχύει για αυτό το μέλος ομάδας.";
+$lang["leave_carry_forward"] = "Μεταφορά αχρησιμοποίητων ημερών";
+$lang["leave_carry_forward_help"] = "Όταν ξεκινά νέο έτος αδειών, οι αχρησιμοποίητες ημέρες προστίθενται στο νέο έτος, έως τη μέγ. μεταφορά κάθε τύπου άδειας.";
+$lang["leave_start_year_early"] = "Πρόωρη έναρξη νέου έτους (ημέρες πριν)";
+$lang["leave_start_year_early_help"] = "Ξεκινά το επόμενο έτος αδειών τόσες ημέρες πριν από την 1η Ιανουαρίου, ώστε τα μέλη να μπορούν να ζητούν άδεια εκ των προτέρων με το υπόλοιπο του νέου έτους. Οι μεταφερμένες ημέρες ενημερώνονται ξανά την 1η Ιανουαρίου. 0 = την 1η Ιανουαρίου.";
+$lang["leave_over_balance"] = "Άδεια πάνω από το υπόλοιπο";
+$lang["leave_over_balance_help"] = "Όταν επιτρέπεται, εμφανίζεται προειδοποίηση και το υπόλοιπο γίνεται αρνητικό.";
+$lang["leave_over_balance_none"] = "Δεν επιτρέπεται";
+$lang["leave_over_balance_assign"] = "Επιτρέπεται όταν την αναθέτει διευθυντής";
+$lang["leave_over_balance_all"] = "Επιτρέπεται για όλους";
+$lang["leave_hours_per_day"] = "Ώρες ανά ημέρα άδειας";
+$lang["leave_no_working_days"] = "Οι επιλεγμένες ημερομηνίες δεν έχουν εργάσιμες ημέρες.";
+$lang["leave_overlaps_existing_leave"] = "Υπάρχει ήδη άδεια στις επιλεγμένες ημερομηνίες.";
+$lang["leave_balance_not_enough"] = "Ανεπαρκές υπόλοιπο. Διαθέσιμες: %s ημέρες.";
+$lang["leave_balance_summary"] = "%s από %s ημέρες απομένουν το %s";
+$lang["leave_others_on_leave"] = "Άλλοι σε άδεια αυτές τις ημερομηνίες";
+
+$lang["recurring_invoice_creation_time"] = "Δημιουργία επαναλαμβανόμενων τιμολογίων και τιμολογίων συνδρομής στις";
+$lang["recurring_invoice_creation_time_help_message"] = "Τα επαναλαμβανόμενα τιμολόγια και τα τιμολόγια συνδρομής δημιουργούνται και αποστέλλονται την ημερομηνία τους μετά από αυτή την ώρα (ζώνη ώρας συστήματος), εντός μίας ώρας. Απαιτείται Cron Job.";
+
+$lang["currency_rates"] = "Συναλλαγματικές ισοτιμίες";
+$lang["add_currency"] = "Προσθήκη νομίσματος";
+$lang["sync_now"] = "Συγχρονισμός τώρα";
+$lang["api_rate"] = "Ισοτιμία API";
+$lang["auto"] = "Αυτόματα";
+$lang["manual"] = "Χειροκίνητα";
+$lang["adjustment"] = "Προσαρμογή (%)";
+$lang["manual_rate"] = "Χειροκίνητη ισοτιμία";
+$lang["last_synced"] = "Τελευταίος συγχρονισμός";
+$lang["not_available"] = "Μη διαθέσιμο";
+$lang["update_rates_daily"] = "Καθημερινή ενημέρωση ισοτιμιών";
+$lang["currency_rates_info"] = "Οι ισοτιμίες προέρχονται από %s και ενημερώνονται μία φορά την ημέρα από το %s. Αν δεν είναι προσβάσιμη, χρησιμοποιείται το %s. Χρησιμοποιήστε Αυτόματα + Προσαρμογή για να ακολουθείτε την ισοτιμία API με το τοπικό σας περιθώριο, ή Χειροκίνητα για σταθερή ισοτιμία.";
+$lang["currency_rates_format_info"] = "Ισοτιμία = πόσο από το νόμισμα ισούται με 1 %s.";
+$lang["currency_rate_not_available"] = "Αυτό το νόμισμα δεν υπάρχει στο API. Ορίστε χειροκίνητη ισοτιμία.";
+$lang["currency_rate_adjustment_help"] = "Προσθέστε ή αφαιρέστε ένα ποσοστό από την ισοτιμία API ώστε να ταιριάζει με την τοπική σας ισοτιμία, π.χ. 2 ή -1,5.";
+$lang["currency_rates_sync_failed"] = "Δεν ήταν δυνατή η λήψη των ισοτιμιών. Διατηρούνται οι τελευταίες ισοτιμίες.";
+$lang["currency_rates_outdated"] = "Οι ισοτιμίες είναι παλαιότερες από 3 ημέρες. Ελέγξτε ότι εκτελείται το Cron Job.";
+$lang["amount_in_currency"] = "Σύνολο σε %s";
+$lang["payment_rates"] = "Ισοτιμίες ημερομηνιών πληρωμής";
+$lang["payment_rates_progress"] = "%s / %s πληρωμές";
+$lang["payment_rates_info"] = "Κάθε πληρωμή σε άλλο νόμισμα μετατρέπεται με την ισοτιμία της ημερομηνίας πληρωμής της (+ την προσαρμογή του νομίσματός της). Το Cron Job λαμβάνει τις παλαιότερες ισοτιμίες σε μικρές παρτίδες. Τα απλήρωτα ποσά χρησιμοποιούν τη σημερινή ισοτιμία.";
+$lang["payment_rates_not_exact"] = "%s πληρωμές χρησιμοποιούν την πλησιέστερη γνωστή ισοτιμία, δεν βρέθηκε ισοτιμία για την ημερομηνία τους. Ορίστε συναλλαγματική ισοτιμία σε αυτές τις πληρωμές αν χρειάζεται.";
+$lang["no_total_multiple_currencies"] = "Χωρίς σύνολο: οι γραμμές έχουν διαφορετικά νομίσματα.";
+$lang["recent_invoices"] = "Πρόσφατα τιμολόγια";
+$lang["overdue_invoices"] = "Ληξιπρόθεσμα τιμολόγια";
+$lang["invoices_due_soon"] = "Τιμολόγια που λήγουν σύντομα";
+$lang["top_clients_by_due"] = "Κορυφαίοι πελάτες κατά οφειλή";
+$lang["payments_by_method"] = "Πληρωμές ανά μέθοδο";
+
+$lang["client_portal_layout"] = "Διάταξη πύλης πελάτη";
+$lang["client_portal_layout_help_message"] = "Επιλέξτε πώς κινούνται οι πελάτες σας στην πύλη. Ισχύει για κάθε επαφή πελάτη.";
+$lang["client_portal_left_menu_layout_description"] = "Η πλήρης διάταξη της εφαρμογής με μενού στην αριστερή πλευρά.";
+$lang["client_portal_top_menu_layout_description"] = "Μια καθαρή διάταξη σαν ιστότοπος, με επάνω γραμμή και πλέγμα γρήγορων συνδέσμων.";
+$lang["import_notes"] = "Εισαγωγή σημειώσεων";
+$lang["client_label_added"] = "Προστέθηκε ετικέτα σε πελάτη";
+$lang["lead_label_added"] = "Προστέθηκε ετικέτα σε υποψήφιο πελάτη";
+$lang["project_label_added"] = "Προστέθηκε ετικέτα σε έργο";
+$lang["task_label_added"] = "Προστέθηκε ετικέτα σε εργασία";
+$lang["added_labels"] = "Ετικέτα που προστέθηκε";
+
+$lang["attendance_clocked_in"] = "Καταγράφηκε προσέλευση";
+$lang["attendance_clocked_out"] = "Καταγράφηκε αποχώρηση";
+$lang["attendance_not_clocked_out"] = "Ακόμα σε βάρδια (ελέγχεται κάθε ώρα)";
+$lang["leave_application_created"] = "Δημιουργήθηκε αίτηση άδειας";
+$lang["leave_status_changed"] = "Άλλαξε η κατάσταση άδειας";
+$lang["worked_hours"] = "Ώρες εργασίας";
+$lang["hours_since_clock_in"] = "Ώρες από την προσέλευση";
+$lang["day_type"] = "Ημέρα";
+$lang["workday"] = "Εργάσιμη";
+$lang["weekend"] = "Σαββατοκύριακο";
+$lang["on_leave"] = "Σε άδεια";
+$lang["notice_days"] = "Ημέρες πριν από την έναρξη της άδειας";
+$lang["applied_by"] = "Αιτήθηκε από";
+$lang["over_balance"] = "Πάνω από το υπόλοιπο άδειας";
+$lang["next_to_weekend_or_holiday"] = "Δίπλα σε Σαββατοκύριακο ή αργία";
+$lang["approve_leave_if_pending"] = "Έγκριση της άδειας (αν εκκρεμεί)";
+$lang["reject_leave_if_pending"] = "Απόρριψη της άδειας (αν εκκρεμεί), αιτία";
+$lang["small_letter_condition_is_greater_than"] = "είναι μεγαλύτερο από";
+$lang["small_letter_condition_is_less_than"] = "είναι μικρότερο από";
+$lang["small_letter_condition_is_later_than"] = "είναι μεταγενέστερο από";
+$lang["small_letter_condition_is_earlier_than"] = "είναι προγενέστερο από";
+$lang["clock_in_time"] = "Ώρα προσέλευσης";
+$lang["clock_out_time"] = "Ώρα αποχώρησης";
+$lang["current_time"] = "Τρέχουσα ώρα";
+$lang["clock_out_at"] = "Αποχώρηση στις";
+$lang["automation_time_required"] = "Επιλέξτε ώρα για τις χρονικές συνθήκες.";
+$lang["automation_number_required"] = "Εισαγάγετε αριθμό για τις συνθήκες μεγαλύτερο από / μικρότερο από.";
+
+$lang["show_store_items_by_sub_category"] = "Εμφάνιση υποκατηγοριών ως ενοτήτων";
+$lang["store_filters"] = "Φίλτρα καταστήματος";
+$lang["show_category_filters"] = "Εμφάνιση φίλτρων κατηγοριών";
+$lang["store_filter_recent"] = "Πρόσφατες προσθήκες";
+$lang["store_filter_top_selling"] = "Δημοφιλέστερα";
+$lang["store_filter_best_rated"] = "Με την καλύτερη βαθμολογία";
+$lang["store_filter_on_sale"] = "Σε προσφορά";
+$lang["store_filter_days_placeholder"] = "Προστέθηκαν τις τελευταίες X ημέρες (κενό = όλα)";
+$lang["show_unavailable_store_items_to_staff"] = "Εμφάνιση στα μέλη ομάδας ειδών που δεν είναι διαθέσιμα στο κατάστημα";
+$lang["order_assigned"] = "Η παραγγελία ανατέθηκε";
+$lang["notification_order_assigned"] = "Ανέθεσε μια παραγγελία στον/στην %s";
+$lang["order_assignee"] = "Υπεύθυνος παραγγελίας";
+$lang["yes_assigned_orders_only"] = "Ναι, μόνο οι ανατεθειμένες παραγγελίες";
+$lang["calendar_show_more_link_when_day_is_full"] = "Εμφάνιση συνδέσμου \"+ περισσότερα\" όταν μια ημέρα είναι γεμάτη";
+$lang["calendar_show_more_link_when_day_is_full_help_message"] = "Στην προβολή μήνα εμφανίζονται μόνο τα συμβάντα που χωρούν σε μια ημέρα και τα υπόλοιπα κρύβονται πίσω από τον σύνδεσμο \"+ περισσότερα\". Όταν είναι απενεργοποιημένο, εμφανίζονται όλα τα συμβάντα της ημέρας.";
+
+$lang["columns_to_export"] = "Στήλες για εξαγωγή";
+$lang["exporting_rows"] = "Εξαγωγή %s από %s γραμμές...";
+$lang["select_at_least_one_column"] = "Επιλέξτε τουλάχιστον μία στήλη.";
+$lang["read_only_session_message"] = "Αυτή είναι μια συνεδρία μόνο για ανάγνωση. Οι αλλαγές δεν μπορούν να αποθηκευτούν.";
+$lang["maintenance_mode_message"] = "Ο ιστότοπος βρίσκεται υπό συντήρηση. Δοκιμάστε ξανά σε λίγα λεπτά.";
 
 return $lang;

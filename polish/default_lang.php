@@ -127,16 +127,16 @@ $lang["date_of_birth"] = "Data urodzenia";
 $lang["date_of_hire"] = "Data wypożyczenia";
 $lang["ssn"] = "SSN";
 $lang["salary"] = "Wynagrodzenie";
-$lang["salary_term"] = "Salary term";
-$lang["job_info"] = "Job Info";
-$lang["job_title"] = "Job Title";
+$lang["salary_term"] = "Okres wynagrodzenia";
+$lang["job_info"] = "Informacje o stanowisku";
+$lang["job_title"] = "Stanowisko";
 $lang["general_info"] = "Informacje ogólne";
 $lang["account_settings"] = "Ustawienia konta";
 $lang["list_view"] = "Widok listy";
 $lang["profile_image_changed"] = "Obraz profilu został zmieniony.";
 $lang["send_invitation"] = "Wyślij zaproszenie";
 $lang["invitation_sent"] = "Zaproszenie zostało wysłane.";
-$lang["reset_info_send"] = "E-mail wysłany! <br> Proszę sprawdzić swój adres e-mail, aby uzyskać instrukcje.";
+$lang["reset_info_send"] = "Jeśli istnieje konto z tym adresem e-mail, wyślemy instrukcje. Sprawdź swoją skrzynkę e-mail.";
 $lang["profile"] = "Profil";
 $lang["my_profile"] = "Mój profil";
 $lang["change_password"] = "Zmień hasło";
@@ -159,16 +159,16 @@ $lang["add_attendance"] = "Dodaj czas ręcznie";
 $lang["edit_attendance"] = "Edytuj kartę czasu";
 $lang["delete_attendance"] = "Usuń kartę czasu";
 $lang["attendance"] = "Karty czasowe";
-$lang["clock_in"] = "Zegar w";
-$lang["clock_out"] = "Clock Out";
-$lang["in_date"] = "In Date";
-$lang["out_date"] = "Out Date";
-$lang["in_time"] = "In Time";
-$lang["out_time"] = "Out Time";
-$lang["clock_started_at"] = "Clock started at";
-$lang["you_are_currently_clocked_out"] = "You are currently clocked out";
-$lang["members_clocked_in"] = "Members Clocked In";
-$lang["members_clocked_out"] = "Members Clocked Out";
+$lang["clock_in"] = "Odbij wejście";
+$lang["clock_out"] = "Odbij wyjście";
+$lang["in_date"] = "Data wejścia";
+$lang["out_date"] = "Data wyjścia";
+$lang["in_time"] = "Godzina wejścia";
+$lang["out_time"] = "Godzina wyjścia";
+$lang["clock_started_at"] = "Wejście odbite o";
+$lang["you_are_currently_clocked_out"] = "Obecnie jesteś poza pracą";
+$lang["members_clocked_in"] = "Członkowie obecni";
+$lang["members_clocked_out"] = "Członkowie, którzy wyszli";
 $lang["my_time_cards"] = "Moje karty czasu";
 $lang["timecard_statistics"] = "Statystyki kart czasu";
 $lang["total_hours_worked"] = "Razem przepracowane godziny";
@@ -178,13 +178,13 @@ $lang["total_project_hours"] = "Całkowite godziny projektu";
 $lang["add_leave_type"] = "Dodaj pozostaw typ";
 $lang["edit_leave_type"] = "Edytuj pozostaw typ";
 $lang["delete_leave_type"] = "Usuń pozostaw typ";
-$lang["leave_type"] = "Pozostaw typ";
-$lang["leave_types"] = "Pozostaw typy";
+$lang["leave_type"] = "Typ urlopu";
+$lang["leave_types"] = "Typy urlopów";
 
 /* leave */
 $lang["apply_leave"] = "Zastosuj pozostaw";
 $lang["assign_leave"] = "Przydziel urlop";
-$lang["leaves"] = "Pozostaw ";
+$lang["leaves"] = "Urlopy";
 $lang["pending_approval"] = "Oczekuje na zatwierdzenie";
 $lang["all_applications"] = "Wszystkie aplikacje";
 $lang["duration"] = "Czas trwania";
@@ -352,8 +352,8 @@ $lang["overview"] = "Przegląd";
 $lang["project_members"] = "Członkowie projektu";
 $lang["add_member"] = "Dodaj członka";
 $lang["delete_member"] = "Usuń członka";
-$lang["start_timer"] = "Start timer";
-$lang["stop_timer"] = "Stop timer";
+$lang["start_timer"] = "Uruchom licznik czasu";
+$lang["stop_timer"] = "Zatrzymaj licznik czasu";
 $lang["project_timeline"] = "Oś czasu projektu";
 $lang["open_projects"] = "Otwarte projekty";
 $lang["projects_completed"] = "Ukończono projekty";
@@ -394,10 +394,10 @@ $lang["history"] = "Historia";
 
 /* timesheet */
 $lang["timesheets"] = "Timesheets";
-$lang["log_time"] = "Log time";
+$lang["log_time"] = "Zarejestruj czas";
 $lang["edit_timelog"] = "Edytuj timelog";
 $lang["delete_timelog"] = "Usuń timelog";
-$lang["timesheet_statistics"] = "Timesheet Statistics";
+$lang["timesheet_statistics"] = "Statystyki czasu pracy";
 
 /* milestones */
 $lang["add_milestone"] = "Dodaj kamień milowy";
@@ -467,23 +467,23 @@ $lang["yesterday_at"] = "Wczoraj o";
 
 /* tickets */
 
-$lang["add_ticket"] = "Dodaj bilet";
-$lang["ticket"] = "Bilet";
-$lang["tickets"] = "Bilety";
-$lang["ticket_id"] = "Identyfikator biletu";
+$lang["add_ticket"] = "Dodaj zgłoszenie";
+$lang["ticket"] = "Zgłoszenie";
+$lang["tickets"] = "Zgłoszenia";
+$lang["ticket_id"] = "ID zgłoszenia";
 $lang["client_replied"] = "Klient odpowiedział";
 $lang["change_status"] = "Zmień status";
 $lang["last_activity"] = "Ostatnia aktywność";
-$lang["open_tickets"] = "Otwórz bilety";
-$lang["ticket_status"] = "Status biletu";
+$lang["open_tickets"] = "Otwarte zgłoszenia";
+$lang["ticket_status"] = "Status zgłoszenia";
 
 /* ticket types */
 
-$lang["add_ticket_type"] = "Dodaj typ biletu";
-$lang["ticket_type"] = "Typ biletu";
-$lang["ticket_types"] = "Typy biletów";
-$lang["edit_ticket_type"] = "Edytuj typ biletu";
-$lang["delete_ticket_type"] = "Usuń typ biletu";
+$lang["add_ticket_type"] = "Dodaj typ zgłoszenia";
+$lang["ticket_type"] = "Typ zgłoszenia";
+$lang["ticket_types"] = "Typy zgłoszeń";
+$lang["edit_ticket_type"] = "Edytuj typ zgłoszenia";
+$lang["delete_ticket_type"] = "Usuń typ zgłoszenia";
 
 /* payment methods */
 
@@ -500,8 +500,8 @@ $lang["edit_invoice"] = "Edytuj fakturę";
 $lang["delete_invoice"] = "Usuń fakturę";
 $lang["invoice"] = "Faktura";
 $lang["invoices"] = "Faktury";
-$lang["bill_date"] = "Bill date";
-$lang["due_date"] = "Due date";
+$lang["bill_date"] = "Data rachunku";
+$lang["due_date"] = "Termin";
 $lang["payment_date"] = "Data płatności";
 $lang["bill_to"] = "Bill do";
 $lang["invoice_value"] = "Wartość faktury";
@@ -509,9 +509,9 @@ $lang["payment_received"] = "Płatność otrzymana";
 $lang["invoice_payments"] = "Płatności";
 $lang["draft"] = "Wersja robocza";
 $lang["fully_paid"] = "W pełni opłacony";
-$lang["partially_paid"] = "Częściowo wypłacone";
+$lang["partially_paid"] = "Częściowo zapłacone";
 $lang["not_paid"] = "Niezapłacone";
-$lang["overdue"] = "Overdue";
+$lang["overdue"] = "Zaległe";
 $lang["invoice_items"] = "Element faktury";
 $lang["edit_invoice"] = "Edytuj fakturę";
 $lang["delete_invoice"] = "Usuń fakturę";
@@ -522,7 +522,7 @@ $lang["select_or_create_new_item"] = "Wybierz z listy lub Utwórz nowy element..
 $lang["quantity"] = "Ilość";
 $lang["rate"] = "Rate";
 $lang["total_of_all_pages"] = "Razem ze wszystkich stron";
-$lang["sub_total"] = "Sub Total";
+$lang["sub_total"] = "Suma częściowa";
 $lang["total"] = "Całkowity";
 $lang["last_email_sent"] = "Ostatnia wiadomość e-mail wysłana";
 $lang["item_library"] = "Biblioteka przedmiotów";
@@ -532,7 +532,7 @@ $lang["email_invoice_to_client"] = "Faktura e-mail do klienta";
 $lang["download_pdf"] = "Pobierz PDF";
 $lang["print"] = "Drukuj";
 $lang["actions"] = "Działania";
-$lang["balance_due"] = "Saldo Due";
+$lang["balance_due"] = "Saldo do zapłaty";
 $lang["paid"] = "Zapłacony";
 $lang["amount"] = "Kwota";
 $lang["invoice_payment_list"] = "Lista płatności faktur";
@@ -562,18 +562,18 @@ $lang["use_seetings_from"] = "Użyj ustawień z";
 $lang["permissions"] = "Uprawnienia";
 $lang["yes_all_members"] = "Tak, wszyscy członkowie";
 $lang["yes_specific_members_or_teams"] = "Tak, określeni członkowie lub zespoły";
-$lang["yes_specific_ticket_types"] = "Tak, konkretne typy biletów";
+$lang["yes_specific_ticket_types"] = "Tak, wybrane typy zgłoszeń";
 $lang["select_a_role"] = "Wybierz rolę";
 $lang["choose_members_and_or_teams"] = "Wybierz członków i / lub zespoły";
-$lang["choose_ticket_types"] = "Wybierz typy biletów";
-$lang["excluding_his_her_time_cards"] = "Excluding his/her own time cards";
-$lang["excluding_his_her_leaves"] = "Excluding his/her own leaves";
+$lang["choose_ticket_types"] = "Wybierz typy zgłoszeń";
+$lang["excluding_his_her_time_cards"] = "Z wyjątkiem własnych kart czasu pracy";
+$lang["excluding_his_her_leaves"] = "Z wyjątkiem własnych urlopów";
 $lang["can_manage_team_members_leave"] = "Może zarządzać listami członków zespołu?";
 $lang["can_manage_team_members_timecards"] = "Czy zarządzać kartami czasowymi członków zespołu?";
-$lang["can_access_invoices"] = "Can access invoices?";
-$lang["can_access_expenses"] = "Can access expenses?";
-$lang["can_access_clients_information"] = "Can access client's information?";
-$lang["can_access_tickets"] = "Can access tickets?";
+$lang["can_access_invoices"] = "Czy ma dostęp do faktur?";
+$lang["can_access_expenses"] = "Czy ma dostęp do wydatków?";
+$lang["can_access_clients_information"] = "Czy ma dostęp do informacji o klientach?";
+$lang["can_access_tickets"] = "Czy ma dostęp do zgłoszeń?";
 $lang["can_manage_announcements"] = "Może zarządzać ogłoszeniami?";
 
 /* timeline */
@@ -588,7 +588,7 @@ $lang["new_posts"] = "Nowe posty";
 /* taxes */
 
 $lang["add_tax"] = "Dodaj podatek";
-$lang["tax"] = "PODATEK";
+$lang["tax"] = "Podatek";
 $lang["taxes"] = "Podatki";
 $lang["edit_tax"] = "Edytuj podatek";
 $lang["delete_tax"] = "Usuń podatek";
@@ -615,10 +615,10 @@ $lang["rows_per_page"] = "Wiersze na stronę";
 $lang["price"] = "Cena";
 $lang["security_type"] = "Typ zabezpieczeń";
 
-$lang["client_can_view_tasks"] = "Klient może przeglądać zadania?";
-$lang["client_can_create_tasks"] = "Klient może tworzyć zadania?";
-$lang["client_can_edit_tasks"] = "Klient może edytować zadania?";
-$lang["client_can_comment_on_tasks"] = "Klient może komentować zadania?";
+$lang["client_can_view_tasks"] = "Klient może przeglądać zadania";
+$lang["client_can_create_tasks"] = "Klient może tworzyć zadania";
+$lang["client_can_edit_tasks"] = "Klient może edytować zadania";
+$lang["client_can_comment_on_tasks"] = "Klient może komentować zadania";
 
 $lang["set_project_permissions"] = "Ustaw uprawnienia projektu";
 $lang["can_create_projects"] = "Może tworzyć projekty";
@@ -671,24 +671,24 @@ $lang["project_customer_feedback_added"] = "Dodano informację zwrotną od klien
 $lang["project_customer_feedback_replied"] = "Odpowiedź klienta projektu odpowiedziała";
 $lang["client_signup"] = "Rejestracja klienta";
 $lang["invoice_online_payment_received"] = "Zafakturowana płatność online otrzymano";
-$lang["leave_application_submitted"] = "Leave application submitted";
+$lang["leave_application_submitted"] = "Złożono wniosek urlopowy";
 $lang["leave_approved"] = "Zostaw zatwierdzony";
-$lang["leave_assigned"] = "Pozostaw przypisany";
+$lang["leave_assigned"] = "Urlop przypisany";
 $lang["leave_rejected"] = "Zostaw odrzucony";
 $lang["leave_canceled"] = "Zostaw anulowane";
-$lang["ticket_created"] = "Utworzony bilet";
-$lang["ticket_commented"] = "Bilet został skomentowany";
-$lang["ticket_closed"] = "Bilet zamknięty";
-$lang["ticket_reopened"] = "Ponownie otwarty bilet";
-$lang["leave"] = "Pozostaw";
+$lang["ticket_created"] = "Utworzono zgłoszenie";
+$lang["ticket_commented"] = "Odpowiedziano na zgłoszenie";
+$lang["ticket_closed"] = "Zgłoszenie zamknięte";
+$lang["ticket_reopened"] = "Zgłoszenie ponownie otwarte";
+$lang["leave"] = "Urlop";
 
 $lang["client_primary_contact"] = "Główny kontakt klienta Podstawowa";
 $lang["client_all_contacts"] = "Wszystkie kontakty klienta";
-$lang["task_assignee"] = "Cesjonariusz zadania";
+$lang["task_assignee"] = "Osoba przypisana do zadania";
 $lang["task_collaborators"] = "Współpracownicy zadania";
 $lang["comment_creator"] = "Kreator komentarzy";
-$lang["leave_applicant"] = "Pozostaw kandydata";
-$lang["ticket_creator"] = "Twórca biletów";
+$lang["leave_applicant"] = "Wnioskujący o urlop";
+$lang["ticket_creator"] = "Autor zgłoszenia";
 
 $lang["no_new_notifications"] = "Nie znaleziono powiadomienia.";
 
@@ -710,29 +710,29 @@ $lang["notification_project_file_added"] = "Dodano plik w projekcie.";
 $lang["notification_project_file_deleted"] = "Usunięto plik z projektu.";
 $lang["notification_project_file_commented"] = "Skomentowano plik.";
 $lang["notification_project_comment_added"] = "Skomentował projekt.";
-$lang["notification_project_comment_replied"] = "Replied on a project comment.";
+$lang["notification_project_comment_replied"] = "Odpowiedział(a) na komentarz w projekcie.";
 $lang["notification_project_customer_feedback_added"] = "Skomentowano projekt.";
 $lang["notification_project_customer_feedback_replied"] = "Odpowiedział na komentarz.";
 $lang["notification_client_signup"] = "Zarejestrowano jako nowy klient."; //Mr. X signed up as a new client.;
 $lang["notification_invoice_online_payment_received"] = "Przesłano płatność online.";
-$lang["notification_leave_application_submitted"] = "Submitted a leave application.";
+$lang["notification_leave_application_submitted"] = "Złożył(a) wniosek urlopowy.";
 $lang["notification_leave_approved"] = "Zatwierdź pozostawienie %s."; //Approved a leave of Mr. X;
 $lang["notification_leave_assigned"] = "Przypisano urlop do %s."; //Assigned a leave to Mr. X;
 $lang["notification_leave_rejected"] = "Odrzucono urlop %s."; //Approve a leave of Mr. X;
 $lang["notification_leave_canceled"] = "Anulowano podanie o urlop.";
-$lang["notification_ticket_created"] = "Utworzono nowy bilet.";
-$lang["notification_ticket_commented"] = "Skomentowano bilet.";
-$lang["notification_ticket_closed"] = "Zamknął bilet.";
-$lang["notification_ticket_reopened"] = "Ponownie otwarty bilet.";
+$lang["notification_ticket_created"] = "Utworzył(a) nowe zgłoszenie.";
+$lang["notification_ticket_commented"] = "Odpowiedział(a) na zgłoszenie.";
+$lang["notification_ticket_closed"] = "Zamknął(a) zgłoszenie.";
+$lang["notification_ticket_reopened"] = "Ponownie otworzył(a) zgłoszenie.";
 
 $lang["general_notification"] = "Ogólne powiadomienie";
 
 $lang["disable_online_payment"] = "Wyłącz płatność online";
 $lang["disable_online_payment_description"] = "Ukryj opcje płatności online na fakturze dla tego klienta.";
 
-$lang["client_can_view_project_files"] = "Klient może wyświetlać pliki projektu?";
-$lang["client_can_add_project_files"] = "Klient może dodawać pliki projektu?";
-$lang["client_can_comment_on_files"] = "Klient może komentować pliki?";
+$lang["client_can_view_project_files"] = "Klient może wyświetlać pliki projektu";
+$lang["client_can_add_project_files"] = "Klient może dodawać pliki projektu";
+$lang["client_can_comment_on_files"] = "Klient może komentować pliki";
 $lang["mark_invoice_as_not_paid"] = "Oznacz jako nieopłacone"; //Change invoice status to Not Paid;
 
 $lang["set_team_members_permission"] = "Ustaw persmissions członków zespołu";
@@ -753,10 +753,10 @@ $lang["task_point_help_text"] = "Punkt zadania uznawany za wartość zadania. Mo
 $lang["mark_as_open"] = "Oznacz jako otwarte";
 $lang["mark_as_closed"] = "Oznacz jako zamknięty";
 
-$lang["ticket_assignee"] = "Cesjonariusz biletu";
+$lang["ticket_assignee"] = "Osoba przypisana do zgłoszenia";
 
 $lang["estimate"] = "Oszacowanie";
-$lang["estimates"] = "Szacunki";
+$lang["estimates"] = "Oszacowania";
 $lang["estimate_request"] = "Wniosek o oszacowanie";
 $lang["estimate_requests"] = "Szacowanie żądań";
 $lang["estimate_list"] = "Lista szacunków";
@@ -780,7 +780,7 @@ $lang["field_type_select"] = "Wybierz";
 $lang["field_type_multi_select"] = "Wybór wielu";
 
 $lang["request_an_estimate"] = "Poproś o oszacowanie";
-$lang["estimate_submission_message"] = "Your request has been submitted successfully!";
+$lang["estimate_submission_message"] = "Twoja prośba została wysłana!";
 
 $lang["hold"] = "Przytrzymaj";
 $lang["processing"] = "Przetwarzanie ";
@@ -888,7 +888,7 @@ $lang["gantt"] = "Gantt";
 $lang["not_specified"] = "Nie określono";
 $lang["group_by"] = "Grupuj według";
 $lang["create_invoice"] = "Utwórz fakturę";
-$lang["include_all_items_of_this_estimate"] = "Uwzględnij wszystkie czasy tego oszacowania";
+$lang["include_all_items_of_this_estimate"] = "Uwzględnij wszystkie pozycje tego oszacowania";
 $lang["edit_payment"] = "Edytuj płatność";
 $lang["disable_client_login"] = "Wyłącz logowanie klienta";
 $lang["disable_client_signup"] = "Wyłącz rejestrację klienta";
@@ -931,11 +931,11 @@ $lang["notification_invoice_payment_confirmation"] = "Otrzymana płatność";
 
 /* Version 1.7 */
 
-$lang["client_can_create_projects"] = "Klient może tworzyć projekty?";
-$lang["client_can_view_timesheet"] = "Client can view timesheet?";
-$lang["client_can_view_gantt"] = "Klient może zobaczyć Gantta?";
-$lang["client_can_view_overview"] = "Klient może wyświetlić przegląd projektu?";
-$lang["client_can_view_milestones"] = "Klient może wyświetlić kamienie milowe?";
+$lang["client_can_create_projects"] = "Klient może tworzyć projekty";
+$lang["client_can_view_timesheet"] = "Client can view timesheet";
+$lang["client_can_view_gantt"] = "Klient może zobaczyć Gantta";
+$lang["client_can_view_overview"] = "Klient może wyświetlić przegląd projektu";
+$lang["client_can_view_milestones"] = "Klient może wyświetlić kamienie milowe";
 
 $lang["items"] = "Elementy";
 $lang["edit_item"] = "Edytuj element";
@@ -1000,8 +1000,8 @@ $lang["can_update_team_members_general_info_and_social_links"] = "Może aktualiz
 $lang["can_manage_team_members_project_timesheet"] = "Czy może zarządzać arkuszem czasu dla członków zespołu?";
 
 $lang["cron_job"] = "Cron Job";
-$lang["cron_job_link"] = "Cron Job link";
-$lang["last_cron_job_run"] = "Last Cron Job run";
+$lang["cron_job_link"] = "Link do zadania Cron";
+$lang["last_cron_job_run"] = "Ostatnie uruchomienie zadania Cron";
 $lang["created_from"] = "Utworzono z"; //Ex. Created from Invoice#1
 $lang["recommended_execution_interval"] = "Zalecany interwał wykonywania";
 
@@ -1019,10 +1019,10 @@ $lang["re_captcha_error-invalid-input-response"] = "Parametr odpowiedzi jest nie
 $lang["re_captcha_error-bad-request"] = "Żądanie jest nieprawidłowe lub źle sformułowane.";
 $lang["re_captcha_expired"] = "Wartość reCAPTCHA wygasła. Załaduj ponownie stronę.";
 
-$lang["yes_all_tickets"] = "Tak, wszystkie bilety";
+$lang["yes_all_tickets"] = "Tak, wszystkie zgłoszenia";
 
 $lang["can_manage_all_projects"] = "Może zarządzać wszystkimi projektami";
-$lang["show_most_recent_ticket_comments_at_the_top"] = "Pokaż najnowsze komentarze do biletów u góry";
+$lang["show_most_recent_ticket_comments_at_the_top"] = "Pokaż najnowsze komentarze do zgłoszeń u góry";
 
 $lang["new_event_added_in_calendar"] = "Nowe wydarzenie dodano kalendarz";
 $lang["notification_new_event_added_in_calendar"] = "Dodano nowe wydarzenie.";
@@ -1037,7 +1037,7 @@ $lang["add_client_group"] = "Dodaj grupę klientów";
 $lang["edit_client_group"] = "Edytuj grupę klientów";
 $lang["delete_client_group"] = "Usuń grupę klientów";
 
-$lang["ticket_prefix"] = "Prefiks biletu";
+$lang["ticket_prefix"] = "Prefiks zgłoszenia";
 $lang["add_a_task"] = "Dodaj zadanie...";
 
 $lang["add_task_status"] = "Dodaj stan zadania";
@@ -1086,11 +1086,11 @@ $lang["notification_invoice_due_reminder_before_due_date"] = "Przypomnienie: nal
 $lang["notification_invoice_overdue_reminder"] = "Przypomnienie: Zaległa faktura";
 $lang["notification_recurring_invoice_creation_reminder"] = "Wkrótce zostanie wygenerowana faktura.";
 
-$lang["can_delete_leave_application"] = "Can delete leave application?";
-$lang["no_of_decimals"] = "No. of decimals";
+$lang["can_delete_leave_application"] = "Czy może usuwać wnioski urlopowe?";
+$lang["no_of_decimals"] = "Liczba miejsc po przecinku";
 
 $lang["checklist"] = "Lista kontrolna";
-$lang["delete_checklist_item"] = "suń element listy kontrolnej";
+$lang["delete_checklist_item"] = "Usuń element listy kontrolnej";
 
 $lang["save_and_show"] = "Zapisz i pokaż";
 $lang["total_leave_yearly"] = "Całkowity urlop (roczny)";
@@ -1141,7 +1141,7 @@ $lang["edit_widget"] = "Edytuj widżet";
 $lang["delete_widget"] = "Usuń widżet";
 
 $lang["content"] = "Zawartość";
-$lang["clock_in_out"] = "Clock in-out";
+$lang["clock_in_out"] = "Wejście / wyjście";
 $lang["custom_widget_details"] = "Szczegóły niestandardowego widżetu";
 
 $lang["total_projects"] = "Razem projekty";
@@ -1158,8 +1158,8 @@ $lang["open_projects_list"] = "Otwórz listę projektów";
 $lang["starred_projects"] = "Projekty oznaczone gwiazdką";
 $lang["completed_projects"] = "Projekty ukończone";
 
-$lang["new_tickets"] = "Nowe bilety";
-$lang["closed_tickets"] = "Bilety zamknięte";
+$lang["new_tickets"] = "Nowe zgłoszenia";
+$lang["closed_tickets"] = "Zamknięte zgłoszenia";
 
 $lang["clocked_in_team_members"] = "Taktowany w członkach zespołu";
 $lang["clocked_out_team_members"] = "Wyrejestrowany członków zespołu";
@@ -1191,7 +1191,7 @@ $lang["create_project"] = "Utwórz projekt";
 
 $lang["imap_settings"] = "Ustawienia IMAP";
 $lang["enable_email_piping"] = "Włącz orurowanie Email";
-$lang["imap_host"] = "IMAP Host";
+$lang["imap_host"] = "Host IMAP";
 $lang["imap_port"] = "Port";
 $lang["imap_ssl_enabled"] = "SSL włączony";
 $lang["please_upgrade_your_php_version"] = "Proszę zaktualizować swoją wersję PHP dla tej operacji.";
@@ -1280,11 +1280,11 @@ $lang["all_timesheets_statistics"] = "Wszystkie statystyki ewidencji czasu pracy
 
 $lang["no_field_has_selected"] = "Żadne pole nie zostało wybrane!";
 
-$lang["imap_help_message_1"] = "Możesz ustawić adres e-mail, aby automatycznie tworzyć bilety, gdy otrzymasz e-maile na ten adres.";
-$lang["imap_help_message_2"] = "Należy pamiętać, że system utworzy zgłoszenia na podstawie nieprzeczytanych wiadomości e-mail. Po utworzeniu zgłoszenia wiadomości e-mail zostaną oznaczone jako przeczytane. Aby uzyskać odpowiedzi w tych samych zgłoszeniach, system sprawdzi identyfikator zgłoszenia w temacie wiadomości e-mail. Jeśli w temacie nie ma identyfikatora biletu, zostanie to uznane za nowy bilet. Możesz ustawić temat wiadomości e-mail z";
+$lang["imap_help_message_1"] = "Możesz ustawić adres e-mail, aby automatycznie tworzyć zgłoszenia, gdy otrzymasz e-maile na ten adres.";
+$lang["imap_help_message_2"] = "Należy pamiętać, że system utworzy zgłoszenia na podstawie nieprzeczytanych wiadomości e-mail. Po utworzeniu zgłoszenia wiadomości e-mail zostaną oznaczone jako przeczytane. Aby uzyskać odpowiedzi w tych samych zgłoszeniach, system sprawdzi identyfikator zgłoszenia w temacie wiadomości e-mail. Jeśli w temacie nie ma identyfikatora zgłoszenia, zostanie to uznane za nowe zgłoszenie. Możesz ustawić temat wiadomości e-mail z";
 $lang["imap_error_credentials_message"] = "Błąd! Nie można połączyć się z imap przy użyciu poświadczeń.";
 
-$lang["client_message_own_contacts"] = "Klient może wysyłać/odbierać wiadomości do/z własnych kontaktów?";
+$lang["client_message_own_contacts"] = "Klient może wysyłać/odbierać wiadomości do/z własnych kontaktów";
 
 $lang["print_invoice"] = "Wydrukować fakturę";
 
@@ -1298,13 +1298,13 @@ $lang["cancelled_by"] = "Anulowane przez";
 $lang["test_push_notification"] = "Przetestuj powiadomienia push";
 $lang["notification_test_push_notification"] = "To powiadomienie push demo";
 $lang["push_notification_error_message"] = "Błąd! Nie można połączyć się z Pusherem przy użyciu poświadczeń.";
-$lang["clone_estimate"] = "Clone Estimate";
+$lang["clone_estimate"] = "Klonuj oszacowanie";
 
 $lang["import_clients"] = "Importuj klientów";
 $lang["download_sample_file"] = "Pobierz przykładowy plik";
 
 $lang["estimate_settings"] = "Estimate Ustawienia";
-$lang["estimate_logo"] = "Estimate Logo";
+$lang["estimate_logo"] = "Logo oszacowania";
 $lang["estimate_color"] = "Estimate kolor";
 $lang["initial_number_of_the_estimate"] = "Początkowy numer szacunku";
 $lang["the_estimates_id_must_be_larger_then_last_estimate_id"] = "Identyfikator szacunków musi być większy niż identyfikator ostatniego oszacowania.";
@@ -1363,8 +1363,8 @@ $lang["import_client_error_company_name_field_required"] = "Pole nazwy firmy jes
 $lang["import_client_error_contact_name"] = "Aby dodać kontakt z klientem, wymagane jest imię i nazwisko kontaktu.";
 $lang["import_client_error_contact_email"] = "Kontaktowy adres e-mail jest wymagany i powinien być unikalny, aby można było dodać kontakt klienta.";
 $lang["error"] = "Błąd";
-$lang["contact_first_name"] = "Contact first name";
-$lang["contact_last_name"] = "Contact last name";
+$lang["contact_first_name"] = "Imię kontaktu";
+$lang["contact_last_name"] = "Nazwisko kontaktu";
 $lang["contact_email"] = "Kontaktowy adres e-mail";
 
 $lang["clone_invoice"] = "Sklonuj fakturę";
@@ -1387,14 +1387,14 @@ $lang["the_invoices_id_must_be_larger_then_last_invoice_id"] = "Identyfikator fa
 $lang["client_dashboard_help_message"] = "Będzie to domyślny pulpit nawigacyjny dla wszystkich klientów. Należy pamiętać, że informacje, które widzisz tutaj w widżetach, nie są faktycznymi informacjami o klientach.";
 
 $lang["send_to_lead"] = "Wyślij na prowadzenie";
-$lang["lead"] = "Prowadzić";
-$lang["leads"] = "Prowadzi";
+$lang["lead"] = "Potencjalny klient";
+$lang["leads"] = "Potencjalni klienci";
 $lang["add_lead"] = "Dodaj lead";
 $lang["edit_lead"] = "Edytuj lead";
 $lang["delete_lead"] = "Usuń potencjalnego klienta";
 $lang["lead_details"] = "Szczegóły ołowiu";
 $lang["can_access_leads_information"] = "Czy można uzyskać dostęp do informacji o potencjalnych klientach?";
-$lang["lead_info"] = "Lead info";
+$lang["lead_info"] = "Informacje o potencjalnym kliencie";
 
 $lang["send_task_reminder_on_the_day_of_deadline"] = "Wysyłanie przypomnienia o zadaniu w dniu ostatecznego terminu";
 $lang["send_task_deadline_pre_reminder"] = "Wyślij przypomnienie o dacie ukończenia zadania";
@@ -1491,9 +1491,9 @@ $lang["account"] = "Konto";
 $lang["common"] = "Wspólny";
 
 $lang["tax_deducted_at_source"] = "TDS";
-$lang["auto_close_ticket_after"] = "Automatyczne zamknięcie biletu po"; //after x days
+$lang["auto_close_ticket_after"] = "Automatycznie zamknij zgłoszenie po"; //after x days
 $lang["disable_user_invitation_option_by_clients"] = "Wyłącz opcję zapraszania użytkowników przez klientów";
-$lang["create_tickets_only_by_registered_emails"] = "Twórz bilety tylko za pomocą zarejestrowanych e-maili";
+$lang["create_tickets_only_by_registered_emails"] = "Twórz zgłoszenia tylko z zarejestrowanych adresów e-mail";
 $lang["icon"] = "Ikona";
 $lang["help_articles"] = "Artykuły pomocy";
 $lang["help_categories"] = "Kategorie pomocy";
@@ -1533,9 +1533,9 @@ $lang["client_can_pay_invoice_without_login_help_message"] = "Dodaj PUBLIC_PAY_I
 $lang["link_to_existing_client"] = "Link do istniejącego klienta";
 $lang["link_to_new_client"] = "Link do nowego klienta";
 
-$lang["client_can_view_files"] = "Klient może przeglądać pliki?";
-$lang["client_can_add_files"] = "Klient może dodawać pliki?";
-$lang["client_can_edit_projects"] = "Klient może edytować projekty?";
+$lang["client_can_view_files"] = "Klient może przeglądać pliki";
+$lang["client_can_add_files"] = "Klient może dodawać pliki";
+$lang["client_can_edit_projects"] = "Klient może edytować projekty";
 
 $lang["view_pdf"] = "Wyświetl PDF";
 
@@ -1602,8 +1602,8 @@ $lang["project_tab_order_help_message"] = "Należy pamiętać, że te karty będ
 $lang["project_tab_order_help_message_of_client"] = "Należy pamiętać, że te karty będą wyświetlane zgodnie z uprawnieniami kontaktu klienta.";
 $lang["client_projects"] = "Projektów";
 
-$lang["ticket_assigned"] = "bilet przypisany";
-$lang["notification_ticket_assigned"] = "Przypisał bilet do %s";
+$lang["ticket_assigned"] = "Zgłoszenie przypisane";
+$lang["notification_ticket_assigned"] = "Przypisał(a) zgłoszenie do %s";
 
 $lang["disable_access_favorite_project_option_for_clients"] = "Wyłącz dostęp do opcji ulubionych projektów dla klientów";
 $lang["disable_editing_left_menu_by_clients"] = "Wyłącz edytowanie lewego menu przez klientów";
@@ -1629,7 +1629,7 @@ $lang["client_can_delete_own_files_in_project"] = "Klient może usuwać własne 
 
 $lang["enable_slack"] = "Umożliwiać slack";
 $lang["get_the_webhook_url_of_your_app_from_here"] = "Uzyskaj adres URL webhooka swojej aplikacji stąd:";
-$lang["slack_webhook_url"] = "Webhook URL";
+$lang["slack_webhook_url"] = "Adres URL webhooka";
 $lang["send_a_test_message"] = "Wyślij wiadomość testową";
 $lang["notification_test_slack_notification"] = "To jest wiadomość demonstracyjna.";
 $lang["slack_notification_error_message"] = "Błąd! Nie można połączyć się ze Slackiem przy użyciu poświadczeń.";
@@ -1668,9 +1668,9 @@ $lang["weekends"] = "Weekendy";
 $lang["invited_client_contact_signed_up"] = "Zaproszony kontakt klienta został zarejestrowany";
 $lang["notification_invited_client_contact_signed_up"] = "Zaproszony kontakt klienta został zarejestrowany.";
 
-$lang["ticket_templates"] = "Szablony biletów";
-$lang["ticket_template"] = "Szablon biletu";
-$lang["tickets_list"] = "Lista biletów";
+$lang["ticket_templates"] = "Szablony zgłoszeń";
+$lang["ticket_template"] = "Szablon zgłoszenia";
+$lang["tickets_list"] = "Lista zgłoszeń";
 $lang["add_template"] = "Dodaj szablon";
 $lang["edit_template"] = "Edytuj szablon";
 $lang["insert_template"] = "Wstaw szablon";
@@ -1733,8 +1733,8 @@ $lang["no_items_text"] = "Nie masz żadnych produktów w koszyku!";
 $lang["process_order"] = "Przetwarzaj zamówienie";
 $lang["place_order"] = "Złożyć zamówienie";
 $lang["edit_item"] = "Edytuj element";
-$lang["store"] = "Przechować";
-$lang["client_can_access_store"] = "Klient ma dostęp do sklepu?";
+$lang["store"] = "Sklep";
+$lang["client_can_access_store"] = "Klient ma dostęp do sklepu";
 $lang["added_to_cart"] = "Dodano do koszyka";
 $lang["can_access_orders"] = "Mogą uzyskać dostęp do zleceń?";
 
@@ -1756,7 +1756,7 @@ $lang["sales"] = "Sprzedaży";
 $lang["order_date"] = "Data zamówienia";
 $lang["edit_order"] = "Edytować zamówienie";
 $lang["delete_order"] = "Usuń zamówienie";
-$lang["show_in_order"] = "Pokaż w kolejności";
+$lang["show_in_order"] = "Pokaż w zamówieniu";
 $lang["order_preview"] = "Zamów podgląd";
 $lang["order_from"] = "Zamów od";
 $lang["add_order"] = "Dodaj zamówienie";
@@ -1766,7 +1766,7 @@ $lang["process_order_info_message"] = "Masz zamiar utworzyć zamówienie. Sprawd
 $lang["order_creator_contact"] = "Kontakt z twórcą zamówienia";
 
 $lang["create_estimate"] = "Utwórz oszacowanie";
-$lang["include_all_items_of_this_order"] = "Zawierać wszystkie elementy tej kolejności";
+$lang["include_all_items_of_this_order"] = "Uwzględnij wszystkie pozycje tego zamówienia";
 
 $lang["new_order_received"] = "Otrzymano nowe zamówienie";
 $lang["notification_new_order_received"] = "Otrzymano nowe zamówienie.";
@@ -1800,7 +1800,7 @@ $lang["has_any_hold_projects"] = "Ma jakieś wstrzymane projekty";
 $lang["has_unpaid_invoices"] = "Ma niezapłacone faktury";
 $lang["has_overdue_invoices"] = "Ma zaległe faktury";
 $lang["has_partially_paid_invoices"] = "Częściowo opłacił faktury";
-$lang["assignee"] = "Cesjonariusza";
+$lang["assignee"] = "Osoba przypisana";
 
 $lang["upload_and_crop"] = "Prześlij i upraw";
 
@@ -1808,20 +1808,20 @@ $lang["active_members_on_projects"] = "Aktywni członkowie w projektach";
 
 /* Version 2.6.1 */
 
-$lang["open_tickets_list"] = "Otwórz listę biletów";
+$lang["open_tickets_list"] = "Lista otwartych zgłoszeń";
 
 $lang["login_attempt_failed"] = "Próba logowania nie powiodła się";
 $lang["profile_image_error_message"] = "Obraz powinien być 200x200px.";
 
 $lang["re_captcha_info_text"] = "Przed wylogowaniem otwórz nową przeglądarkę i upewnij się, że reCaptcha działa.";
-$lang["yes_assigned_tickets_only"] = "Tak, tylko przypisane bilety";
+$lang["yes_assigned_tickets_only"] = "Tak, tylko przypisane zgłoszenia";
 $lang["no_such_custom_field_found"] = "Nie znaleziono takiego pola niestandardowego.";
 $lang["open_in_google_calendar"] = "Otwórz w kalendarzu Google";
 
-$lang["enable_embedded_form_to_get_tickets"] = "Włącz formę osadzoną dostać bilety";
+$lang["enable_embedded_form_to_get_tickets"] = "Włącz osadzony formularz do przyjmowania zgłoszeń";
 $lang["submit_your_request"] = "Prześlij swoją prośbę";
 $lang["submit"] = "Zatwierdź";
-$lang["ticket_submission_message"] = "Twój bilet został przesłany pomyślnie!";
+$lang["ticket_submission_message"] = "Twoja wiadomość została wysłana!";
 $lang["your_email"] = "Twój email";
 $lang["your_name"] = "Twoje imię";
 
@@ -1831,7 +1831,7 @@ $lang["delete_items_category"] = "Usuń kategorię przedmiotów";
 
 $lang["create_recurring_tasks_before"] = "Tworzenie zadań cyklicznych przed";
 $lang["create_new_order"] = "Opprett ny ordre";
-$lang["find_more_items"] = "Finn flere elementer";
+$lang["find_more_items"] = "Znajdź więcej pozycji";
 
 /* Version 2.8 */
 
@@ -1840,7 +1840,7 @@ $lang["reports"] = "Raporty";
 $lang["yes_all_estimates"] = "Tak, wszystkie szacunki";
 $lang["yes_only_own_estimates"] = "Tak, tylko własne szacunki";
 
-$lang["proposal"] = "propozycji";
+$lang["proposal"] = "Propozycja";
 $lang["proposals"] = "Propozycje";
 $lang["can_access_proposals"] = "Czy można uzyskać dostęp do propozycji?";
 $lang["show_in_proposal"] = "Pokaż w propozycji";
@@ -1859,7 +1859,7 @@ $lang["send_proposal_bcc_to"] = "Wysyłając propozycję do klienta, wyślij BCC
 $lang["initial_number_of_the_proposal"] = "Początkowy numer propozycji";
 $lang["the_proposals_id_must_be_larger_then_last_proposal_id"] = "Identyfikator propozycji musi być większy niż ostatni ID.";
 $lang["proposal_sent"] = "Propozycja wysłana";
-$lang["notification_proposal_sent"] = "Wyślij propozycję";
+$lang["notification_proposal_sent"] = "Wysłano propozycję";
 $lang["proposal_accepted"] = "Propozycja zaakceptowana";
 $lang["notification_proposal_accepted"] = "Zaakceptowano propozycję";
 $lang["proposal_rejected"] = "Propozycja odrzucona";
@@ -1974,13 +1974,13 @@ $lang["save_and_continue"] = "Zapisz i kontynuuj";
 $lang["add_new_project_member"] = "Dodaj nowego członka projektu";
 
 $lang["field_type_time"] = "Czas";
-$lang["client_can_assign_tasks"] = "Klient może przydzielać zadania?";
+$lang["client_can_assign_tasks"] = "Klient może przydzielać zadania";
 $lang["can_create_lead_from_public_form"] = "Może tworzyć lead z publicznego formularza";
 $lang["lead_html_form_code"] = "Kod formularza HTML do tworzenia leadów";
 
 $lang["enable_comments_on_estimates"] = "Włącz komentarze do szacunków";
 $lang["show_most_recent_estimate_comments_at_the_top"] = "Pokaż najnowsze komentarze szacunków u góry";
-$lang["estimate_commented"] = "Szacunek skomentowany";
+$lang["estimate_commented"] = "Oszacowanie skomentowane";
 $lang["estimate_creator"] = "Twórca oszacowania";
 $lang["notification_estimate_commented"] = "Skomentował oszacowanie.";
 
@@ -2008,8 +2008,8 @@ $lang["clients_has_accepted_estimates"] = "Klienci zaakceptowali szacunki";
 $lang["clients_has_new_estimate_requests"] = "Klienci mają nowe prośby o oszacowanie";
 $lang["clients_has_estimate_requests_in_progress"] = "Klienci mają prośby o szacowanie w toku";
 
-$lang["has_open_tickets"] = "Ma otwarte bilety";
-$lang["clients_has_open_tickets"] = "Klienci mają otwarte bilety";
+$lang["has_open_tickets"] = "Ma otwarte zgłoszenia";
+$lang["clients_has_open_tickets"] = "Klienci z otwartymi zgłoszeniami";
 
 $lang["has_new_orders"] = "Ma nowe zamówienia";
 $lang["clients_has_new_orders"] = "Klienci mają nowe zamówienia";
@@ -2067,7 +2067,7 @@ $lang["use_template_from"] = "Użyj szablonu z";
 $lang["print_contract"] = "Kontrakt wydruku";
 $lang["contract_template_inserting_instruction"] = "Utracisz wszystkie niezapisane zmiany przez wstawienie szablonu.";
 
-$lang["ticket_info"] = "Informacje o biletach";
+$lang["ticket_info"] = "Informacje o zgłoszeniu";
 
 $lang["recurring_tasks"] = "Zadania cykliczne";
 $lang["add_multiple_contacts"] = "Dodaj wiele kontaktów";
@@ -2198,7 +2198,7 @@ $lang["minutes"] = "Minuty";
 $lang["reminder_sound_volume"] = "Głośność dźwięku przypomnienia";
 $lang["reminder_details"] = "Szczegóły przypomnienia";
 $lang["mark_as_done"] = "Oznacz jako zrobione";
-$lang["client_can_create_reminders"] = "Klient może tworzyć przypomnienia?";
+$lang["client_can_create_reminders"] = "Klient może tworzyć przypomnienia";
 
 $lang["php_file_format_is_not_allowed"] = "Format pliku PHP jest niedozwolony!";
 
@@ -2261,7 +2261,7 @@ $lang["invoice_overview"] = "Przegląd faktur";
 
 $lang["next_reminder"] = "Następne przypomnienie";
 
-$lang["new_tickets_in_last_30_days"] = "Nowe bilety w ciągu ostatnich 30 dni";
+$lang["new_tickets_in_last_30_days"] = "Nowe zgłoszenia w ciągu ostatnich 30 dni";
 
 $lang["individual"] = "osoba";
 
@@ -2334,7 +2334,7 @@ $lang["invoice_number"] = "Numer faktury";
 $lang["estimate_number"] = "Oszacowana liczba";
 $lang["order_number"] = "Numer zamówienia";
 
-$lang["client_can_access_notes"] = "Klient ma dostęp do notatek?";
+$lang["client_can_access_notes"] = "Klient ma dostęp do notatek";
 
 $lang["my_tasks_overview"] = "Przegląd moich zadań";
 
@@ -2494,7 +2494,7 @@ $lang["team_members_summary"] = "Podsumowanie członków zespołu";
 $lang["created_date_wise"] = "Data utworzenia";
 $lang["conversion_date_wise"] = "Pod względem daty konwersji";
 
-$lang["ticket_statistics"] = "Statystyki biletów";
+$lang["ticket_statistics"] = "Statystyki zgłoszeń";
 
 $lang["can_activate_deactivate_team_members"] = "Czy można aktywować dezaktywować członków zespołu?";
 $lang["can_delete_team_members"] = "Czy można usuwać członków zespołu?";
@@ -2711,10 +2711,10 @@ $lang["email_subject"] = "Temat e-maila";
 $lang["email_content"] = "Treść e-maila";
 
 $lang["imap_email_received"] = "Otrzymano e-mail IMAP";
-$lang["new_ticket_created_by_imap_email"] = "Nowy bilet utworzony za pomocą e-maila IMAP";
+$lang["new_ticket_created_by_imap_email"] = "Nowe zgłoszenie z e-maila (email piping)";
 
 $lang["conditions"] = "Warunki";
-$lang["block_ticket_creation"] = "Zablokuj tworzenie biletu";
+$lang["block_ticket_creation"] = "Zablokuj tworzenie zgłoszeń";
 $lang["if"] = "Jeśli";
 
 $lang["small_letter_field"] = "pole ______";
@@ -2736,7 +2736,7 @@ $lang["select_placeholder"] = "Wybierz...";
 $lang["select_placeholder_type_and_press_enter"] = "Wpisz i naciśnij Enter";
 
 $lang["do_something"] = "Zrób coś...";
-$lang["do_not_create_ticket"] = "Nie twórz biletu";
+$lang["do_not_create_ticket"] = "Nie twórz zgłoszenia";
 $lang["set_field_"] = "Ustaw";
 $lang["please_input_all_required_fields"] = "Wypełnij wszystkie wymagane pola.";
 $lang["grid"] = "Siatka";
@@ -2774,8 +2774,8 @@ $lang["support_info"] = "Informacje o wsparciu";
 $lang["in_messages"] = "W wiadomościach";
 $lang["out_messages"] = "Wiadomości wychodzące";
 
-$lang["ticket_tasks"] = "Zadania biletowe";
-$lang["has_number_of_tickets_tickets"] = "Ma %s biletów";
+$lang["ticket_tasks"] = "Zadania zgłoszenia";
+$lang["has_number_of_tickets_tickets"] = "Ma %s zgłoszeń";
 
 $lang["signup_and_login"] = "Rejestracja i logowanie";
 $lang["ui"] = "UI";
@@ -3003,5 +3003,863 @@ $lang["send_early_reminder_of_events_before"] = "Wyślij wczesne przypomnienie o
 $lang["send_early_reminder_of_reminders_before"] = "Wyślij wczesne przypomnienie o przypomnieniach przed";
 $lang["send_early_reminder_of_events_before_help_message"] = "Wszelkie zmiany zostaną zastosowane wyłącznie do nowych wydarzeń.";
 $lang["send_early_reminder_of_reminders_before_help_message"] = "Wszelkie zmiany wprowadzone w tym miejscu zostaną zastosowane tylko do nowych przypomnień.";
+
+/* Version 4.0 */
+
+$lang["enable_chatgpt"] = "Włącz ChatGPT";
+$lang["get_your_api_key_from_here"] = "Klucz API możesz pobrać stąd:";
+$lang["api_key"] = "Klucz API";
+$lang["model"] = "Model";
+$lang["chatgpt_error_credentials_message"] = "Klucz API ChatGPT jest nieprawidłowy.";
+
+$lang["custom_prompt"] = "Monit niestandardowy";
+$lang["enter_prompt_here"] = "Wpisz tutaj monit...";
+
+$lang["ai_summarize"] = "Streszczać";
+$lang["ai_improve"] = "Poprawić";
+$lang["ai_improve_selection"] = "Popraw wybór";
+$lang["ai_describe"] = "Opisać";
+$lang["ai_key_points"] = "Kluczowe punkty";
+
+$lang["import_training_data"] = "Importuj dane treningowe";
+$lang["prompt"] = "Podpowiedź";
+$lang["response"] = "Odpowiedź";
+$lang["base_model"] = "Model bazowy";
+$lang["max_output_tokens_placeholder"] = "Wprowadź maksymalną liczbę tokenów wyjściowych. Pozostaw puste pole, aby uzyskać nieskończoność.";
+$lang["max_output_tokens"] = "Maksymalna liczba tokenów wyjściowych";
+$lang["training_failed_message"] = "Trening nieudany!";
+$lang["training_file"] = "Plik szkoleniowy";
+$lang["import_knowledge_base_data"] = "Importuj dane z bazy wiedzy";
+$lang["system_prompt"] = "Monit systemowy";
+$lang["import"] = "Import";
+$lang["import_excel_data"] = "Importuj dane z programu Excel";
+$lang["sources"] = "Źródła";
+$lang["add_ai_agent"] = "Dodaj agenta AI";
+$lang["ai_agents"] = "Agenci AI";
+$lang["ai_agent"] = "Agent AI";
+$lang["train_agent"] = "Agent kolejowy";
+$lang["edit_agent"] = "Edytuj agenta";
+$lang["import_text"] = "Importuj tekst";
+$lang["text_snippet"] = "Fragment tekstu";
+$lang["start_training"] = "Rozpocznij trening";
+$lang["data_trained"] = "Dane przeszkolone";
+$lang["of"] = "z";
+$lang["import_knowledge_base_articles"] = "Importuj artykuły z bazy wiedzy";
+$lang["import_from_excel_file"] = "Importuj z pliku Excel";
+$lang["import_from_txt_file"] = "Importuj z pliku txt";
+$lang["input_text_prompt"] = "Monit o wpisanie tekstu";
+$lang["no_training_data_messgae"] = "Nie dodano jeszcze żadnych danych szkoleniowych.<br /> Proszę najpierw dodać dane treningowe!";
+$lang["temperature"] = "Temperatura";
+$lang["temperature_help_message"] = "Ustawienie niższej temperatury (np. 0,2) zapewnia bardziej spójne i przewidywalne wyniki, natomiast wyższa temperatura (np. 1,0) prowadzi do bardziej zróżnicowanych i kreatywnych odpowiedzi. Wybierz temperaturę w oparciu o swoje preferencje dotyczące wiarygodności i oryginalności. Wartość może mieścić się w zakresie od 0 do 1.";
+$lang["chatgpt_not_authorized_message"] = "ChatGPT nie jest autoryzowany. Prosimy najpierw autoryzować ChatGPT.";
+$lang["import_from_existing_agent"] = "Importuj z istniejącego agenta";
+$lang["kb_articles_source_exists_error_message_for_agent_importing"] = "Obecny agent ma już źródło artykułów w bazie wiedzy. Aby zaimportować tego agenta, usuń istniejące źródło artykułów w bazie wiedzy z bieżącego agenta!";
+$lang["kb_articles_source_exists_error_message"] = "Ten agent ma już źródło artykułów w bazie wiedzy. Aby zaimportować je ponownie, najpierw usuń istniejące źródło artykułów w bazie wiedzy!";
+$lang["data_total"] = "Suma danych";
+$lang["pending_deletion"] = "Oczekujące na usunięcie";
+$lang["agent_type"] = "Typ agenta";
+$lang["app_action"] = "Akcja aplikacji";
+$lang["assistant"] = "Asystent";
+$lang["model_type"] = "Typ modelu";
+$lang["text"] = "Tekst";
+$lang["image"] = "Obraz";
+$lang["parameters"] = "Parametry";
+$lang["all_agents"] = "Wszyscy agenci";
+$lang["specific_agents"] = "Konkretni agenci";
+$lang["choose_agents"] = "Wybierz agentów";
+$lang["app_actions"] = "Akcje aplikacji";
+$lang["ai_assistant"] = "Asystent AI";
+$lang["chatgpt"] = "ChatGPT";
+$lang["write_with"] = "Napisz z";
+$lang["ai_assistant_general"] = "Ustawienia ogólne";
+$lang["no_ai_integration_error_message"] = "Nie masz aktywnej integracji AI. Najpierw włącz ChatGPT lub Gemini.";
+$lang["quick_assistant"] = "Szybki asystent";
+$lang["quick_assistant_instructions"] = "Umożliwia korzystanie z narzędzi do przetwarzania tekstu opartych na sztucznej inteligencji w całej aplikacji, w tym z takich funkcji, jak podsumowywanie, opisywanie, ulepszanie i niestandardowe monity.";
+$lang["ticket_assistant"] = "Asystent zgłoszeń";
+$lang["ticket_assistant_instructions"] = "Dodaje do systemu zgłoszeń funkcję generowania odpowiedzi wspomaganą sztuczną inteligencją.";
+$lang["ai_chatbox"] = "Czat AI";
+$lang["ai_chatbox_instructions"] = "Zapewnia dostęp do asystenta AI za pośrednictwem stałego interfejsu czatu. Dostęp do niego można uzyskać z górnego paska nawigacyjnego.";
+$lang["quick_assistant_settings"] = "Szybkie ustawienia asystenta";
+$lang["ticket_assistant_settings"] = "Ustawienia asystenta zgłoszeń";
+$lang["ai_chatbox_settings"] = "Ustawienia czatu AI";
+$lang["can_access_quick_assistant"] = "Czy masz dostęp do szybkiego asystenta?";
+$lang["set_ai_assistant_permissions"] = "Ustaw uprawnienia asystenta AI";
+$lang["can_access_ai_chatbox"] = "Czy można uzyskać dostęp do czatu AI?";
+$lang["accessible_ai_agents"] = "Dostępni agenci AI";
+
+$lang["gemini"] = "Gemini";
+$lang["enable_gemini"] = "Włącz Gemini";
+$lang["gemini_api_key"] = "Klucz API Gemini";
+$lang["enter_your_gemini_api_key"] = "Wprowadź swój klucz API Gemini";
+$lang["gemini_error_credentials_message"] = "Nie udało się uwierzytelnić w Gemini. Sprawdź swój klucz API.";
+$lang["ai_service"] = "Usługa AI";
+$lang["tts"] = "TTS (tekst na mowę)";
+$lang["video"] = "Wideo";
+
+$lang["change_email_address"] = "Zmień adres e-mail";
+$lang["sales_executive"] = "Dyrektor ds. sprzedaży";
+
+$lang['timer_not_available_for_personal_tasks'] = "Licznik czasu nie jest dostępny dla zadań osobistych.";
+$lang['timer_context_required'] = "Licznik czasu wymaga prawidłowego kontekstu.";
+
+$lang['general_task_timesheet'] = "Czas pracy zadań ogólnych";
+$lang['ticket_timesheet'] = "Czas pracy zgłoszeń";
+$lang["import_max_row_limit_exceeded"] = "Przesłany plik przekracza maksymalną dozwoloną liczbę wierszy. Maksymalna dozwolona liczba wierszy to %s.";
+
+$lang["image"] = "Obraz";
+$lang["show_item_image_in_contract_item_list"] = "Pokaż obraz przedmiotu na liście przedmiotów kontraktu";
+$lang["show_item_image_in_proposal_item_list"] = "Pokaż obraz pozycji na liście pozycji propozycji";
+$lang["payment_flow"] = "Przepływ płatności";
+$lang["process_your_payment_to_place_the_order"] = "Dokonaj płatności, aby złożyć zamówienie.";
+$lang["process_payment"] = "Przetwarzanie płatności";
+
+$lang["confirm_and_proceed_to_payment"] = "Potwierdź i przejdź do płatności";
+
+$lang["contracts_expiring_soon"] = "Umowy wkrótce wygasną";
+$lang["ask_for_confirmation_before_ticket_reply"] = "Poproś o potwierdzenie przed odpowiedzią na zgłoszenie";
+$lang["send_ticket_reply_confirmation_message"] = "Jesteś pewien? Wyślesz tę odpowiedź do swojego klienta.";
+
+$lang["public_holiday"] = "Święto państwowe";
+
+$lang["client_can_access_knowledge_base_only_after_login"] = "Klient może uzyskać dostęp do bazy wiedzy dopiero po zalogowaniu";
+$lang["knowledge_base_login_required_help_text"] = "Baza wiedzy jest publicznie dostępna, chyba że włączysz tę opcję.";
+
+$lang["import_max_row_limit_exceeded"] = "Przesłany plik przekracza maksymalną dozwoloną liczbę wierszy. Maksymalna dozwolona liczba wierszy to %s.";
+
+$lang["recent_chats"] = "Ostatnie czaty";
+$lang["no_ai_agents_found"] = "Nie znaleziono agentów AI";
+$lang["ask_anything"] = "Zapytaj o cokolwiek";
+$lang["thinking"] = "Myślący";
+$lang["ai_agent_permission_error_message"] = "Nie masz dostępu do tego agenta AI.";
+$lang["mark_as_active"] = "Oznacz jako aktywne";
+$lang["agent_status_updated"] = "Zaktualizowano status agenta!";
+
+$lang["initial_ai_chat_message"] = "Cześć! <br /> Jak mogę pomóc?";
+
+$lang["contact_type"] = "Typ kontaktu";
+$lang["select_existing"] = "Wybierz istniejący";
+$lang["use_existing_password"] = "Użyj istniejącego hasła";
+$lang["reject_reason"] = "Powód odrzucenia";
+$lang["rejection_reason"] = "Powód odrzucenia";
+
+$lang["order_id"] = "Numer zamówienia";
+$lang["estimate_id"] = "Identyfikator szacunku";
+$lang["proposal_id"] = "Identyfikator propozycji";
+$lang["contract_id"] = "Identyfikator kontraktu";
+
+$lang["about"] = "O";
+$lang["contact_us"] = "Skontaktuj się z nami";
+$lang["links"] = "Spinki do mankietów";
+
+$lang["import_max_row_limit_exceeded"] = "Przesłany plik przekracza maksymalną dozwoloną liczbę wierszy. Maksymalna dozwolona liczba wierszy to %s.";
+$lang["access_denied"] = "Odmowa dostępu!";
+
+$lang["social_link"] = "Link społecznościowy";
+$lang["edit_footer_social_link"] = "Edytuj link społecznościowy w stopce";
+$lang["brand_profile"] = "Profil marki";
+$lang["custom_column"] = "Kolumna niestandardowa";
+$lang["link"] = "Połączyć";
+$lang["quick_links"] = "Szybkie linki";
+$lang["quick_link_name"] = "Szybka nazwa łącza";
+$lang["edit_footer_quick_link"] = "Edytuj szybki link stopki";
+$lang["upload_icon"] = "Ikona przesyłania";
+$lang["link_title"] = "Tytuł linku";
+
+/* Version 4.1 */
+$lang["show_topmenu_in_signin_page"] = "Pokaż górne menu na stronie logowania";
+$lang["disable_gender_input_in_clients"] = "Wyłącz wprowadzanie informacji o płci u klientów";
+
+$lang["in_a_few_words_tell_us_what_your_enquiry_is_about"] = "W kilku słowach opisz nam, czego dotyczy Twoje zapytanie";
+$lang["what_can_we_help_you_with"] = "W czym możemy Ci pomóc?";
+$lang["provide_a_detailed_description"] = "Podaj szczegółowy opis";
+
+$lang["ai_service_unavailable_message"] = "Asystent AI jest obecnie niedostępny. Spróbuj ponownie później lub skontaktuj się z administratorem.";
+
+/* Version 4.2 */
+
+$lang["editable_by_admins_only"] = "Możliwość edycji tylko przez administratorów";
+$lang["parent_category"] = "Kategoria nadrzędna";
+$lang["how_can_we_improve_this_article"] = "Jak możemy ulepszyć ten artykuł?";
+$lang["new_ticket_created_by_ticket_form"] = "Nowe zgłoszenie z formularza zgłoszeń";
+$lang["move_to_left_section"] = "Przenieś do lewej sekcji";
+$lang["move_to_right_panel"] = "Przenieś do prawego panelu";
+
+$lang["enter_a_number"] = "Proszę wpisać prawidłowy numer.";
+$lang["store_item_not_available"] = "Ten produkt nie jest już dostępny. Usuń go z koszyka:";
+$lang["digital_delivery"] = "Dostawa cyfrowa";
+$lang["digital_delivery_help_message"] = "Kupujący otrzymają te pliki i instrukcje na stronie zamówienia po dokonaniu płatności.";
+$lang["delivery_instructions"] = "Instrukcje dostawy";
+$lang["delivery_instructions_placeholder"] = "Np.: link do pobrania, kroki instalacji, sposób aktywacji";
+$lang["downloadable_files"] = "Pliki do pobrania";
+$lang["delivery_details"] = "Szczegóły dostawy";
+$lang["delivery_details_added"] = "Dodano szczegóły dostawy";
+$lang["order_item_delivery_details_placeholder"] = "Np. klucz licencyjny, dane logowania, informacje o serwerze";
+$lang["order_item_delivery_details_help_message"] = "Tylko dla tego zamówienia. Widoczne dla klienta po udostępnieniu produktów.";
+$lang["downloads"] = "Pobieranie";
+$lang["released"] = "Wydany";
+$lang["not_released"] = "Nie wydano";
+$lang["deliverables_released_message"] = "Wydane klientowi w";
+$lang["deliverable_not_available"] = "Niedostępne";
+$lang["deliverables_paid_not_released_message"] = "Zamówienie zostało opłacone, ale produkty nie zostały dostarczone.";
+$lang["deliverables_release_after_payment_message"] = "Zwalniane automatycznie po całkowitym opłaceniu faktury zamówienia. Można je również zwolnić ręcznie.";
+$lang["deliverables_available_after_payment_message"] = "Szczegóły dotyczące pobierania plików i dostawy będą dostępne tutaj po dokonaniu płatności.";
+$lang["release_deliverables"] = "Wydanie klientowi";
+$lang["withhold_deliverables"] = "Wstrzymaj od klienta";
+$lang["renewal"] = "Odnowienie";
+$lang["buyer_inputs"] = "Dane wejściowe kupującego";
+$lang["buyer_inputs_help_message"] = "Informacje podawane przez kupującego podczas dodawania przedmiotu do koszyka. Np. nazwa domeny.";
+$lang["add_buyer_input"] = "Dodaj dane wejściowe kupującego";
+$lang["checkout_field_title_placeholder"] = "Np. nazwa domeny";
+$lang["checkout_field_options_placeholder"] = "Opcje rozdzielone przecinkami. Np.: USA, Europa, Azja";
+$lang["item_checkout_fields_help_message"] = "Proszę podać następujące informacje.";
+$lang["optional"] = "Fakultatywny";
+$lang["unlimited"] = "Nieograniczony";
+$lang["fixed_quantity"] = "Stała ilość";
+$lang["fixed_quantity_help_message"] = "Kupujący nie mogą zmienić ilości. Np. licencji na oprogramowanie.";
+$lang["item_recurring_help_message"] = "Faktura zamówienia obejmuje pierwszy okres. Po jej opłaceniu tworzona jest subskrypcja do rozliczeń za kolejne okresy.";
+$lang["item_cycles_help_message"] = "Łączna liczba cykli rozliczeniowych, wliczając pierwszy. Pozostaw puste, aby nielimitować.";
+$lang["order_summary"] = "Podsumowanie zamówienia";
+$lang["order_payment_cart_kept_message"] = "Twój koszyk zostanie zachowany do momentu dokonania płatności.";
+$lang["one_order_waiting_for_payment"] = "1 zamówienie oczekuje na płatność";
+$lang["orders_waiting_for_payment"] = "%s zamówień oczekuje na płatność";
+$lang["pay_now"] = "Zapłać teraz";
+$lang["billed_daily"] = "Rozliczane codziennie";
+$lang["billed_weekly"] = "Rozliczane co tydzień";
+$lang["billed_monthly"] = "Rozliczane miesięcznie";
+$lang["billed_yearly"] = "Rozliczane rocznie";
+$lang["billed_every"] = "Rozliczane co %s";
+$lang["total_payments_count"] = "%s płatności";
+$lang["recurring_item_client_message"] = "Pozycja cykliczna. Płacisz teraz za pierwszy okres, a kolejne okresy będą rozliczane automatycznie.";
+$lang["recurring_items_in_order_message"] = "Twoje zamówienie obejmuje produkty cykliczne. Płacisz teraz za pierwszy okres; kolejne okresy będą rozliczane automatycznie.";
+$lang["add_this_item_from_store_message"] = "Ten produkt wymaga od Ciebie podania kilku informacji. Dodaj je ze sklepu.";
+$lang["online_payment_not_available_message"] = "Płatności online nie są obecnie dostępne. Prosimy o kontakt w celu sfinalizowania zamówienia.";
+
+$lang["online_payment_verification_failed_message"] = "Nie mogliśmy zweryfikować Twojej płatności. Jeśli została pobrana opłata, skontaktuj się z nami, podając ten identyfikator transakcji:";
+$lang["online_payment_pending_message"] = "Twoja płatność jest w trakcie realizacji. Zostanie dodana po potwierdzeniu przez dostawcę płatności.";
+$lang["online_payment_failed_message"] = "Płatność nie została zrealizowana.";
+$lang["online_payment_not_allowed_message"] = "Płatności online nie są dostępne dla Twojego konta. Skontaktuj się z nami.";
+
+$lang["show_item_details_in"] = "Pokaż szczegóły przedmiotu w";
+$lang["modal"] = "Modalny";
+$lang["details_page"] = "Strona ze szczegółami";
+$lang["item_page_content"] = "Zawartość strony";
+$lang["item_page_content_help_message"] = "Pełne szczegóły są widoczne na stronie produktu. Opis jest nadal używany w koszyku, zamówieniach i fakturach.";
+$lang["back_to_store"] = "Powrót do sklepu";
+
+$lang["enable_store_item_comments"] = "Włącz komentarze do elementów";
+$lang["enable_store_item_reviews"] = "Włącz recenzje przedmiotów";
+$lang["store_feedback_details_page_required_message"] = "Ustaw „Pokaż szczegóły przedmiotu w” na „Strona ze szczegółami”, aby używać komentarzy i recenzji.";
+$lang["store_reviews"] = "Recenzje";
+$lang["store_reviews_count"] = "%s recenzji";
+$lang["store_one_review"] = "1 recenzja";
+$lang["store_team_badge"] = "Zespół";
+$lang["store_write_a_reply"] = "Napisz odpowiedź...";
+$lang["store_comment_signin_message"] = "Zaloguj się, aby napisać komentarz";
+$lang["store_comment_hidden"] = "Ukryty";
+$lang["store_hide_comment"] = "Ukryj przed publicznością";
+$lang["store_show_comment"] = "Pokaż publicznie";
+$lang["store_no_comments_message"] = "Brak komentarzy.";
+$lang["store_write_a_review"] = "Oceń ten produkt i powiedz innym, co o nim myślisz.";
+$lang["store_edit_your_review"] = "Edytuj swoją recenzję";
+$lang["store_your_review"] = "Twoja recenzja";
+$lang["store_review_placeholder"] = "Napisz swoją recenzję (opcjonalnie)";
+$lang["store_review_signin_message"] = "Zaloguj się, aby napisać recenzję";
+$lang["store_no_reviews_message"] = "Brak recenzji.";
+$lang["store_review_reply_placeholder"] = "Napisz odpowiedź na tę recenzję";
+$lang["store_review_rating_required"] = "Proszę wybrać ocenę.";
+$lang["store_review_only_clients_message"] = "Tylko klienci mogą oceniać przedmioty.";
+$lang["store_review_only_buyers_message"] = "Możesz ocenić ten przedmiot po dostarczeniu zamówienia.";
+$lang["store_review_already_submitted_by_client"] = "Ktoś z Twojej firmy już ocenił ten produkt.";
+$lang["store_item_comment_created"] = "Skomentowano przedmiot w sklepie";
+$lang["store_item_comment_replied"] = "Komentarz do przedmiotu w sklepie został odebrany";
+$lang["store_item_review_submitted"] = "Przejrzano przedmiot w sklepie";
+$lang["store_item_review_replied"] = "Odpowiedź na recenzję przedmiotu w sklepie";
+$lang["notification_store_item_comment_created"] = "Skomentowano artykuł w sklepie.";
+$lang["notification_store_item_comment_replied"] = "Odpowiedź na komentarz dotyczący przedmiotu w sklepie.";
+$lang["notification_store_item_review_submitted"] = "Zrecenzowano przedmiot w sklepie.";
+$lang["notification_store_item_review_replied"] = "Odpowiedź na Twoją recenzję.";
+$lang["store_item_managers"] = "Kierownicy sklepów";
+$lang["store_item_comment_participants"] = "Uczestnicy komentarzy";
+$lang["store_item_reviewer"] = "Recenzent";
+
+$lang["store_image_ratio"] = "Współczynnik obrazu sklepu";
+$lang["store_image_size_recommendation"] = "Zalecany rozmiar obrazu: %s (współczynnik %s).";
+
+$lang["buy_now"] = "Kup teraz";
+$lang["store_page_button"] = "Przycisk strony sklepu";
+
+$lang["store_banner"] = "Baner sklepu";
+$lang["store_banner_image"] = "Obraz banerowy";
+$lang["html_content"] = "Zawartość HTML";
+$lang["store_banner_html_help_message"] = "Można używać kodu HTML ze znacznikiem &lt;style&gt;. Style obowiązują tylko wewnątrz baneru. Skrypty są usuwane.";
+
+$lang["store_banner_width"] = "Szerokość banera";
+$lang["store_banner_width_items"] = "Tak samo jak przedmioty";
+$lang["store_banner_width_full"] = "Pełna szerokość";
+
+$lang["cart"] = "Koszyk";
+$lang["your_details"] = "Twoje dane";
+$lang["enable_order_note"] = "Włącz notatkę w zamówieniu";
+$lang["enable_order_note_help_message"] = "Po wyłączeniu tej opcji klienci nie mogą dodawać notatek ani plików, a zalogowani klienci pomijają krok Twoje dane.";
+
+$lang["invoice_by_provider"] = "Faktura według dostawcy";
+$lang["invoice_by_provider_help_text"] = "Włącz, jeśli dostawca płatności wysyła fakturę do kupującego. Zamówienia w sklepie opłacone tą metodą nie otrzymają tutaj faktury.";
+$lang["invoice_sent_by_payment_provider"] = "Fakturę wysyła dostawca płatności.";
+$lang["transaction_id"] = "Identyfikator transakcji";
+$lang["invoice_number_sequence_per_company"] = "Osobny numer faktury dla każdej firmy";
+$lang["invoice_number_sequence_per_company_help_text"] = "Każda firma ma swoją własną sekwencję. Istniejące faktury nie ulegną zmianie.";
+
+$lang["store_pause_checkout"] = "Wstrzymaj płatność";
+$lang["store_pause_checkout_help_message"] = "Klienci i odwiedzający mogą przeglądać sklep, ale nie mogą składać ani płacić za zamówienia. Członkowie zespołu nadal mogą składać zamówienia.";
+$lang["store_resume_checkout_at"] = "Wznów płatność w";
+$lang["store_resume_checkout_at_help_message"] = "Pozostaw puste, aby wstrzymać działanie aplikacji do momentu jej wyłączenia.";
+$lang["store_checkout_paused_title"] = "Realizacja zamówienia została na chwilę wstrzymana";
+$lang["store_checkout_paused_default_message"] = "Nowe zamówienia zostały wstrzymane z powodu konserwacji. Spróbuj ponownie później.";
+$lang["store_checkout_paused_cart_note"] = "Twój koszyk został zapisany.";
+$lang["store_checkout_paused_staff_notice"] = "Realizacja zamówień jest wstrzymana dla klientów i gości. Nadal możesz składać zamówienia.";
+$lang["store_checkout_expected_back_at"] = "Oczekiwany powrót:";
+$lang["store_checkout_time_left"] = "pozostało około %s";
+$lang["store_checkout_hours_short"] = "H";
+$lang["store_checkout_minutes_short"] = "M";
+$lang["store_checkout_try_again"] = "Spróbuj ponownie";
+
+$lang["store_settings_access"] = "Dostęp do sklepu";
+$lang["store_settings_checkout"] = "Wymeldowanie i płatność";
+$lang["store_settings_checkout_description"] = "Jak składać zamówienia i płacić.";
+$lang["store_settings_store_page"] = "Strona sklepu";
+$lang["store_settings_maintenance"] = "Konserwacja";
+$lang["store_settings_maintenance_description"] = "Wstrzymaj na jakiś czas składanie nowych zamówień.";
+
+$lang["ai_agent_action_not_allowed_message"] = "Niestety nie mogę wykonać tej czynności.";
+
+$lang["import_from_url"] = "Importuj z adresu URL";
+$lang["import_from_url_help_message"] = "Strona internetowa lub plik sitemap.xml. Odczytywane są tylko publiczne strony tej samej witryny.";
+$lang["link_depth"] = "Głębokość linku";
+$lang["link_depth_0"] = "Tylko ta strona";
+$lang["link_depth_1"] = "Ta strona i strony, do których prowadzi (zalecane)";
+$lang["link_depth_2"] = "2 poziomy linków";
+$lang["link_depth_3"] = "3 poziomy linków";
+$lang["max_pages"] = "Maksymalna liczba stron";
+$lang["max_pages_help_message"] = "Do 50 stron. Importowanie kończy się po 2 minutach.";
+$lang["only_pages_under_this_path"] = "Tylko strony pod tą ścieżką";
+$lang["url_import_result_message"] = "Zaimportowano %s stron, pominięto %s. Rozpocznij szkolenie, aby z nich skorzystać.";
+$lang["invalid_url"] = "Adres URL jest nieprawidłowy.";
+$lang["url_port_not_allowed"] = "Dozwolone są wyłącznie standardowe porty internetowe (80 i 443).";
+$lang["url_not_public"] = "Podany adres URL nie jest witryną publiczną.";
+$lang["url_could_not_be_reached"] = "Nie udało się załadować strony.";
+$lang["url_content_too_large"] = "Strona jest za duża.";
+$lang["url_content_type_not_supported"] = "Adres URL nie jest stroną internetową.";
+$lang["url_too_many_redirects"] = "Adres URL ma zbyt wiele przekierowań.";
+$lang["blocked_by_robots_txt"] = "Witryna nie pozwala na odczytanie tej strony (robots.txt).";
+$lang["redirected_to_another_site"] = "Adres URL przekierowuje do innej witryny.";
+$lang["no_pages_found"] = "Nie znaleziono strony z czytelnym tekstem.";
+$lang["invalid_sitemap"] = "Mapa witryny jest nieprawidłowa.";
+
+$lang["ai_triage"] = "Triaż AI";
+$lang["ai_summary"] = "Podsumowanie sztucznej inteligencji";
+$lang["ai_suggested_reply"] = "Sugerowana odpowiedź";
+$lang["ai_suggested_changes"] = "Sugerowane zmiany";
+$lang["insert_into_reply"] = "Wstaw do odpowiedzi";
+$lang["ai_no_suggestions"] = "Sztuczna inteligencja nie ma żadnych sugestii dotyczących tego zgłoszenia.";
+$lang["ai_ticket_triage"] = "Selekcja zgłoszeń AI";
+$lang["ai_ticket_triage_instructions"] = "Zaproponuj typ zgłoszenia, etykiety, osobę przypisaną i odpowiedź. Używane również przez automatyzację zgłoszeń.";
+$lang["ai_ticket_triage_agent_help"] = "Instrukcje agenta również są wykorzystywane.";
+$lang["ai_receipt_scan"] = "Skanowanie paragonów AI";
+$lang["ai_receipt_scan_instructions"] = "Wypełnij formularz wydatków na podstawie zdjęcia lub pliku PDF paragonu.";
+$lang["ai_receipt_scan_agent_help"] = "Na liście znajdują się tylko aktywni agenci, których model potrafi odczytywać obrazy i pliki PDF.";
+$lang["ai_feature_agent_not_suitable"] = "Tego agenta nie można używać do tej funkcji.";
+$lang["ai_model_text_only"] = "tylko tekst";
+$lang["ai_scan_receipt"] = "Zeskanuj paragon";
+$lang["ai_scan_receipt_help"] = "Wypełnij formularz ze zdjęcia paragonu lub pliku PDF";
+$lang["ai_receipt_file_error"] = "Proszę przesłać plik JPG, PNG, WEBP, GIF lub PDF o rozmiarze do 10 MB.";
+$lang["ai_receipt_scanned"] = "Formularz wypełnia się na podstawie paragonu. Proszę sprawdzić wartości przed zapisaniem.";
+$lang["ai_receipt_currency_warning"] = "Walutą paragonu jest %s.";
+$lang["new_ticket_created"] = "Utworzono nowe zgłoszenie";
+$lang["ai_set_ticket_type"] = "AI: ustaw typ zgłoszenia";
+$lang["ai_add_ticket_labels"] = "AI: dodawanie etykiet";
+$lang["ai_assign_ticket"] = "AI: przypisz do jednego z";
+$lang["ai_add_ticket_note"] = "AI: dodaj notatkę ze streszczeniem i odpowiedz";
+
+$lang["create_a_ticket"] = "Utwórz zgłoszenie";
+$lang["visitor"] = "Gość";
+
+$lang["ai_chat"] = "Czat AI";
+$lang["ai_chats"] = "Czaty AI";
+$lang["ai_chat_ask_us"] = "Zapytaj nas";
+$lang["ai_chat_choose_an_assistant"] = "Wybierz, z kim chcesz rozmawiać.";
+$lang["ai_chat_talk_to_a_person"] = "Porozmawiaj z osobą";
+$lang["ai_chat_start_new_chat"] = "Rozpocznij nowy czat";
+$lang["ai_chat_team_member_will_reply"] = "Członek zespołu odpowie na tym czacie.";
+$lang["ai_chat_no_answer_message"] = "Przepraszam, nie znalazłem odpowiedzi na to pytanie.";
+$lang["ai_chat_human_request_message"] = "Jasne, nasz zespół może Ci w tym pomóc.";
+$lang["ai_chat_related_articles"] = "Pomocne mogą okazać się poniższe artykuły:";
+$lang["ai_chat_choose_an_option"] = "Możesz również wybrać opcję poniżej.";
+$lang["ai_chat_transferred_message"] = "Przekazałem tę wiadomość użytkownikowi %s. Wkrótce tutaj odpowie.";
+$lang["ai_chat_ticket_created_message"] = "%s został utworzony. Nasz zespół wkrótce na niego odpowie.";
+$lang["ai_chat_transcript"] = "To zgłoszenie zostało utworzone na podstawie czatu AI. Transkrypcja czatu:";
+$lang["ai_chat_too_many_messages"] = "Wysłano zbyt wiele wiadomości. Spróbuj ponownie później.";
+$lang["ai_chat_enter_your_email"] = "Proszę podać swoje imię i adres e-mail, aby nasz zespół mógł się z Tobą skontaktować.";
+$lang["ai_chat_visitors"] = "Wizyty publiczne";
+$lang["ai_chat_customer"] = "Klient";
+$lang["ai_chat_last_activity"] = "Ostatnia aktywność";
+$lang["ai_chat_status_active"] = "AI odpowiada";
+$lang["ai_chat_status_transferred"] = "Z zespołem";
+$lang["ai_chat_status_closed"] = "Zamknięte";
+$lang["ai_chat_write_a_reply"] = "Napisz odpowiedź do klienta...";
+$lang["ai_chat_reply_help"] = "Twoja odpowiedź zatrzymuje sztuczną inteligencję w tym czacie.";
+$lang["ai_chat_send_reply"] = "Wysłać";
+$lang["ai_chat_transfer_to"] = "Przenieś do";
+$lang["ai_chat_return_to_ai"] = "Pozwól sztucznej inteligencji odpowiedzieć ponownie";
+$lang["ai_chat_close_chat"] = "Zamknij czat";
+$lang["ai_chat_improve_answer"] = "Popraw odpowiedź";
+$lang["ai_chat_improve_answer_help"] = "Podaj poprawną odpowiedź. Zostanie ona zapisana jako dane treningowe %s.";
+$lang["ai_chat_customer_question"] = "Pytanie klienta";
+$lang["ai_chat_correct_answer"] = "Poprawna odpowiedź";
+$lang["ai_chat_feedback_help"] = "Kliknij „Popraw odpowiedź” pod odpowiedzią AI, aby uczyć agenta.";
+$lang["ai_chat_feedback_trained"] = "Odpowiedź zostaje zapisana, a agent zostaje na jej podstawie przeszkolony.";
+$lang["ai_chat_feedback_saved_not_trained"] = "Odpowiedź została zapisana. Przeszkol agenta, jak z niej korzystać.";
+
+$lang["ai_customer_chat"] = "Klient i czat publiczny";
+$lang["ai_customer_chat_instructions"] = "Umożliw klientom i osobom odwiedzającym Twoją witrynę czatowanie z agentami AI.";
+$lang["ai_customer_chat_view_chats"] = "Wyświetl czaty";
+$lang["ai_customer_chat_access"] = "Kto może czatować";
+$lang["ai_customer_chat_access_description"] = "Włącz czat dla klientów, gości lub obu grup i wybierz ich agentów.";
+$lang["ai_customer_chat_client_agents"] = "Portal klienta";
+$lang["ai_customer_chat_client_agents_help"] = "Wyświetlane w portalu klienta.";
+$lang["ai_customer_chat_public_agents"] = "Wizyty publiczne";
+$lang["ai_customer_chat_public_agents_help"] = "Wyświetlane na stronach publicznych (logowanie, sklep, baza wiedzy).";
+$lang["ai_customer_chat_fallback"] = "Kiedy sztuczna inteligencja nie potrafi odpowiedzieć";
+$lang["ai_customer_chat_fallback_description"] = "Używane również, gdy klient prosi o osobę.";
+$lang["ai_customer_chat_suggest_kb_articles"] = "Sugeruj artykuły z bazy wiedzy";
+$lang["ai_customer_chat_offer_ticket"] = "Zaproponuj utworzenie zgłoszenia";
+$lang["ai_customer_chat_module_disabled"] = "Moduł jest wyłączony.";
+$lang["ai_customer_chat_offer_transfer"] = "Zaproponuj rozmowę z osobą";
+$lang["ai_customer_chat_offer_transfer_help"] = "Członek zespołu odpowiada na tym samym czacie.";
+$lang["ai_customer_chat_transfer_to"] = "Domyślny członek zespołu";
+$lang["ai_customer_chat_transfer_client_chats_to_manager"] = "Przenieś czaty klienta do menedżera klienta";
+$lang["ai_customer_chat_transfer_client_chats_to_manager_help"] = "Używa menedżera klienta lub właściciela, w przeciwnym razie domyślnego członka zespołu.";
+$lang["ai_customer_chat_review"] = "Recenzja";
+$lang["ai_customer_chat_review_description"] = "Administratorzy i recenzenci widzą wszystkie czaty, odpowiadają na nie i poprawiają odpowiedzi. Pozostali widzą tylko czaty do nich przekazane.";
+$lang["ai_customer_chat_reviewers"] = "Recenzenci";
+$lang["ai_customer_chat_select_agents"] = "Proszę wybrać co najmniej jednego agenta.";
+$lang["ai_customer_chat_select_agents_for_type"] = "Proszę wybrać agentów każdego czatu, którego włączyłeś.";
+$lang["ai_customer_chat_enable_client_chat"] = "Włącz czat klienta";
+$lang["ai_customer_chat_enable_visitor_chat"] = "Włącz czat dla gości";
+$lang["ai_customer_chat_client_chat"] = "Czat klienta";
+$lang["ai_customer_chat_visitor_chat"] = "Czat dla gości";
+$lang["ai_customer_chat_on"] = "NA";
+$lang["ai_customer_chat_off"] = "Wyłączony";
+$lang["unread"] = "Niewykształcony";
+$lang["ai_customer_chat_select_transfer_to"] = "Proszę wybrać domyślnego członka zespołu.";
+
+$lang["ai_chat_transferred"] = "Przeniesiono czat AI";
+$lang["ai_chat_customer_replied"] = "Klient odpowiedział na czacie AI";
+$lang["notification_ai_chat_transferred"] = "Przeniesiono czat AI do %s.";
+$lang["notification_ai_chat_customer_replied"] = "Wysłano nową wiadomość na czacie AI.";
+$lang["ai_chat_assignee"] = "Przypisany członek zespołu";
+$lang["x_min_ago"] = "%s min temu";
+$lang["x_h_ago"] = "%sh temu";
+
+$lang["online"] = "W sieci";
+$lang["last_seen"] = "Ostatnio widziany";
+$lang["tenure"] = "Tenuta";
+$lang["x_year"] = "%s roku";
+$lang["x_years"] = "%s lat";
+$lang["x_month"] = "%s miesiąc";
+$lang["x_months"] = "%s miesięcy";
+$lang["less_than_a_month"] = "Mniej niż miesiąc";
+$lang["change_photo"] = "Zmień zdjęcie";
+
+$lang["image_size_error_message"] = "Obraz powinien mieć postać %s.";
+$lang["remove_picture"] = "Usuń zdjęcie";
+$lang["profile_picture"] = "Zdjęcie profilowe";
+
+$lang["order_details"] = "Szczegóły zamówienia";
+$lang["submit_order"] = "Złóż zamówienie";
+$lang["confirm_and_pay"] = "Potwierdź i zapłać";
+$lang["confirm_and_pay_with"] = "Potwierdź i zapłać za pomocą %s";
+$lang["no_online_payment_method_available"] = "Dla tego zamówienia nie ma dostępnej metody płatności online. Prosimy o kontakt.";
+
+$lang["enable_item_taxes"] = "Włącz podatki od towarów";
+$lang["enable_item_taxes_help_message"] = "Do każdego produktu możesz dodać maksymalnie dwa podatki. Są one kopiowane do faktury wraz z produktem.";
+$lang["item_tax_code_label"] = "Etykieta kodu podatku od pozycji";
+$lang["item_tax_code_label_help_message"] = "Wyświetla pole kodu podatkowego w pozycjach i wierszach faktury. Pozostaw puste, aby je ukryć.";
+$lang["item_tax_code_label_placeholder"] = "Np.: HSN/SAC";
+$lang["item_taxes"] = "Podatki od pozycji";
+$lang["apply_invoice_taxes"] = "Zastosuj podatki fakturowe";
+$lang["apply_invoice_taxes_help_message"] = "Dodaje podatki z faktury do tego wiersza, oprócz podatków od towaru.";
+
+$lang["shortcut"] = "Skrót";
+$lang["unpaid_invoices"] = "Niezapłacone faktury";
+$lang["recent_payments"] = "Ostatnie płatności";
+$lang["recent_orders"] = "Ostatnie zamówienia";
+$lang["recent_announcements"] = "Ostatnie ogłoszenia";
+$lang["view_all"] = "Zobacz wszystko";
+$lang["support"] = "Wsparcie";
+
+$lang["search_widgets"] = "Widżety wyszukiwania";
+$lang["custom_widget"] = "Niestandardowy widget";
+$lang["add_to_dashboard"] = "Dodaj do pulpitu nawigacyjnego";
+$lang["remove_from_dashboard"] = "Usuń z pulpitu nawigacyjnego";
+$lang["delete_row"] = "Usuń wiersz";
+$lang["team_and_time"] = "Zespół i czas";
+$lang["clients_and_leads"] = "Klienci i potencjalni klienci";
+$lang["planning"] = "Planowanie";
+$lang["navigation"] = "Nawigacja";
+$lang["custom_widgets"] = "Niestandardowe widżety";
+$lang["choose_row_layout"] = "Wybierz układ wierszy";
+$lang["widget_library_help_message"] = "Przeciągnij widżet do kolumny lub kliknij +, aby go dodać.";
+$lang["empty_dashboard_editor_message"] = "Ten panel jest pusty. Wybierz układ wierszy poniżej, a następnie dodaj widżety.";
+$lang["project_management"] = "Zarządzanie projektami";
+
+$lang["add_custom_link"] = "Dodaj niestandardowy link";
+$lang["edit_custom_link"] = "Edytuj niestandardowy link";
+$lang["drag_to_reorder"] = "Przeciągnij, aby zmienić kolejność";
+$lang["social_links_settings_help"] = "Włącz linki społecznościowe, które użytkownicy mogą dodawać do swoich profili. Przeciągnij, aby zmienić kolejność. Używane również w stopce.";
+$lang["social_link_icon_help"] = "Kwadratowy plik SVG lub PNG o wymiarach 16 x 16 px.";
+$lang["social_link_icon_required"] = "Proszę przesłać ikonę.";
+$lang["no_social_links_enabled"] = "Żadne linki społecznościowe nie są włączone. Włącz je w Ustawieniach &gt; Linki społecznościowe.";
+$lang["manage_social_links"] = "Zarządzaj linkami społecznościowymi";
+$lang["social_links_profile_help"] = "Dodaj linki do pełnego profilu. Pozostaw puste, aby ukryć.";
+$lang["invalid_social_link"] = "Link %s jest nieprawidłowy. Dodaj bezpieczny link, taki jak %s";
+$lang["menu"] = "Menu";
+$lang["home"] = "Dom";
+$lang["ai"] = "Sztuczna inteligencja";
+$lang["allow_code_files_in_tickets"] = "Zezwalaj na pliki PHP w zgłoszeniach";
+$lang["allow_code_files_in_tickets_help_message"] = "Zapisane jako zwykłe pliki tekstowe. Można je tylko pobrać, nigdy uruchomić.";
+
+$lang["old_price"] = "Stara cena";
+$lang["old_price_help_message"] = "Przekreślono, jeśli wartość jest wyższa od stawki.";
+$lang["show_store_item_sales_count"] = "Pokaż liczbę sprzedaży";
+$lang["show_store_items_by_category"] = "Pokaż przedmioty według kategorii";
+$lang["store_one_sale"] = "1 sprzedaż";
+$lang["store_sales_count"] = "%s sprzedaży";
+$lang["store_grid_columns"] = "Kolumny siatki";
+
+$lang["store_options"] = "Opcje sklepu";
+$lang["available_in_store"] = "Dostępne w sklepie";
+$lang["not_available_in_store"] = "Niedostępne w sklepie";
+
+$lang["featured"] = "Wyróżniony";
+$lang["store_featured_items"] = "Polecane przedmioty";
+$lang["show_store_featured_items"] = "Pokaż polecane przedmioty";
+
+$lang["store_item_details_info"] = "Informacje pod przyciskami";
+$lang["store_item_details_info_help_message"] = "Wyświetlane na stronie ze szczegółami przedmiotu. Można używać ikon HTML i piór.";
+
+$lang["custom_field_group_clients_leads"] = "Klienci i potencjalni klienci";
+$lang["custom_field_group_projects_work"] = "Projekty i praca";
+$lang["cf_visibility_document_note"] = "Wyświetlane w dokumentach, aby były widoczne dla wszystkich osób, które mogą je zobaczyć.";
+$lang["cf_style_stacked"] = "Ułożone w stos";
+$lang["cf_style_highlight"] = "Atrakcja";
+$lang["cf_additional_info"] = "Informacje dodatkowe";
+$lang["cf_position_invoice_right_panel"] = "Prawy panel faktury";
+$lang["cf_position_invoice_below_document"] = "Poniżej faktury";
+$lang["cf_position_item_below_description"] = "Poniżej opisu";
+$lang["cf_position_item_below_buy_button"] = "Poniżej przycisku kupna";
+$lang["cf_position_item_info_list"] = "Lista informacji o przedmiocie";
+$lang["cf_position_item_details_tab"] = "Karta szczegółów";
+
+$lang["use_default_email_settings"] = "Użyj domyślnych ustawień poczty e-mail";
+$lang["ticket_email_settings_help_message"] = "Wysyłaj e-maile ze zgłoszeniami z innego adresu e-mail.";
+
+$lang["import_articles"] = "Importuj artykuły";
+$lang["html_files"] = "Pliki HTML";
+$lang["import_articles_help_message"] = "Jeden artykuł na plik. Tytuł pochodzi z tytułu strony, pierwszego h1 lub nazwy pliku.";
+$lang["articles_import_result_message"] = "Zaimportowano %s artykułów, pominięto %s.";
+
+$lang["hide_fields_on_ticket_embedded_form"] = "Ukryj pola w osadzonym formularzu";
+$lang["default_ticket_type"] = "Domyślny typ zgłoszenia";
+$lang["success_message"] = "Komunikat o powodzeniu";
+$lang["ticket_form_shortcode_help_message"] = "Aby wyświetlić ten formularz na stronie, dodaj {TICKET_FORM} do treści strony. Użyj {TICKET_FORM hide_title=1 ticket_type_id=2}, aby ukryć nagłówek lub wybrać typ zgłoszenia.";
+
+$lang["email_log"] = "Dziennik e-maili";
+$lang["email_logs"] = "Dzienniki e-mail";
+$lang["cc"] = "CC";
+$lang["bcc"] = "UDW";
+$lang["reply_to"] = "Odpowiedz na";
+$lang["email_log_message_hidden"] = "Nie zapisano, ponieważ ma hasło lub bezpieczny link.";
+$lang["system"] = "System";
+
+$lang["delivered"] = "Dostarczony";
+
+$lang["lead_contact_exists_on_client"] = "%s jest już kontaktem %s.";
+$lang["merge_into_client"] = "Połącz z %s";
+$lang["merge_lead_into_client_help_message"] = "Przenosi kontakty, pliki, notatki, zadania, wydarzenia, szacunki, oferty i kontrakty tego potencjalnego klienta do klienta i usuwa go. Wypełniane są tylko puste pola klienta.";
+
+$lang["ticket_from_client_contact_email"] = "Nowe zgłoszenie z adresu e-mail kontaktu klienta (niezalogowany)";
+$lang["email_authentication"] = "Uwierzytelnianie poczty e-mail (DMARC/DKIM/SPF)";
+$lang["email_authentication_passed"] = "Przeszedł";
+$lang["email_authentication_failed"] = "Nie zaliczono";
+$lang["email_authentication_unknown"] = "Nieznany";
+$lang["email_authentication_not_passed"] = "Nie zdane / Nieznane";
+$lang["ticket_source"] = "Źródło zgłoszenia";
+$lang["ticket_source_email"] = "E-mail";
+$lang["ticket_source_ticket_form"] = "Formularz zgłoszeń";
+$lang["link_ticket_to_client"] = "Powiąż zgłoszenie z klientem";
+$lang["do_not_link_ticket_to_client"] = "Nie wiąż zgłoszenia z klientem";
+$lang["create_lead_from_sender"] = "Powiąż zgłoszenie z leadem nadawcy (jeśli nie ma leadu, utwórz nowy)";
+$lang["link_ticket_to_existing_lead_of_sender"] = "Powiąż zgłoszenie z istniejącym potencjalnym klientem nadawcy";
+$lang["link_ticket_to_client_or_lead_of_sender"] = "Powiąż zgłoszenie z klientem nadawcy, w przeciwnym razie z jego potencjalnym klientem, w przeciwnym razie z nowym potencjalnym klientem";
+$lang["create_lead_if_sender_is_new"] = "Utwórz nowego potencjalnego klienta, jeśli nadawca nie jest klientem ani potencjalnym klientem (w przeciwnym razie pozostaw zgłoszenie niepowiązane)";
+$lang["automation_no_conditions_help"] = "Brak warunków: akcje są uruchamiane za każdym razem.";
+$lang["link_to_existing_lead"] = "Link do istniejącego leadu";
+$lang["link_to_new_lead"] = "Link do nowego leadu";
+$lang["link_to_this_lead"] = "Link do tego leadu";
+$lang["unlink_lead"] = "Odłącz przewód";
+$lang["ticket_email_belongs_to_client_contact"] = "Ten adres e-mail należy do %s w %s.";
+$lang["ticket_email_belongs_to_lead"] = "Ten adres e-mail należy do potencjalnego klienta %s.";
+$lang["link_to_this_client"] = "Link do tego klienta";
+$lang["verified_sender"] = "Zweryfikowany nadawca";
+$lang["unverified_sender"] = "Niezweryfikowany nadawca";
+$lang["verified_sender_help_message"] = "Domena nadawcy przeszła proces DMARC, DKIM lub SPF.";
+$lang["unverified_sender_help_message"] = "Domena nadawcy nie przeszła weryfikacji DMARC, DKIM ani SPF. Nadawca może nie być właścicielem tej wiadomości e-mail.";
+$lang["ticket_reply_by_email"] = "Odpowiedz na zgłoszenie e-mailem";
+$lang["save_reply_as_new_ticket"] = "Nie dodawaj odpowiedzi do zgłoszenia, zapisz je jako nowe zgłoszenie";
+
+$lang["enable_ticket_live_updates_via_pusher"] = "Włącz aktualizacje zgłoszeń na żywo";
+$lang["enable_ticket_live_updates_via_pusher_help_message"] = "Wyświetlaj nowe zgłoszenia i odpowiedzi bez przeładowywania strony.";
+$lang["ticket_has_new_reply"] = "To zgłoszenie ma nową odpowiedź.";
+$lang["check_new_reply_before_sending"] = "Otrzymaliśmy nową odpowiedź. Sprawdź ją przed wysłaniem.";
+$lang["new_ticket_received"] = "Otrzymano nowe zgłoszenie.";
+
+$lang["enable_pusher"] = "Włącz Pusher";
+$lang["enable_pusher_help_message"] = "Powiadomienia push i aktualizacje na żywo działają bez Pushera. Włącz tę opcję tylko wtedy, gdy chcesz korzystać z Pushera.";
+
+$lang["add_video_link"] = "Dodaj link do filmu";
+$lang["video_link_placeholder"] = "Link do YouTube, Vimeo, Loom lub Dailymotion";
+$lang["wishlist"] = "Lista życzeń";
+$lang["add_to_wishlist"] = "Dodaj do listy życzeń";
+$lang["remove_from_wishlist"] = "Usuń z listy życzeń";
+$lang["enable_store_wishlist"] = "Włącz listę życzeń";
+$lang["enable_store_wishlist_help"] = "Klienci mogą oznaczać przedmioty serduszkiem i wyświetlać je w widżecie na pulpicie nawigacyjnym listy życzeń.";
+$lang["no_wishlist_items"] = "Na Twojej liście życzeń nie ma jeszcze żadnych pozycji.";
+$lang["go_to_store"] = "Sklep";
+$lang["too_many_attempts"] = "Zbyt wiele prób. Spróbuj ponownie później.";
+$lang["import_preview_rows_info"] = "Wyświetlanie %s z %s wierszy: pierwsze wiersze i wiersze z błędami. Wszystkie wiersze są sprawdzane i zostaną zaimportowane.";
+$lang["color"] = "Kolor";
+$lang["transparent_top_menu"] = "Przezroczyste tło";
+
+$lang["expanded_messages"] = "Rozszerzone wiadomości";
+$lang["last_message"] = "Ostatnia wiadomość";
+$lang["last_received_messages"] = "Ostatnio odebrane wiadomości";
+
+$lang["check_your_email"] = "Sprawdź swoją pocztę e-mail";
+$lang["signup_verification_link_sent"] = "Wysłaliśmy link weryfikacyjny na adres {EMAIL}. Otwórz link, aby dokończyć tworzenie konta. Link wygasa za 24 godziny.";
+$lang["signup_verification_email_not_received"] = "Nie dostałeś e-maila? Sprawdź folder ze spamem lub spróbuj ponownie. Jeśli masz już konto:";
+$lang["try_again"] = "Spróbuj ponownie";
+$lang["account_created_message"] = "Możesz teraz zalogować się, podając swój adres e-mail i hasło.";
+$lang["signup_link_invalid"] = "Ten link nie jest już ważny";
+$lang["signup_link_invalid_message"] = "Link weryfikacyjny jest nieprawidłowy, został już użyty lub wygasł. Zarejestruj się ponownie, aby otrzymać nowy link.";
+
+$lang["email_could_not_be_imported"] = "Nie można zaimportować wiadomości e-mail";
+$lang["email_could_not_be_imported_details"] = "Nie udało się zaimportować tego e-maila po kilku próbach. Sprawdź skrzynkę odbiorczą, czy znajduje się tam ten e-mail.";
+
+/* Version 4.3 */
+
+$lang["select_all_matching_records"] = "Zaznacz wszystkie pasujące rekordy (%s)";
+$lang["batch_update_selected_records"] = "Zaznaczone rekordy: %s";
+$lang["dont_send_notifications"] = "Nie wysyłaj powiadomień";
+$lang["batch_update_notifications_muted_help"] = "Zawsze włączone od %s rekordów.";
+$lang["batch_update_summary_notification_help"] = "Przypisane osoby otrzymają jedno powiadomienie zbiorcze.";
+$lang["batch_update_completed"] = "Aktualizacja zbiorcza zakończona";
+$lang["notification_batch_update_completed"] = "Przypisał(a) Ci rekordy w aktualizacji zbiorczej.";
+$lang["batch_update_assignees"] = "Przypisane osoby z aktualizacji zbiorczej";
+
+$lang["show_page_number_in_pdf"] = "Pokaż numer strony w PDF";
+
+$lang["default_ticket_type_on_client_portal"] = "Domyślny typ zgłoszenia w portalu klienta";
+
+$lang["ticket_source_app"] = "Aplikacja (członek zespołu)";
+$lang["ticket_source_client_portal"] = "Portal klienta";
+$lang["unknown_email"] = "Nieznany e-mail";
+$lang["free"] = "Bezpłatnie";
+
+$lang["automation"] = "Automatyzacja";
+$lang["client_created"] = "Utworzono klienta";
+$lang["task_created"] = "Utworzono zadanie";
+$lang["order_created"] = "Utworzono zamówienie";
+$lang["lead_status_changed"] = "Zmieniono status potencjalnego klienta";
+$lang["project_status_changed"] = "Zmieniono status projektu";
+$lang["task_status_changed"] = "Zmieniono status zadania";
+$lang["order_status_changed"] = "Zmieniono status zamówienia";
+$lang["created_by_recurring_task"] = "Utworzone przez zadanie cykliczne";
+$lang["create_task"] = "Utwórz zadanie";
+$lang["clear_custom_field"] = "Wyczyść pole niestandardowe";
+$lang["small_letter_condition_is_includes"] = "zawiera";
+$lang["small_letter_condition_is_not_includes"] = "nie zawiera";
+$lang["invoice_created"] = "Utworzono fakturę";
+$lang["invoice_status_changed"] = "Zmieniono status faktury";
+$lang["invoice_payment_received"] = "Otrzymano płatność za fakturę";
+$lang["estimate_created"] = "Utworzono wycenę";
+$lang["estimate_status_changed"] = "Zmieniono status wyceny";
+$lang["proposal_created"] = "Utworzono ofertę";
+$lang["proposal_status_changed"] = "Zmieniono status oferty";
+$lang["created_by_recurring_invoice"] = "Utworzona przez fakturę cykliczną";
+$lang["for_a_lead"] = "Dla potencjalnego klienta";
+$lang["create_invoice_from_estimate"] = "Utwórz szkic faktury z wyceny";
+
+$lang["enable_time_and_task_billing"] = "Rozliczaj zadania, czas i wydatki";
+$lang["enable_time_and_task_billing_help_message"] = "Ustaw stawki godzinowe w projektach i zadaniach oraz dodawaj do faktur nierozliczony czas, zadania o stałej cenie i wydatki. Rozliczone rekordy są oznaczane jako rozliczone.";
+$lang["default_hourly_rate"] = "Domyślna stawka godzinowa";
+$lang["hourly_rate"] = "Stawka godzinowa";
+$lang["project_hourly_rate_help_message"] = "Stawka za czas tego projektu. Zadania mogą mieć własną stawkę. Puste = domyślna stawka godzinowa.";
+$lang["billing_type"] = "Typ rozliczenia";
+$lang["task_billing_type_help_message"] = "Stawka godzinowa: czas zadania jest rozliczany według tej stawki. Stała cena: zadanie jest rozliczane jednorazowo według tej ceny. Puste = stawka godzinowa projektu.";
+$lang["fixed_price"] = "Stała cena";
+$lang["add_tasks_and_time"] = "Dodaj zadania i czas";
+$lang["bill_per_task_or_ticket"] = "Jedna pozycja na zadanie / zgłoszenie";
+$lang["bill_each_entry"] = "Jedna pozycja na wpis czasu";
+$lang["bill_as_one_line"] = "Jedna pozycja na cały czas";
+$lang["add_to_invoice"] = "Dodaj do faktury";
+$lang["nothing_to_bill"] = "Nie znaleziono nierozliczonego czasu, zadań o stałej cenie ani wydatków.";
+$lang["billed"] = "Rozliczone";
+$lang["unbilled"] = "Nierozliczone";
+$lang["billing_status"] = "Status rozliczenia";
+$lang["billed_hours"] = "Rozliczone godziny";
+$lang["billing_item_for_time"] = "Produkt dla pozycji czasu";
+$lang["billing_item_for_tasks"] = "Produkt dla zadań o stałej cenie";
+$lang["billing_item_for_expenses"] = "Produkt dla wydatków";
+$lang["billing_item_help_message"] = "Opcjonalne. Pozycje faktury są powiązane z tym produktem: otrzymują jego pola niestandardowe (dla e-faktur), jednostkę i, przy podatkach produktów, jego podatki. Tytuł, opis, ilość i stawka nadal pochodzą z rozliczonej pracy.";
+$lang["billed_record_edit_notice"] = "To jest rozliczone na fakturze. Zmiany tutaj nie aktualizują faktury.";
+$lang["invoice_has_billed_work_client_change_error"] = "Ta faktura zawiera rozliczony czas, zadania lub wydatki swojego klienta. Aby zmienić klienta, najpierw usuń te pozycje.";
+$lang["invoice_has_billed_work_recurring_error"] = "Ta faktura zawiera rozliczony czas, zadania lub wydatki. Faktura cykliczna rozliczałaby je ponownie w każdej kopii. Najpierw usuń te pozycje.";
+$lang["billing_item_not_found"] = "Nie znaleziono wybranego produktu. Wybierz inny produkt.";
+
+$lang["carried_forward"] = "Przeniesione";
+$lang["leave_allowed"] = "Przysługuje";
+$lang["leave_used"] = "Wykorzystane";
+$lang["leave_remaining"] = "Pozostało";
+$lang["leave_allocations"] = "Przydziały";
+$lang["leave_allocations_help"] = "Puste = wartość domyślna typu urlopu. Zmiany są zapisywane automatycznie.";
+$lang["leave_allocation_empty_help"] = "Pozostaw dni przysługujące puste, aby użyć wartości domyślnej typu urlopu.";
+$lang["leave_copy_from_previous_year"] = "Kopiuj z poprzedniego roku";
+$lang["leave_year_started_message"] = "Gotowe. Utworzono przydziały z poprzedniego roku: %s.";
+$lang["leave_invalid_days"] = "Wprowadź prawidłową liczbę dni.";
+$lang["leave_days_per_year"] = "Dni w roku";
+$lang["leave_days_per_year_help"] = "Domyślny wymiar każdego członka zespołu. Puste = bez limitu. Inną liczbę dla członka możesz ustawić w Urlopy > Przydziały.";
+$lang["leave_max_carry_forward"] = "Maks. przeniesienie";
+$lang["leave_max_carry_forward_help"] = "Niewykorzystane dni przenoszone na następny rok, maksymalnie do tej liczby. 0 = brak.";
+$lang["leave_auto_approve"] = "Zatwierdzaj automatycznie";
+$lang["leave_auto_approve_help"] = "Wnioski urlopowe tego typu są zatwierdzane bez kierownika.";
+$lang["leave_auto_approved"] = "Zatwierdzone automatycznie";
+$lang["leave_count_workdays_only"] = "Licz tylko dni robocze";
+$lang["leave_count_workdays_only_help"] = "Weekendy (Ustawienia > Lokalizacja) i wydarzenia świąt nie są liczone jako dni urlopu.";
+$lang["leave_prorate_new_members"] = "Proporcjonalny wymiar dla nowych członków";
+$lang["leave_prorate_new_members_help"] = "Członkowie zatrudnieni w tym roku otrzymują domyślny wymiar tylko za pozostałe miesiące (na podstawie daty zatrudnienia).";
+$lang["leave_auto_start_new_year"] = "Automatycznie rozpoczynaj nowy rok urlopowy";
+$lang["leave_auto_start_new_year_help"] = "Tworzy wymiary nowego roku: własny wymiar każdego członka oraz niewykorzystane dni, gdy przenoszenie jest włączone. Wymagane zadanie Cron.";
+$lang["leave_settings"] = "Ustawienia urlopów";
+$lang["leave_applies_to"] = "Dotyczy";
+$lang["leave_applies_to_help"] = "Tylko ci członkowie zespołu otrzymują ten typ urlopu (na podstawie płci w ich profilu).";
+$lang["leave_type_not_applicable"] = "Ten typ urlopu nie dotyczy tego członka zespołu.";
+$lang["leave_carry_forward"] = "Przenoś niewykorzystane dni";
+$lang["leave_carry_forward_help"] = "Gdy zaczyna się nowy rok urlopowy, niewykorzystane dni są dodawane do nowego roku, do maks. przeniesienia każdego typu urlopu.";
+$lang["leave_start_year_early"] = "Rozpocznij nowy rok wcześniej (dni przed)";
+$lang["leave_start_year_early_help"] = "Rozpoczyna następny rok urlopowy tyle dni przed 1 stycznia, aby członkowie mogli z wyprzedzeniem składać wnioski z saldem nowego roku. Przeniesione dni są ponownie aktualizowane 1 stycznia. 0 = 1 stycznia.";
+$lang["leave_over_balance"] = "Urlop ponad saldo";
+$lang["leave_over_balance_help"] = "Jeśli dozwolone, wyświetla się ostrzeżenie, a saldo staje się ujemne.";
+$lang["leave_over_balance_none"] = "Niedozwolone";
+$lang["leave_over_balance_assign"] = "Dozwolone, gdy przydziela go kierownik";
+$lang["leave_over_balance_all"] = "Dozwolone dla wszystkich";
+$lang["leave_hours_per_day"] = "Godziny na dzień urlopu";
+$lang["leave_no_working_days"] = "Wybrane daty nie zawierają dni roboczych.";
+$lang["leave_overlaps_existing_leave"] = "W wybranych datach istnieje już urlop.";
+$lang["leave_balance_not_enough"] = "Niewystarczające saldo. Dostępne dni: %s.";
+$lang["leave_balance_summary"] = "Pozostało %s z %s dni w %s";
+$lang["leave_others_on_leave"] = "Inni na urlopie w tych dniach";
+
+$lang["recurring_invoice_creation_time"] = "Twórz faktury cykliczne i subskrypcyjne o";
+$lang["recurring_invoice_creation_time_help_message"] = "Faktury cykliczne i subskrypcyjne są tworzone i wysyłane w ich dniu po tej godzinie (strefa czasowa systemu), w ciągu godziny. Wymagane zadanie Cron.";
+
+$lang["currency_rates"] = "Kursy walut";
+$lang["add_currency"] = "Dodaj walutę";
+$lang["sync_now"] = "Synchronizuj teraz";
+$lang["api_rate"] = "Kurs API";
+$lang["auto"] = "Automatycznie";
+$lang["manual"] = "Ręcznie";
+$lang["adjustment"] = "Korekta (%)";
+$lang["manual_rate"] = "Kurs ręczny";
+$lang["last_synced"] = "Ostatnia synchronizacja";
+$lang["not_available"] = "Niedostępne";
+$lang["update_rates_daily"] = "Aktualizuj kursy codziennie";
+$lang["currency_rates_info"] = "Kursy pochodzą z %s i są aktualizowane raz dziennie przez %s. Jeśli źródło jest niedostępne, używane jest %s. Użyj Automatycznie + Korekta, aby śledzić kurs API z lokalną marżą, lub Ręcznie, aby ustalić kurs.";
+$lang["currency_rates_format_info"] = "Kurs = ile waluty odpowiada 1 %s.";
+$lang["currency_rate_not_available"] = "Tej waluty nie ma w API. Ustaw kurs ręczny.";
+$lang["currency_rate_adjustment_help"] = "Dodaj lub odejmij procent od kursu API, aby odpowiadał lokalnemu kursowi, np. 2 lub -1,5.";
+$lang["currency_rates_sync_failed"] = "Nie udało się pobrać kursów. Zachowano ostatnie kursy.";
+$lang["currency_rates_outdated"] = "Kursy są starsze niż 3 dni. Sprawdź, czy zadanie Cron działa.";
+$lang["amount_in_currency"] = "Razem w %s";
+$lang["payment_rates"] = "Kursy z dat płatności";
+$lang["payment_rates_progress"] = "%s / %s płatności";
+$lang["payment_rates_info"] = "Każda płatność w innej walucie jest przeliczana po kursie z daty płatności (+ korekta jej waluty). Zadanie Cron pobiera dawne kursy w małych partiach. Kwoty niezapłacone używają dzisiejszego kursu.";
+$lang["payment_rates_not_exact"] = "Płatności z najbliższym znanym kursem: %s, nie znaleziono kursu dla ich daty. W razie potrzeby ustaw kurs wymiany dla tych płatności.";
+$lang["no_total_multiple_currencies"] = "Brak sumy: wiersze mają różne waluty.";
+$lang["recent_invoices"] = "Ostatnie faktury";
+$lang["overdue_invoices"] = "Zaległe faktury";
+$lang["invoices_due_soon"] = "Faktury z bliskim terminem";
+$lang["top_clients_by_due"] = "Najwięksi klienci wg należności";
+$lang["payments_by_method"] = "Płatności wg metody";
+
+$lang["client_portal_layout"] = "Układ portalu klienta";
+$lang["client_portal_layout_help_message"] = "Wybierz, jak klienci poruszają się po portalu. Dotyczy każdego kontaktu klienta.";
+$lang["client_portal_left_menu_layout_description"] = "Pełny układ aplikacji z menu po lewej stronie.";
+$lang["client_portal_top_menu_layout_description"] = "Przejrzysty układ jak strona internetowa, z górnym paskiem i siatką szybkich linków.";
+$lang["import_notes"] = "Importuj notatki";
+$lang["client_label_added"] = "Dodano etykietę do klienta";
+$lang["lead_label_added"] = "Dodano etykietę do potencjalnego klienta";
+$lang["project_label_added"] = "Dodano etykietę do projektu";
+$lang["task_label_added"] = "Dodano etykietę do zadania";
+$lang["added_labels"] = "Dodana etykieta";
+
+$lang["attendance_clocked_in"] = "Odbito wejście";
+$lang["attendance_clocked_out"] = "Odbito wyjście";
+$lang["attendance_not_clocked_out"] = "Nadal w pracy (sprawdzane co godzinę)";
+$lang["leave_application_created"] = "Utworzono wniosek urlopowy";
+$lang["leave_status_changed"] = "Zmieniono status urlopu";
+$lang["worked_hours"] = "Przepracowane godziny";
+$lang["hours_since_clock_in"] = "Godziny od wejścia";
+$lang["day_type"] = "Dzień";
+$lang["workday"] = "Dzień roboczy";
+$lang["weekend"] = "Weekend";
+$lang["on_leave"] = "Na urlopie";
+$lang["notice_days"] = "Dni przed rozpoczęciem urlopu";
+$lang["applied_by"] = "Wnioskujący";
+$lang["over_balance"] = "Ponad saldo urlopu";
+$lang["next_to_weekend_or_holiday"] = "Obok weekendu lub święta";
+$lang["approve_leave_if_pending"] = "Zatwierdź urlop (jeśli oczekuje)";
+$lang["reject_leave_if_pending"] = "Odrzuć urlop (jeśli oczekuje), powód";
+$lang["small_letter_condition_is_greater_than"] = "jest większe niż";
+$lang["small_letter_condition_is_less_than"] = "jest mniejsze niż";
+$lang["small_letter_condition_is_later_than"] = "jest później niż";
+$lang["small_letter_condition_is_earlier_than"] = "jest wcześniej niż";
+$lang["clock_in_time"] = "Godzina wejścia";
+$lang["clock_out_time"] = "Godzina wyjścia";
+$lang["current_time"] = "Bieżąca godzina";
+$lang["clock_out_at"] = "Odbij wyjście o";
+$lang["automation_time_required"] = "Wybierz godzinę dla warunków czasowych.";
+$lang["automation_number_required"] = "Wprowadź liczbę dla warunków większe niż / mniejsze niż.";
+
+$lang["show_store_items_by_sub_category"] = "Pokaż podkategorie jako sekcje";
+$lang["store_filters"] = "Filtry sklepu";
+$lang["show_category_filters"] = "Pokaż filtry kategorii";
+$lang["store_filter_recent"] = "Ostatnio dodane";
+$lang["store_filter_top_selling"] = "Najlepiej sprzedające się";
+$lang["store_filter_best_rated"] = "Najwyżej oceniane";
+$lang["store_filter_on_sale"] = "W promocji";
+$lang["store_filter_days_placeholder"] = "Dodane w ciągu ostatnich X dni (puste = wszystkie)";
+$lang["show_unavailable_store_items_to_staff"] = "Pokaż członkom zespołu produkty niedostępne w sklepie";
+$lang["order_assigned"] = "Zamówienie przypisane";
+$lang["notification_order_assigned"] = "Przypisał(a) zamówienie do %s";
+$lang["order_assignee"] = "Osoba przypisana do zamówienia";
+$lang["yes_assigned_orders_only"] = "Tak, tylko przypisane zamówienia";
+$lang["calendar_show_more_link_when_day_is_full"] = "Pokaż link \"+ więcej\", gdy dzień jest pełny";
+$lang["calendar_show_more_link_when_day_is_full_help_message"] = "W widoku miesiąca widoczne są tylko wydarzenia, które mieszczą się w dniu, a pozostałe są ukryte pod linkiem \"+ więcej\". Gdy wyłączone, widoczne są wszystkie wydarzenia dnia.";
+
+$lang["columns_to_export"] = "Kolumny do eksportu";
+$lang["exporting_rows"] = "Eksportowanie %s z %s wierszy...";
+$lang["select_at_least_one_column"] = "Wybierz co najmniej jedną kolumnę.";
+$lang["read_only_session_message"] = "To jest sesja tylko do odczytu. Nie można zapisać zmian.";
+$lang["maintenance_mode_message"] = "Trwa konserwacja strony. Spróbuj ponownie za kilka minut.";
 
 return $lang;

@@ -3012,4 +3012,4 @@ $lang["send_early_reminder_of_reminders_before"] = "Enviar lembretes antecipados
 $lang["send_early_reminder_of_events_before_help_message"] = "Quaisquer alterações aqui serão aplicadas somente a novos eventos.";
 $lang["send_early_reminder_of_reminders_before_help_message"] = "Quaisquer alterações feitas aqui serão aplicadas somente aos novos lembretes.";
 
-return $lang;
+
