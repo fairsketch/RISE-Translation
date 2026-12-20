@@ -9,4 +9,3 @@ Please feel free to report errors in tralsations.
 If you would like to share your tranlsations, please create a pull-request. Thank you!
 
 **Find more here https://fairsketch.com/store/item/rise-ultimate-project-manager-crm/1**
-
